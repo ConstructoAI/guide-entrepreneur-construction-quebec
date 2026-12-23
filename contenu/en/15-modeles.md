@@ -491,7 +491,7 @@ Are you working for a contractor, and not for the owner? Send this letter to the
 
 Dear Sir or Madam,
 
-Under article 2728 of the Civil Code of Québec, we hereby notify you that we have entered into a contract for work on your building.
+Under article 2728 of the Civil Code of Québec, we hereby notify you that we have entered into a contract for work on your immovable.
 
 | | |
 | --- | --- |
@@ -501,7 +501,7 @@ Under article 2728 of the Civil Code of Québec, we hereby notify you that we ha
 | Expected value before taxes | [amount] |
 | Expected start and end | [dates] |
 
-This notice protects our right to a legal hypothec for what we will supply to your building. It is a routine step. It is neither an invoice nor a complaint about the contractor.
+This notice protects our right to a legal hypothec for what we will supply for your immovable. It is a routine step. It is neither an invoice nor a complaint about the contractor.
 
 We will inform you if the value of the contract changes significantly.
 

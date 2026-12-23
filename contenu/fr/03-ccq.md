@@ -91,7 +91,7 @@ La construction compte 25 métiers et une trentaine d'occupations. Une personne 
 - [ ] Faire signer la déclaration du salarié (choix syndical) dans les 5 jours ouvrables et l'envoyer à la CCQ et au syndicat
 - [ ] Tenir chaque jour le registre : début, pause, fin, chantier, métier
 - [ ] À la mise à pied, donner le préavis écrit de 48 heures quand il s'applique
-- [ ] Transmettre l'avis de fin d'emploi, au plus tard le lendemain
+- [ ] Transmettre l'avis de fin d'emploi (mise à pied, licenciement ou départ), au plus tard le lendemain
 
 Embaucher sans numéro d'embauche, ou oublier l'avis d'embauche ou de fin d'emploi, coûte [de 2 500 $ à 12 500 $](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:119_0_2). La CCQ écrit parfois « 48 heures » pour l'avis d'embauche. Le [règlement](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:41), lui, dit « au plus tard la journée suivante », sans compter les samedis, dimanches et jours fériés.
 

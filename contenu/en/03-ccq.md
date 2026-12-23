@@ -91,9 +91,9 @@ Construction has 25 trades and about thirty occupations. A person works as a jou
 - [ ] Have the employee sign the declaration (choice of union) within 5 working days and send it to the CCQ and the union
 - [ ] Keep the register every day: start, break, end, site, trade
 - [ ] When laying someone off, give the 48-hour written notice where it applies
-- [ ] Send the notice that the job has ended, the next day at the latest
+- [ ] Send the end-of-employment notice (temporary layoff, layoff or departure), the next day at the latest
 
-Hiring without a hiring number, or forgetting the notice of hiring or of the end of a job, costs [from $2,500 to $12,500](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:119_0_2). The CCQ sometimes writes "48 hours" for the hiring notice. The [regulation](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:41) says "the next day at the latest", not counting Saturdays, Sundays and holidays.
+Hiring without a hiring number, or forgetting the notice of hiring or of the end of employment, costs [from $2,500 to $12,500](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:119_0_2). The CCQ sometimes writes "48 hours" for the hiring notice. The [regulation](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:41) says "the next day at the latest", not counting Saturdays, Sundays and holidays.
 
 Looking for someone? Use the [Carnet référence construction](https://carnet.ccq.org/fr/), the CCQ's free referral service. The choice stays yours, and you can hire a person you already know. Hire first in the [region of the site](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:35), unless an exception applies.
 

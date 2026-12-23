@@ -58,7 +58,7 @@ Le même nom doit servir au Registraire, à la RBQ, à la CCQ et sur vos contrat
 
 1. **En français.** Un nom dans une autre langue doit avoir une [version française](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-44.1#se:17), utilisée au Québec.
 2. **Avec un mot qui dit ce que vous faites** : « Construction », « Entrepreneur général ». Sur un camion, ce mot en français est [obligatoire](https://www.oqlf.gouv.qc.ca/francisation/entreprises/Affichage-marques-commerce-noms-entreprises.pdf) si le nom est dans une autre langue.
-3. **Sans confusion** avec une entreprise existante. Cherchez au [Registraire des entreprises](https://www.registreentreprises.gouv.qc.ca/) et au registre de la RBQ.
+3. **Sans confusion** avec une entreprise existante. Cherchez au [registre des entreprises](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/obtenir-renseignements-entreprise/recherche-registre-entreprises/acceder-registre-entreprises) et à celui de la RBQ.
 4. **Avec le nom de domaine libre**, et l'adresse courriel qui va avec.
 
 Inscrire un nom au registre ne vous donne [aucun droit exclusif](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-44.1#se:19). Si votre marque a de la valeur, parlez-en à un agent de marques.

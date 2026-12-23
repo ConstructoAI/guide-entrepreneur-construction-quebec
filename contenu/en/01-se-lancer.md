@@ -58,7 +58,7 @@ The same name must appear at the Registraire des entreprises (enterprise registr
 
 1. **In French.** A name in another language must have a [French version](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-44.1#se:17), used in Québec.
 2. **With a word that says what you do**: "Construction", "Entrepreneur général". On a truck, this word is [mandatory in French](https://www.oqlf.gouv.qc.ca/francisation/entreprises/Affichage-marques-commerce-noms-entreprises.pdf) if the name is in another language.
-3. **Without confusion** with an existing business. Search the [Registraire des entreprises](https://www.registreentreprises.gouv.qc.ca/) and the RBQ register.
+3. **Without confusion** with an existing business. Search the [enterprise register](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/obtenir-renseignements-entreprise/recherche-registre-entreprises/acceder-registre-entreprises) and the RBQ register.
 4. **With the domain name available**, and the email address that goes with it.
 
 Entering a name in the register gives you [no exclusive right](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-44.1#se:19). If your brand has value, talk to a trademark agent.

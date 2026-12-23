@@ -91,7 +91,7 @@ Without a clause on this, the client [owes nothing](https://www.legisquebec.gouv
 
 - **The 10% holdback is not in the law.** It exists only if the contract provides for it. The client may still withhold a [sufficient amount](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:2111) to correct apparent defects and to cover [subcontractors who gave notice of their contract](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:2123).
 - **With each payment request**, give the client a [statement of the amounts paid and still owed](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:2122) to your subcontractors and suppliers. For a building, this is mandatory.
-- **Late interest is written on a yearly basis.** "1.5% per month" on its own is capped at [5% per year](https://laws-lois.justice.gc.ca/fra/lois/I-15/TexteComplet.html). Write "1.5% per month, that is, 18% per year".
+- **Late interest is written on a yearly basis.** "1.5% per month" on its own is capped at [5% per year](https://laws-lois.justice.gc.ca/fra/lois/I-15/TexteComplet.html). Write "1.5% per month, that is, 18% per year". Stay reasonable: a judge can reduce an [abusive](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:1623) clause. In 2025, the Small Claims Division cut 36% to 15% (2025 QCCQ 2384).
 
 ### The legal hypothec, your best protection
 

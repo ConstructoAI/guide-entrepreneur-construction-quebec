@@ -91,7 +91,7 @@ Sans clause à ce sujet, le client [n'a rien à payer](https://www.legisquebec.g
 
 - **La retenue de 10 % n'est pas dans la loi.** Elle existe seulement si le contrat la prévoit. Le client peut toutefois retenir une [somme suffisante](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:2111) pour corriger les défauts apparents et pour couvrir les [sous-traitants qui lui ont dénoncé leur contrat](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:2123).
 - **Avec chaque demande de paiement**, remettez au client l'[état des sommes payées et dues](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:2122) aux sous-traitants et aux fournisseurs. C'est une obligation pour un immeuble.
-- **Les intérêts de retard s'écrivent sur une base annuelle.** « 1,5 % par mois » tout seul est plafonné à [5 % par année](https://laws-lois.justice.gc.ca/fra/lois/I-15/TexteComplet.html). Écrivez « 1,5 % par mois, soit 18 % par année ».
+- **Les intérêts de retard s'écrivent sur une base annuelle.** « 1,5 % par mois » tout seul est plafonné à [5 % par année](https://laws-lois.justice.gc.ca/fra/lois/I-15/TexteComplet.html). Écrivez « 1,5 % par mois, soit 18 % par année ». Restez raisonnable : un juge peut réduire une clause [abusive](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:1623). En 2025, la division des petites créances a ramené 36 % à 15 % (2025 QCCQ 2384).
 
 ### L'hypothèque légale, votre meilleure protection
 

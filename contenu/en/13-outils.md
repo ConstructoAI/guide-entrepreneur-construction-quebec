@@ -1,6 +1,6 @@
 ## 13. Tools
 
-Buy what works every week, rent the rest and sort out the office before the paperwork buries you. At the start, four things are enough for administration: accounting software, a bid template, a cloud folder for each project and a simple way to record hours.
+Buy what you use every week, rent the rest and sort out the office before the paperwork buries you. At the start, four things are enough for administration: accounting software, a bid template, a cloud folder for each project and a simple way to record hours.
 
 ### Buying or renting
 
@@ -13,10 +13,10 @@ Purchase price of $1,800, rental at $90 a day: the break-even point is 1,800 ÷ 
 | Need | Buy early | Rent at the start |
 | --- | --- | --- |
 | Measuring and marking | Line laser, levels, tape measures, moisture meter | Rotary laser, optical level |
-| Cutting and drilling | Circular saw, mitre saw, jobsite table saw, reciprocating saw, drills | Concrete saw, core drill, jackhammer |
+| Cutting and drilling | Circular saw, mitre saw, job site table saw, reciprocating saw, drills | Concrete saw, core drill, jackhammer |
 | Fastening | Nailers, compressor, impact drivers | Specialized nailers |
 | Access | Stepladders and ladders in good condition | Scaffolding, lift, material hoist |
-| Protecting people | Hard hats, glasses, hearing and respiratory protection, harnesses, first-aid kit, extinguishers | Temporary guardrails |
+| Protecting people | Hard hats, glasses, hearing and respiratory protection, harnesses, first aid kit, extinguishers | Temporary guardrails |
 | Keeping clean and dry | HEPA vacuum, tarps, floor protection | Dehumidifier, site heater, dumpster |
 
 :::expert What a piece of equipment really costs per hour
@@ -24,7 +24,7 @@ Purchase price of $1,800, rental at $90 a day: the break-even point is 1,800 ÷ 
 
 Fictional example: a pickup bought for $60,000 resells for $20,000 after 5 years, or $8,000 a year. Insurance, fuel and maintenance add $9,000. With 1,360 hours billed per year, it costs 17,000 ÷ 1,360 = **$12.50 an hour**.
 
-Bill this amount to each project, like a rented machine. Otherwise, your small contracts pay for the wear caused by the big ones.
+Bill this amount to each project, like a rented machine. Otherwise, your small contracts pay for the wear caused by the big ones. Then take this pickup out of your overhead, so that you do not count it twice.
 :::
 
 ### Protecting your tools
@@ -33,7 +33,7 @@ Bill this amount to each project, like a rented machine. Otherwise, your small c
 - **Mark everything**, with an engraving and a colour specific to your company.
 - **Leave nothing in the truck overnight.** On site, use a locked and anchored job box.
 - **Check your insurance policy.** Ask in writing whether your tools are covered away from your premises and in a vehicle.
-- **Inspect before use** ladders, harnesses, slings and extension cords. Defective equipment leaves the site the same day.
+- **Inspect your gear before use**: ladders, harnesses, slings and extension cords. Defective equipment leaves the site the same day.
 
 ### Trucks and trailers
 
@@ -57,6 +57,8 @@ Insure each vehicle for commercial use. If the company name appears on it, the R
 
 The CCQ monthly report is filed [only electronically](https://www.ccq.org/fr-CA/loi-r20/etre-employeur/rapport-mensuel). The CCQ publishes the [list of authorized software and payroll services](https://www.ccq.org/-/media/Project/Ccq/Ccq-Website/PDF/ChantiernumeriCCQ/Fournisseurs-homologues.pdf): it includes Acomba, Avantage, Maestro, Desjardins Employeur D and Nethris, among others. Check it before you buy.
 
+To measure on a PDF plan, the free version of [PDF-XChange Editor](https://www.pdf-xchange.com/product/pdf-xchange-editor) is often enough. It sets the scale of the plan and measures distances, perimeters and areas, even for business use. The paid features are flagged in the menus: without a licence, they add a watermark to your pages. The software runs on Windows.
+
 Five questions to ask before you pay for software:
 
 1. Can I export all my data if I leave?
@@ -65,8 +67,29 @@ Five questions to ask before you pay for software:
 4. Does it work on site, without a network?
 5. What is the total cost per year, including training?
 
-:::astuce Two free tools, for the sake of transparency
-[Constructo AI](https://constructoai.ca/), which offers this guide, is paid management software for construction. The company also publishes a [free jobsite calculator](https://constructoai.github.io/calculatrice-chantier/), in feet-inches-fractions and in metric. Other vendors offer comparable products: try at least two of them with a real project before you choose.
+:::astuce Full disclosure: who offers this guide
+[Constructo AI](https://constructoai.ca/), which offers this guide, is paid management software for construction. The company also publishes a [free job site calculator](https://constructoai.github.io/calculatrice-chantier/), in feet-inches-fractions and in metric. Other vendors offer comparable products: try at least two of them with a real project before you choose.
+:::
+
+### Online load calculations
+
+These sites help you estimate the size of a beam or the thickness of a wall before you give a price. None of them replaces the engineer when the law requires one ([section 5](#ch05)).
+
+| To work out | Tool | Good to know |
+| --- | --- | --- |
+| Snow, wind and earthquake loads | [Jabacus](https://jabacus.com/engineering/c_nbc2020_index.php), including its page on [snow](https://jabacus.com/engineering/nbc2020/snow.php) | Requires an account. The free version is limited: choosing your city from the list takes a subscription, from $17 a month |
+| A joist, a beam, a header or a post | [ForteWEB](https://forteweb.com/), by Weyerhaeuser | Free, with an account. It sizes one member at a time, but not rafters. First choose the [2020 Canadian code](https://www.forteweb.com/Help/Content/D_Design%20Concepts/building_code.htm) |
+| An engineered wood member | [Nordic Sizer](https://www.nordic.ca/fr/logiciel-nordic-sizer), by a Québec manufacturer | Reserved for designers and distributors of its products |
+| A complete floor, hangers included | [iStruct](https://www.strongtie.com/digital-solutions/software/istruct), by Simpson Strong-Tie | For designers and [lumber distributors](https://www.nordic.ca/fr/logiciel-istruct). Ask your lumber dealer for this calculation |
+| The seismic hazard of a piece of land | [Natural Resources Canada tool](https://earthquakescanada.nrcan.gc.ca/hazard-alea/interpolat/nbc-cnb-fr.php) | Free and official. This data is for the engineer |
+| The real insulation value of a wall, studs included | [Effective R](https://effectiver.ca/), by the Canadian Wood Council | Follows section 9.36 of the national code |
+
+The snow and wind values for your city are in Appendix C of the Code, which is free in electronic form ([section 16](#ch16)).
+
+:::attention Three checks before you rely on them
+- **The edition.** Choose the 2020 Code. The 2015 one counts only if the work starts before October 17, 2027. For a small building, ask the city which edition it applies ([section 5](#ch05)).
+- **Québec.** Jabacus, ForteWEB and Effective R follow the national code, without Québec's changes.
+- **The signature.** A beam outside the Part 9 tables requires an engineer, even if the software accepts it.
 :::
 
 ### Protecting yourself from fraud

@@ -1,12 +1,12 @@
 ## 8. Trouver des clients
 
-Les clients choisissent d'abord quelqu'un qui répond vite, clairement et par écrit. Dans un [sondage de Soumission Rénovation](https://soumissionrenovation.ca/fr/blogue/communique-de-presse-renovation-au-quebec-bilan-2026-et-previsions-2027) de novembre 2026, 56 % des propriétaires disent tenir compte de la clarté des échanges et de la soumission. Le prix le plus bas compte pour 19 %.
+Les clients choisissent d'abord quelqu'un qui répond vite, clairement et par écrit. Dans un [sondage de Soumission Rénovation](https://soumissionrenovation.ca/fr/blogue/communique-de-presse-renovation-au-quebec-bilan-2026-et-previsions-2027) de novembre 2026, 56 % des propriétaires disent tenir compte de la clarté des échanges et de la soumission. Seulement 19 % tiennent compte du prix le plus bas.
 
 ### Choisir son terrain
 
 On se souvient d'un spécialiste, pas de quelqu'un qui « fait de tout ». Décrivez votre créneau en une phrase, avec un type de projet, une taille et un territoire : « agrandissements et sous-sols de 40 000 $ à 150 000 $, à moins de 45 minutes de Sherbrooke ».
 
-Regardez ensuite où va la demande. En 2026, les travaux qui protègent la maison ont pris les devants sur l'embellissement.
+Regardez ensuite où va la demande. En 2026, les travaux qui protègent la maison ont pris le pas sur l'embellissement.
 
 :::figure demande | Variation du nombre de demandes de soumission au Québec, de janvier à octobre 2026 par rapport à la même période de 2025, selon [Soumission Rénovation](https://soumissionrenovation.ca/fr/blogue/communique-de-presse-renovation-au-quebec-bilan-2026-et-previsions-2027). L'indice repose sur près de 250 000 demandes d'une seule plateforme : c'est une tendance, pas un portrait complet du marché.
 :::
@@ -21,7 +21,7 @@ La même source prévoit une hausse des demandes de 5 à 8 % en 2027. Autre rep�
 - [ ] Adresse courriel au nom de l'entreprise
 - [ ] Dix photos avant et après, avec l'accord des clients
 - [ ] Une réponse le jour même à chaque nouvelle demande, même pour dire « je vous rappelle jeudi »
-- [ ] Un modèle de soumission propre et lisible ([section 9](#ch09))
+- [ ] Un modèle de soumission propre et lisible ([section 15](#ch15))
 
 ### Les canaux, du moins cher au plus cher
 
@@ -96,17 +96,17 @@ Le client refuse un contrat écrit, propose de payer sans taxes, a déjà renvoy
 
 Demandez l'avis pendant la visite de fin de chantier, quand le client est content. Répondez à tous les avis, surtout aux mauvais : restez factuel, bref et poli, car ce sont les prochains clients qui vous lisent. N'achetez et n'inventez jamais d'avis. Une [représentation fausse ou trompeuse](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1#se:219) est interdite par la Loi sur la protection du consommateur.
 
-Attention aussi au porte-à-porte et à la sollicitation à domicile : ils exigent un permis de commerçant itinérant ([section 10](#ch10)).
+Attention aussi au porte-à-porte et à la sollicitation à domicile : ils exigent un permis de commerçant itinérant. Un contrat de portes, de fenêtres, d'isolation, de toiture ou de revêtement extérieur aussi, s'il est signé chez le client, même quand c'est lui qui vous a appelé. Faites-le signer à votre bureau ([section 10](#ch10)).
 
 ### Publicité, courriels et appels : les règles
 
-- **Numéro de licence :** il va dans [toute publicité](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:57_1), même sur [vos réseaux personnels](https://www.rbq.gouv.qc.ca/vous-etes/entrepreneur/vos-obligations/la-licence/afficher-votre-licence/) si vous y offrez vos services. L'oublier expose une société à une [amende de 4 337 $ à 21 699 $](https://www.rbq.gouv.qc.ca/lois-reglements-et-codes/penalites-financieres/amendes/) en 2027.
+- **Numéro de licence :** il va dans [toute publicité](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:57_1), même sur [vos réseaux personnels](https://www.rbq.gouv.qc.ca/vous-etes/entrepreneur/vos-obligations/la-licence/afficher-votre-licence/) si vous y offrez vos services. L'oublier expose une société à une sanction de [1 500 $ par jour](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:159_3) et, dans les cas graves, à une [amende de 4 337 $ à 21 699 $](https://www.rbq.gouv.qc.ca/lois-reglements-et-codes/penalites-financieres/amendes/) en 2027.
 - **Logos officiels :** n'affichez ni celui de la RBQ ni le [drapeau du Québec](https://www.rbq.gouv.qc.ca/vous-etes/entrepreneur/vos-obligations/la-licence/afficher-votre-licence/).
 - **Prix annoncé :** c'est le [prix total](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1#se:224), sauf les taxes. Aucun frais ne s'ajoute ensuite.
 - **Avis en ligne :** demander un avis est permis. Offrir un rabais en échange est [interdit par Google](https://support.google.com/contributionpolicy/answer/7400114?hl=fr). Depuis juin 2026, aucune clause ne peut [empêcher un client](https://www.legisquebec.gouv.qc.ca/fr/document/rc/P-40.1,%20r.%203#se:25_11) de publier le sien.
 - **Photos et témoignages :** il faut [l'accord de la personne](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1#se:238_1) pour utiliser son image, son nom ou sa voix. Faites-le signer.
 - **Courriels :** vous pouvez relancer un client pendant [2 ans](https://fightspam-combattrelepourriel.ised-isde.canada.ca/site/loi-canadienne-anti-pourriel/fr/obtenir-consentement-pour-envoyer-courriels) après l'achat. Pour une personne qui a seulement demandé un renseignement, c'est 6 mois. Ajoutez toujours un lien de désabonnement.
-- **Appels de vente :** inscrivez-vous d'abord à la [liste des numéros exclus](https://lnnte-dncl.gc.ca/fr/Organisation/Foire-aux-questions). Vous pouvez ensuite appeler vos clients des [18 derniers mois](https://lnnte-dncl.gc.ca/fr/Organisation/Exemptions).
+- **Appels de vente :** inscrivez d'abord l'entreprise comme télévendeur auprès de la [Liste nationale des numéros exclus](https://lnnte-dncl.gc.ca/fr/Organisation/Foire-aux-questions). Vous pouvez ensuite appeler vos clients des [18 derniers mois](https://lnnte-dncl.gc.ca/fr/Organisation/Exemptions). Pour appeler d'autres personnes, il faut aussi un abonnement payant à la liste.
 
 ### Vendre au public : gouvernement, écoles, hôpitaux, municipalités
 
@@ -115,14 +115,14 @@ Ces clients sont solvables, publient leurs besoins et montrent les prix de vos c
 | Valeur du contrat de construction | Gouvernement, santé, éducation | Municipalités |
 | --- | --- | --- |
 | Moins de 25 000 $ | [Au choix de l'organisme](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.1#se:14) : gré à gré, invitation ou appel d'offres | Gré à gré, selon les règles de la ville |
-| 25 000 $ à 138 999 $ | Au choix de l'organisme | [Invitation d'au moins 2 entreprises](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.01#se:30), sauf si le règlement de la ville permet le gré à gré en alternance |
+| 25 000 $ à 138 999 $ | Au choix de l'organisme | [Invitation d'au moins 2 entreprises](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.01#se:80), sauf si le règlement de la ville permet le gré à gré en alternance |
 | 139 000 $ et plus | [Appel d'offres public](https://cdn-contenu.quebec.ca/cdn-contenu/adm/org/sous-secretariat-marches-publics/bulletins-info-marches-publics/2026/volume28-numero1-janvier2026.pdf) | [Procédure ouverte à tous](https://www.quebec.ca/gouvernement/gestion-municipale/gestion-contrats-municipaux/sollicitation-adjudication/types-procedures) |
 
 Ces seuils valent jusqu'au 31 décembre 2027. Pour commencer :
 
 1. **Étudiez les contrats déjà accordés** au [SEAO](https://www.quebec.ca/gouvernement/faire-affaire-gouvernement/preparer-marches-publics/occasions-affaires), le système électronique d'appel d'offres. Vous y voyez qui gagne, et à quel prix.
 2. **Inscrivez-vous au répertoire des fournisseurs** du SEAO. Les acheteurs s'en servent pour choisir qui inviter sous 139 000 $.
-3. **Présentez-vous** aux services des bâtiments de votre ville, du centre de services scolaire et du centre de santé. En gré à gré, l'organisme doit [privilégier les entreprises de la région](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.1#se:14_3) et les faire alterner.
+3. **Présentez-vous** aux services des bâtiments de votre ville, du centre de services scolaire et du centre de santé. En gré à gré, un ministère, une école ou un hôpital doit [privilégier les entreprises de la région](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.1#se:14_3) et les faire alterner. Dans une ville, c'est le [règlement sur la gestion contractuelle](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.01#se:8) qui prévoit la rotation : demandez-le.
 4. **Obtenez votre attestation de Revenu Québec.** Elle est exigée pour tout contrat public de construction de [25 000 $ ou plus](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-65.1,%20r.%205#se:40_1), et doit être délivrée avant la clôture de l'appel d'offres.
 5. **Commencez petit.** Un premier contrat bien exécuté compte plus qu'un gros contrat raté : un [rendement insatisfaisant](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-65.1,%20r.%205#se:8) peut vous écarter du même organisme pendant 2 ans.
 

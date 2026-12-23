@@ -20,7 +20,7 @@ Dix modèles à copier ou à télécharger en Word, de la soumission à la mise 
 :::avis Sept limites à connaître
 - **Un avocat d'abord.** Ces modèles donnent une base solide pour des cas simples. Faites relire le contrat et le sous-contrat une fois, avant le premier usage.
 - **Pas pour la vente itinérante.** Si vous sollicitez un particulier chez lui, ou s'il signe chez lui, il peut vous falloir un permis, des mentions obligatoires et des annexes ([section 10](#ch10)).
-- **Attention à l'acceptation par courriel.** Si un particulier accepte à distance, ne prenez aucun paiement avant d'avoir fait les travaux, sauf par carte de crédit. Remettez-lui un exemplaire du contrat [dans les 15 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1#se:54_7).
+- **Attention à l'acceptation par courriel.** Si un particulier accepte à distance, ne prenez aucun paiement avant d'avoir fait les travaux, sauf par carte de crédit. Remettez-lui un exemplaire du contrat [dans les 15 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1#se:54_7). Sinon, il peut l'annuler ([section 10](#ch10)).
 - **Travaux dans plus de 2 mois.** L'acompte d'un particulier va alors dans un compte en fidéicommis ([section 10](#ch10)).
 - **Pas pour une maison neuve.** La garantie de GCR ajoute ses propres documents ([section 7](#ch07)).
 - **Pas pour un contrat public à paiements rapides.** Les dates de paiement, les refus et la retenue y sont fixés par règlement ([section 10](#ch10)).
@@ -72,7 +72,7 @@ Le prix est ajusté selon le coût réel de ce que le client choisit.
 #### Non compris
 
 - [Permis et frais municipaux]
-- [Amiante, moisissures, plomb ou sol contaminé]
+- [Tests et retrait d'amiante, de moisissures, de plomb ou de sol contaminé]
 - [Correction de défauts cachés dans les murs, les planchers ou le sol]
 - [Peinture, terrassement, déplacement des meubles]
 
@@ -83,6 +83,7 @@ Le prix est ajusté selon le coût réel de ce que le client choisit.
 - **Retard de paiement :** intérêt de [1,5 %] par mois, soit [18 %] par année.
 - **Changements :** aucun changement sans avenant écrit et signé. Tarif de [montant] l'heure par personne. Matériaux et sous-traitants au coût, plus [pourcentage].
 - **Assurance responsabilité civile :** [montant] par événement, preuve sur demande.
+- **Code appliqué :** [Code de construction du Québec, chapitre Bâtiment, édition 2020 modifiée, ou édition adoptée par la ville].
 
 #### Acceptation
 
@@ -107,7 +108,7 @@ L'Entrepreneur exécute les travaux décrits ici, à [adresse de l'immeuble] : [
 
 Les documents suivants font partie du contrat : [soumission no et date], [plans, numéros et dates], [devis]. S'ils se contredisent, le présent contrat a priorité.
 
-Ne sont pas compris : [permis, peinture, terrassement, décontamination, autre].
+Ne sont pas compris : [permis, si le Client s'en charge à l'article 7], [tests et retrait d'amiante, de moisissures ou de plomb], [peinture, terrassement, autre].
 
 #### 2. Le prix
 
@@ -138,7 +139,7 @@ Le délai est prolongé du temps réellement perdu à cause d'un changement dema
 
 #### 5. Les changements
 
-Aucun changement n'est exécuté sans avenant écrit et signé d'avance, qui indique le prix et l'effet sur le calendrier.
+Aucun changement n'est exécuté sans avenant écrit et signé d'avance, qui indique le prix ou les taux applicables, et l'effet sur le calendrier.
 
 Sans prix fixe, les travaux ajoutés sont facturés [montant] l'heure par personne. Les matériaux et les sous-traitants sont facturés au coût, plus [pourcentage].
 
@@ -146,11 +147,11 @@ Sans prix fixe, les travaux ajoutés sont facturés [montant] l'heure par person
 
 Si l'Entrepreneur découvre une condition impossible à voir avant les travaux, comme de la pourriture, de l'amiante ou un sol instable, il arrête la partie touchée et avise le Client le jour même.
 
-Il propose ensuite un avenant. Le Client peut l'accepter, confier cette partie à quelqu'un d'autre ou mettre fin au contrat selon l'article 11.
+Corriger cette condition est aux frais du Client. L'Entrepreneur lui propose un avenant, à prix fixe ou aux taux de l'article 5. Le Client peut l'accepter, confier cette partie à quelqu'un d'autre ou mettre fin au contrat selon l'article 11.
 
 #### 7. Les permis et les règles
 
-[L'Entrepreneur ou le Client] obtient et paie le permis de construction. L'Entrepreneur respecte le Code de construction, les règlements de la ville et les règles de santé et de sécurité.
+[L'Entrepreneur ou le Client] obtient et paie le permis de construction. Aucun travail qui exige ce permis ne commence avant sa délivrance. L'Entrepreneur respecte [le Code de construction du Québec, chapitre Bâtiment, édition 2020 modifiée, ou l'édition adoptée par la ville], les règlements de la ville et les règles de santé et de sécurité.
 
 #### 8. Les engagements du Client
 
@@ -174,7 +175,7 @@ Les garanties de la loi s'appliquent. L'Entrepreneur répond notamment des malfa
 
 Le Client peut mettre fin au contrat en tout temps par un avis écrit. Il paie alors, en proportion du prix convenu, les dépenses engagées, les travaux exécutés et les matériaux qui lui sont remis et qu'il peut utiliser. L'Entrepreneur rembourse les avances qui dépassent ce qu'il a gagné.
 
-L'Entrepreneur peut mettre fin au contrat seulement pour un motif sérieux, comme un défaut de paiement. Il donne d'abord un avis écrit et [10] jours pour corriger la situation. Il protège ensuite les lieux.
+L'Entrepreneur peut mettre fin au contrat seulement pour un motif sérieux, et jamais à contretemps (articles 1604, 2126 et 2129 du Code civil du Québec). Si le motif est un manquement du Client, comme un versement important impayé, l'Entrepreneur lui envoie d'abord un avis écrit et un état de compte. Le Client a 30 jours après les avoir reçus pour corriger la situation. Pendant ce temps, l'Entrepreneur peut suspendre les travaux. Il protège les lieux avant de partir.
 
 #### 12. Les désaccords
 
@@ -221,7 +222,7 @@ L'avenant se signe **avant** d'exécuter le changement. Sans signature, vous ris
 | Main-d'œuvre | [nombre] heures à [montant] | [montant] |
 | Matériaux | [liste ou facture jointe] | [montant] |
 | Sous-traitants | [nom et soumission jointe] | [montant] |
-| Majoration | [pourcentage] | [montant] |
+| Majoration sur les matériaux et les sous-traitants | [pourcentage] | [montant] |
 | **Total de l'avenant** | | **[montant]** |
 
 #### L'effet sur le contrat
@@ -243,7 +244,7 @@ Les autres conditions du contrat ne changent pas. Le travail commence après la 
 | Entrepreneur | | | |
 :::
 
-Le sous-contrat dit qui fait quoi, et surtout quels papiers doivent arriver avant l'argent. La liste reprend les vérifications des sections [3](#ch03), [4](#ch04), [6](#ch06) et [7](#ch07).
+Le sous-contrat dit qui fait quoi, et surtout quels papiers doivent arriver avant l'argent. La liste reprend les vérifications des sections [2](#ch02), [3](#ch03), [4](#ch04), [6](#ch06) et [7](#ch07).
 
 :::modele Sous-contrat | sous-contrat
 Entre **[nom légal de votre entreprise]**, [adresse], NEQ [numéro], licence RBQ [numéro], ci-après « l'Entrepreneur »,
@@ -262,8 +263,8 @@ Documents remis au Sous-traitant : [plans et devis, numéros et dates]. Non comp
 
 - Prix fixe de [montant] avant taxes.
 - Le Sous-traitant envoie sa demande de paiement au plus tard le [25] du mois.
-- L'Entrepreneur paie dans les [30] jours, si les documents de l'article 4 sont au dossier.
-- Une retenue de [10 %] s'applique. Elle est libérée [30] jours après la réception des travaux, une fois les déficiences corrigées et les derniers documents remis.
+- L'Entrepreneur paie dans les [30] jours qui suivent la réception de cette demande, si les documents de l'article 4 sont au dossier.
+- Une retenue de [10 %] s'applique. Elle est libérée [35] jours après la fin de tout le projet, une fois les déficiences corrigées et les derniers documents remis.
 
 #### 3. Le calendrier
 
@@ -379,8 +380,8 @@ La demande de paiement comprend l'état des sommes dues aux sous-traitants et au
 | Ligne | Montant |
 | --- | ---: |
 | A. Valeur faite à ce jour | [montant] |
-| B. Moins la retenue de [10 %] sur la ligne A | [montant] |
-| C. Moins le total avant taxes des demandes précédentes | [montant] |
+| B. Moins la retenue de [10 %] sur la ligne A, si le contrat en prévoit une | [montant] |
+| C. Moins l'acompte et le total avant taxes des demandes précédentes | [montant] |
 | D. À payer avant taxes (A moins B moins C) | [montant] |
 | TPS, 5 % de la ligne D | [montant] |
 | TVQ, 9,975 % de la ligne D | [montant] |
@@ -460,7 +461,7 @@ La quittance se signe à chaque paiement. Elle vise seulement la somme reçue, s
 
 #### Cochez une seule case
 
-- ☐ **Quittance partielle.** Elle vise seulement la somme reçue. Restent dus la retenue de [montant] et ce qui sera fourni après cette date.
+- ☐ **Quittance partielle.** Elle vise seulement la somme reçue. Restent dus la retenue de [montant], [les sommes déjà facturées mais impayées ou contestées : montants] et ce qui sera fourni après cette date.
 - ☐ **Quittance finale.** La somme reçue règle tout ce qui était dû pour ce projet.
 
 #### Les déclarations
@@ -535,7 +536,7 @@ Notre facture de [montant], taxes comprises, devait être payée au plus tard le
 
 **Nous vous mettons en demeure de nous payer [montant], plus l'intérêt de [18 %] par année prévu au contrat, dans les [10] jours qui suivent la réception de cette lettre.**
 
-Le paiement se fait par [virement à cette adresse, ou chèque à cette adresse].
+Le paiement se fait par [virement Interac à l'adresse courriel, ou chèque au nom légal de l'entreprise, à l'adresse postale].
 
 Si nous n'avons pas reçu le paiement dans ce délai, nous exercerons nos recours sans autre avis. Ils comprennent [la publication d'une hypothèque légale sur l'immeuble et] une demande en justice.
 

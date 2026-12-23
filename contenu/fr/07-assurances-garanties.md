@@ -32,12 +32,14 @@ Ce sont vos contrats qui l'exigent. Et sans assurance, un seul dégât d'eau peu
 | **Responsabilité civile générale** | Les dommages causés aux autres. Exemple de l'[APCHQ](https://media.apchq.com/download/a65909be19a80b129e88c759faaa2f39b25a8d36.pdf) : un tuyau coupé, 75 000 $ de dégâts d'eau | Avant le premier chantier |
 | **Chantier, tous risques** | Le vol, l'incendie ou le vandalisme sur l'ouvrage et les matériaux | Maison neuve, agrandissement, grosse rénovation |
 | **Automobile** | Les dommages causés avec vos véhicules | Avant le premier déplacement |
-| **Outils et équipement** | Le vol et le bris | Option à demander, elle n'est pas toujours comprise |
+| **Outils et équipement** | Le vol et le bris | Option à demander : elle n'est pas toujours comprise |
 | **Erreurs et omissions** | L'erreur dans un plan ou un conseil | Si vous faites de la conception-construction |
 | **Cyberrisques** | Les suites d'une attaque informatique | Si vous gardez les données de vos clients |
 | **Complémentaire** | Ce qui dépasse la limite des autres polices | Contrats qui demandent 5 ou 10 millions |
 
 Et vous? La CNESST ne couvre pas automatiquement un propriétaire. Regardez la protection personnelle ([section 4](#ch04)) et une assurance invalidité.
+
+**Avant la livraison, le risque est à vous.** Si vous fournissez les matériaux et que l'ouvrage brûle avant d'être livré, vous [en supportez la perte](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:2115), sauf si c'est la faute du client ou s'il tarde à le recevoir. C'est la première raison de prendre une assurance chantier.
 
 Pour l'assurance chantier, un assureur publie un [ordre de grandeur](https://www.desjardins.com/fr/entreprises/conseils/assurance-chantier.html) : de 79 $ à 250 $ par mois pour une police qui couvre tous vos chantiers. Pour un seul gros projet, c'est de 833 $ à 2 500 $ par mois. Ces montants visent une entreprise de 1 000 000 $ de revenus. Aucun prix fiable n'est publié pour la responsabilité civile : comparez trois offres.
 
@@ -95,6 +97,7 @@ L'[accord d'indemnisation](https://suretycanada.com/SAC-FR/SAC-FR/Surety-Bonds-F
 | Duplex à quintuplex neuf, hors copropriété divise | Oui |
 | Copropriété divise neuve, au plus 4 logements superposés | Oui |
 | Copropriété plus haute | Non |
+| Immeuble locatif de 6 logements et plus | Non |
 | [Rénovation, agrandissement, garage séparé](https://www.garantiegcr.com/fr/entrepreneurs/enregistrement/) | Non |
 
 :::attention Aider un autoconstructeur peut faire de vous l'entrepreneur général
@@ -103,7 +106,7 @@ Si vous [organisez ou coordonnez](https://www.garantiegcr.com/fr/entrepreneurs/e
 
 Pour obtenir l'accréditation :
 
-1. **Montez le dossier.** Il faut des états financiers vérifiés ou une mission d'examen d'un CPA : un simple « avis au lecteur » est [refusé](https://www.garantiegcr.com/fr/entrepreneurs/accreditation/). Ajoutez le bilan personnel de chaque dirigeant et la preuve de votre demande à la RBQ.
+1. **Montez le dossier.** Il faut des états financiers vérifiés, ou au moins examinés par un CPA (une « mission d'examen ») : un simple « avis au lecteur » est [refusé](https://www.garantiegcr.com/fr/entrepreneurs/accreditation/). Une entreprise qui commence peut fournir un bilan d'ouverture. Ajoutez le bilan personnel de chaque dirigeant et la preuve de votre demande à la RBQ.
 2. **Laissez GCR l'analyser.** Elle vérifie aussi le crédit personnel des dirigeants.
 3. **Déposez les garanties** demandées.
 4. **Recevez la licence.** GCR envoie le certificat à la RBQ, qui délivre la licence. GCR active ensuite l'accréditation.
@@ -129,9 +132,11 @@ Les garanties peuvent combiner épargne, hypothèque, caution d'un tiers ou d'un
 
 - **Montants maximums pour une maison :** [300 000 $](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208#se:13) pour terminer ou corriger, 50 000 $ pour les acomptes et 6 000 $ pour le relogement. Dans un plex, c'est 200 000 $ par logement.
 - **Enregistrement du bâtiment :** au [premier de ces trois moments](https://www.garantiegcr.com/fr/entrepreneurs/enregistrement/), soit la signature du contrat, le permis ou le début des travaux.
-- **Inspections de GCR :** [au moins 2](https://www.garantiegcr.com/en/3inspections/) par bâtiment en 2027, et au moins 3 en 2029.
+- **Acomptes :** déclarez chacun à GCR, sur son formulaire, [dès que vous le recevez](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208).
+- **Inspections de GCR en 2027 :** [au moins 2 par bâtiment](https://www.garantiegcr.com/app/uploads/2025/11/programme-dinspection-2025-2029-de-gcr-vf_v2.pdf), et 3 pour une nouvelle entreprise, dont une avant la fermeture des murs. Ce sera 3 pour tous en 2029.
 - **Avant la remise des clés :** une [inspection préréception](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208#se:17) obligatoire, faite avec le client. Les corrections se terminent dans les 6 mois.
 - **En cas de réclamation :** vous avez d'abord [15 jours](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208#se:18) pour agir. Réglez tout de suite ce qui peut l'être, car les réclamations reconnues deviennent [publiques](https://www.garantiegcr.com/fr/repertoire-des-entreprises-accreditees/).
+- **Vous contestez une décision de GCR?** Demandez l'[arbitrage](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208#se:19) dans les 30 jours après l'avoir reçue par courrier recommandé. Après, GCR peut faire corriger les travaux à vos frais. La décision de l'arbitre est [finale](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208#se:20), et vous payez la [moitié des frais](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208#se:21) si c'est vous qui la demandez.
 - **Ce qui n'est pas couvert :** le [terrassement, les allées, la piscine, les sols contaminés](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208#se:12) et les fissures normales des matériaux.
 
 :::expert Préparer son dossier financier d'avance
@@ -139,15 +144,15 @@ GCR et les compagnies de cautionnement regardent les mêmes chiffres. Le [règle
 
 | Ratio | Cible |
 | --- | ---: |
-| Fonds de roulement | 1,15 |
-| Endettement | 80 % |
-| Valeur nette, par rapport au chiffre d'affaires | 10 % |
-| Bénéfice brut | 18 % |
-| Bénéfice net | 5 % |
+| Fonds de roulement (actif ÷ passif, à court terme) | au moins 1,15 |
+| Endettement | au plus 80 % |
+| Valeur nette, par rapport au chiffre d'affaires | au moins 10 % |
+| Bénéfice brut | au moins 18 % |
+| Bénéfice net | au moins 5 % |
 
 - Demandez une mission d'examen à votre CPA au moins un an avant d'en avoir besoin.
 - Laissez une partie des profits dans l'entreprise.
 - Vérifiez vos associés : la faillite d'une entreprise de construction dans les [3 dernières années](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208#se:78) nuit à la demande.
 
-**Vous êtes le sous-traitant d'un sous-traitant sur un contrat public?** Avisez l'entrepreneur général par écrit [dans les 60 jours](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-65.1,%20r.%205) qui suivent le début de vos travaux. Sans cet avis, vous perdez votre recours contre la caution.
+**Vous êtes sous-traitant ou fournisseur sur un contrat public cautionné?** Si votre contrat n'est pas avec l'entrepreneur général, avisez-le par écrit dans les [60 jours](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-65.1,%20r.%205) qui suivent le début de vos travaux ou de vos livraisons. Nommez l'ouvrage, votre contrat, le sous-traitant et l'organisme public. Dans tous les cas, envoyez une demande de paiement à la caution **et** à l'entrepreneur général dans les **120 jours** qui suivent la fin de vos travaux. Pour une retenue, les 120 jours partent de la date où elle devait être payée. Sans ces avis, vous perdez votre recours contre la caution. Pour une ville, lisez le texte du cautionnement : les délais peuvent être différents.
 :::

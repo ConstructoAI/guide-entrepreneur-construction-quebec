@@ -11,12 +11,12 @@ Un guide gratuit pour démarrer et gérer une entreprise de construction au Qué
 ## Ce qu'il contient
 
 - **Démarrer** : plan d'affaires, licence RBQ, CCQ, CNESST, permis, taxes, assurances et garanties
-- **Vendre** : trouver des clients, calculer son taux horaire, soumissionner, signer, se faire payer
+- **Vendre** : trouver des clients, calculer son taux horaire, répartir le coût d'une maison neuve, soumissionner, signer, se faire payer
 - **Réaliser** : gérer le chantier, bâtir son équipe, choisir ses outils
 - **Grandir** : liquidités, impôts, financement, relève
-- **Consulter** : calendrier de 2027, glossaire français-anglais, numéros utiles
+- **Consulter** : calendrier de 2027, glossaire français-anglais, numéros utiles, table des lois et règlements cités
 
-Il comprend aussi cinq calculateurs, des listes à cocher et dix modèles Word : soumission, contrat, avenant, sous-contrat, journal de chantier, demande de paiement, réception, quittance, dénonciation de contrat et mise en demeure.
+Il comprend aussi six calculateurs, des listes à cocher et dix modèles Word : soumission, contrat, avenant, sous-contrat, journal de chantier, demande de paiement, réception, quittance, dénonciation de contrat et mise en demeure.
 
 | | Français | English |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Les questions ont été écrites pour ce guide. Elles ne viennent ni de la RBQ n
 
 ## À lire avant d'agir
 
-Le guide donne de l'information générale, vérifiée le 22 décembre 2026, avec les taux de 2027. Il ne remplace pas l'avis d'un avocat, d'un notaire ou d'un CPA. Ce n'est pas une publication de la RBQ, de la CCQ, de la CNESST ni d'un autre organisme public.
+Le guide donne de l'information générale, vérifiée le 23 décembre 2026, avec les taux de 2027. Il ne remplace pas l'avis d'un avocat, d'un notaire ou d'un CPA. Ce n'est pas une publication de la RBQ, de la CCQ, de la CNESST ni d'un autre organisme public.
 
 ## Signaler une erreur
 
@@ -63,6 +63,8 @@ node outils/tester_examen.mjs        # vérifie le tirage, les notes et les deux
 
 Deux autres outils : `liens_anglais.py` cherche la page anglaise d'une nouvelle source, et `verifier_liens.py` ouvre chaque lien et chaque article de loi cité.
 
+La table des lois de la section 16 se fait toute seule, à partir des liens du texte. Une loi citée pour la première fois demande seulement son titre officiel, dans `gabarit/lois.json`.
+
 **Ce qui change chaque année**
 
 | Quand | Quoi | Où |
@@ -73,7 +75,8 @@ Deux autres outils : `liens_anglais.py` cherche la page anglaise d'une nouvelle 
 | Fin avril | Salaires de la CCQ | Sections 3 et 9, `outils/dessiner.py` |
 | Chaque automne | Calendrier de l'année suivante | Section 16 |
 | 1er janvier et fin avril | Montants et délais cités dans les questions | `contenu/examen` |
-| À chaque révision | Date de vérification | `VERIFIE_LE` dans `outils/construire.py`, sections 0 et 16 |
+| Dès que des coûts réels sont connus | Parts d'une maison neuve | Section 9, `outils/dessiner.py` et `gabarit/calculs.js` |
+| À chaque révision | Date de vérification et historique des versions | `VERIFIE_LE` dans `outils/construire.py`, sections 0 et 16, ce fichier |
 
 ## Conditions d'utilisation
 
@@ -87,7 +90,7 @@ Le guide est gratuit. Vous pouvez le lire, l'imprimer, partager son lien et util
 
 A free guide to starting and running a construction company in Québec, for residential and small commercial work. Courtesy of [Constructo AI](https://constructoai.ca/).
 
-It covers the RBQ licence, the CCQ, the CNESST, permits, taxes, insurance, finding clients, bidding, contracts, getting paid, running the job site, hiring, tools and finances. It also includes five calculators, checklists, ten Word templates, the 2027 calendar and a French-English glossary.
+It covers the RBQ licence, the CCQ, the CNESST, permits, taxes, insurance, finding clients, bidding, contracts, getting paid, running the job site, hiring, tools and finances. It also includes six calculators, the cost breakdown of a new house, checklists, ten Word templates, the 2027 calendar, a French-English glossary and a table of the laws cited.
 
 - **[Read it online](https://constructoai.github.io/guide-entrepreneur-construction-quebec/en/)**
 - **[Download the PDF](quebec-construction-contractors-guide.pdf)**
@@ -95,7 +98,7 @@ It covers the RBQ licence, the CCQ, the CNESST, permits, taxes, insurance, findi
 
 **Practice exam.** The [practice exam](https://constructoai.github.io/guide-entrepreneur-construction-quebec/en/practice-exam/) draws 50, 100 or 200 questions at random from a bank of 1,000. It covers the four RBQ exams (administration, safety, project and site management, and carrying out work under subclass 1.1.1) and the rules of the GCR guarantee. Every answer is explained, with its source. The questions were written for this guide: they do not come from the RBQ or from GCR, which has no exam. Passing here does not guarantee that you will pass the RBQ exam.
 
-**Before you act.** The guide gives general information, checked on December 22, 2026, with 2027 rates. It does not replace advice from a lawyer, a notary or a CPA. It is not a publication of the RBQ, the CCQ, the CNESST or any other public body.
+**Before you act.** The guide gives general information, checked on December 23, 2026, with 2027 rates. It does not replace advice from a lawyer, a notary or a CPA. It is not a publication of the RBQ, the CCQ, the CNESST or any other public body.
 
 **Found a mistake?** [Open an issue](https://github.com/ConstructoAI/guide-entrepreneur-construction-quebec/issues) with the section, the passage to correct and a link to the official source.
 

@@ -1,6 +1,6 @@
 ## 1. Se lancer
 
-Une entreprise de construction se lance dans un ordre précis : un créneau, un budget, une forme juridique, puis les inscriptions. Comptez de quatre à six mois avant le premier contrat signé en règle. Les frais obligatoires tournent autour de 3 700 $, sans l'assurance, les outils ni le camion.
+Une entreprise de construction se lance dans un ordre précis : un créneau, un budget, une forme juridique, puis les inscriptions. Comptez de quatre à six mois avant le premier contrat signé en règle. En rénovation, les frais obligatoires tournent autour de 3 700 $, sans l'assurance, les outils ni le camion. Pour bâtir des maisons neuves, il faut aussi déposer au moins 125 000 $ de garanties ([section 7](#ch07)).
 
 ### Êtes-vous prêt?
 
@@ -14,7 +14,7 @@ Savoir bâtir ne suffit pas. Un entrepreneur général vend, estime, coordonne, 
 - [ ] Je suis prêt à passer une journée par semaine au bureau
 - [ ] Ma famille sait à quoi s'attendre
 
-Trois « non » ou plus? Travaillez encore un an chez un bon entrepreneur, ou associez-vous à quelqu'un qui comble vos trous.
+Trois « non » ou plus? Travaillez encore un an chez un bon entrepreneur, ou associez-vous à quelqu'un qui comble vos lacunes.
 
 ### Un plan d'affaires sur deux pages
 
@@ -26,8 +26,8 @@ Il sert d'abord à vous. Le banquier en demandera un plus long, mais ces répons
 | Pourquoi vous plutôt qu'un autre? | Soumission en cinq jours, un seul chantier à la fois, photos chaque vendredi |
 | Combien de contrats la première année? | Huit contrats de 60 000 $, soit 480 000 $ de ventes |
 | Combien coûte votre structure? | 90 000 $ par année : camion, assurances, licences, logiciels, salaire du bureau |
-| Quelle marge faut-il? | 25 % de marge brute : 120 000 $ pour payer 90 000 $ de frais fixes et laisser un profit |
-| Combien d'argent au départ? | 35 000 $, dont 20 000 $ pour payer les fournisseurs avant d'être payé |
+| Quelle marge faut-il? | 25 % de marge brute : 120 000 $ pour payer 90 000 $ de frais généraux et laisser un profit |
+| Combien d'argent au départ? | 39 000 $ avant le camion, dont 20 000 $ pour payer les fournisseurs avant d'être payé |
 | Qui fait quoi? | Vous : ventes et chantier. Un technicien comptable : une demi-journée par semaine |
 
 Vérifiez vos chiffres avec le calculateur de seuil de rentabilité de la [section 14](#ch14).
@@ -70,15 +70,16 @@ Inscrire un nom au registre ne vous donne [aucun droit exclusif](https://www.leg
 
 | Étape | Où | Coût en 2027 | Quand |
 | --- | --- | ---: | --- |
-| 1. Constituer la société et obtenir le NEQ | [Registraire des entreprises](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/demarrer-entreprise/service-demarrer-entreprise) | 410 $ | D'abord |
+| 1. Constituer la société et obtenir le NEQ | [Registraire des entreprises](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/demarrer-entreprise/service-demarrer-entreprise) | [410 $](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/emploi-solidarite-sociale/registraire_entreprises/RE-101_REQ_Tous_Tarifs_2027.pdf) | D'abord |
 | 2. Produire la déclaration initiale | Registraire des entreprises | Gratuit | Dans les [60 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-44.1#se:38), sinon 109 $ |
 | 3. Ouvrir un compte bancaire d'entreprise | Banque ou caisse | Variable | Avant la première dépense |
-| 4. S'inscrire à la TPS et à la TVQ | Revenu Québec | Gratuit | Avant la première facture ([section 6](#ch06)) |
+| 4. S'inscrire à la TPS et à la TVQ | Revenu Québec | Gratuit | Avant le premier contrat ([section 6](#ch06)) |
 | 5. Assurer l'entreprise | Courtier | Variable | Avant le premier chantier ([section 7](#ch07)) |
 | 6. Obtenir la licence | RBQ | 1 757,32 $ | Au moins 3 à 4 mois d'avance ([section 2](#ch02)) |
 | 7. S'inscrire comme employeur | CNESST | Selon la paie | Au plus tard [60 jours](https://www.cnesst.gouv.qc.ca/fr/demarches-formulaires/employeurs/inscription-cnesst) après le premier jour de travail d'un salarié |
-| 8. S'enregistrer à la CCQ et à l'AECQ | CCQ | 350 $ + 245 $ | Avant le premier travail assujetti ([section 3](#ch03)) |
-| 9. Suivre le cours de 30 heures | ASP Construction ou une école | 275 $ à 375 $ | Avant de mettre les pieds sur un chantier ([section 4](#ch04)) |
+| 8. Ouvrir ses deux comptes de paie | [Revenu Québec](https://www.revenuquebec.ca/fr/entreprises/retenues-a-la-source-et-cotisations-de-lemployeur/inscription-au-fichier-des-retenues-a-la-source/) et Agence du revenu du Canada | Gratuit | Avant la première paie ([section 6](#ch06)) |
+| 9. S'enregistrer à la CCQ et à l'AECQ | CCQ | 350 $ + 245 $ | Avant le premier travail assujetti ([section 3](#ch03)) |
+| 10. Suivre le cours de 30 heures | ASP Construction ou une école | 275 $ à 375 $ | Avant de mettre les pieds sur un chantier ([section 4](#ch04)) |
 
 Avant le premier client, préparez aussi vos documents en français et votre politique de confidentialité ([section 5](#ch05)).
 
@@ -113,18 +114,18 @@ Les montants marqués « Exemple » sont fictifs. Demandez trois prix pour chacu
 | [Fonds locaux d'investissement](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/liste-partielle-aide-financiere/developpement-economique/fonds-locaux-investissement), par votre MRC | Prêt jusqu'à 150 000 $ et 50 % des dépenses, souvent jumelé à un [prêt du Fonds FTQ](https://www.fondsftq.com/fr-ca/financement/fonds-locaux/financer-votre-projet.aspx) | Démarrage, croissance, rachat |
 | [Financement des petites entreprises du Canada](https://ised-isde.canada.ca/site/programme-financement-petites-entreprises-canada/fr/programme-de-financement-des-petites-entreprises-du-canada/trouvez-un-pret-pour-votre-entreprise/aider-les-petites-entreprises-obtenir-des-prets) | Prêt de votre banque, garanti en partie par l'État. Camion et équipement admissibles | Démarrage compris |
 | [Futurpreneur](https://futurpreneur.ca/fr/offering/demarrage-de-base/) | Prêt jusqu'à 75 000 $, avec un mentor | 18 à 39 ans |
-| [Evol](https://www.evol.ca/financement/demarrage-dentreprise/) | Prêt de 20 000 $ à 75 000 $ au démarrage | Entreprises détenues à 25 % ou plus par des femmes ou des personnes sous-représentées |
+| [Evol](https://www.evol.ca/financement/demarrage-dentreprise/) | Prêt de 20 000 $ à 75 000 $ au démarrage | Entreprises [détenues à 25 %](https://www.evol.ca/financement/) ou plus par des femmes ou des personnes sous-représentées |
 | [MicroEntreprendre](https://microentreprendre.ca/entreprendre/) | Microcrédit jusqu'à 20 000 $ | Personnes sans accès au crédit ordinaire |
 | [BDC](https://www.bdc.ca/fr/financement/pret-demarrage-entreprise) | Jusqu'à 150 000 $ | Après 12 mois d'activité et des revenus |
 
 Le [Soutien au travail autonome](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/demarrer-entreprise/aide-financiere-devenir-travailleur-autonome), que beaucoup de guides citent encore, n'accepte plus de nouvelles demandes depuis mai 2024.
 
 :::astuce Demandez le financement avant d'en avoir besoin
-Un prêteur regarde votre dossier de crédit personnel, votre mise de fonds, votre expérience et vos contrats en vue. Préparez ces quatre éléments, puis rencontrez votre MRC : la rencontre est gratuite et elle connaît les programmes de la région.
+Un prêteur regarde votre dossier de crédit personnel, votre mise de fonds, votre expérience et vos contrats en vue. Préparez ces quatre éléments, puis rencontrez votre MRC : la rencontre est gratuite, et la MRC connaît les programmes de la région.
 :::
 
-:::expert Trois pièges de structure à régler dès le départ
-- **Bénéficiaires ultimes.** Vous devez déclarer au Registraire toute personne qui a [25 % ou plus](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-44.1#se:0_4) des votes ou de la valeur. Une société fédérale doit aussi le faire [au fédéral](https://ised-isde.canada.ca/site/corporations-canada/fr/particuliers-ayant-controle-important).
+:::expert Trois points à régler avant l'immatriculation
+- **Bénéficiaires ultimes.** Vous devez déclarer au Registraire toute personne qui a [25 % ou plus](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-44.1#se:0_4) des votes ou de la valeur, ou qui contrôle l'entreprise dans les faits. Une société fédérale doit aussi le faire [au fédéral](https://ised-isde.canada.ca/site/corporations-canada/fr/particuliers-ayant-controle-important).
 - **Québec ou fédéral?** Une société fédérale coûte environ 610 $ au départ, soit [200 $](https://ised-isde.canada.ca/site/corporations-canada/fr/services-frais-delais-dexecution) à Ottawa et 410 $ au Québec. Elle oblige à tenir deux registres. Pour un entrepreneur qui travaille seulement au Québec, elle apporte peu.
 - **Associés et votes.** Le répondant de la licence RBQ doit être dirigeant, ou avoir au moins 10 % des votes, ou être gestionnaire à plein temps. Pensez-y avant de répartir les actions ([section 2](#ch02)).
 :::

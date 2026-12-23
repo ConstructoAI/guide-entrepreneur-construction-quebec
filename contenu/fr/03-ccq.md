@@ -24,7 +24,7 @@ Faites-le [avant le début des premiers travaux](https://www.legisquebec.gouv.qc
 1. Registraire des entreprises, pour obtenir le NEQ.
 2. Inscription à la TPS et à la TVQ.
 3. Inscription à la CNESST.
-4. Licence de la RBQ, ou de la CMEQ en électricité et de la CMMTQ en plomberie et chauffage.
+4. Licence de la RBQ. En électricité, c'est la Corporation des maîtres électriciens (CMEQ) qui la délivre, et en plomberie et chauffage, celle des maîtres mécaniciens en tuyauterie (CMMTQ).
 5. Enregistrement à la CCQ, en ligne, avec ou sans salariés.
 
 Ayez en main le NEQ, le numéro de licence, les coordonnées et dates de naissance des administrateurs, et le nom de la personne qui produira les rapports. Vos renseignements doivent être [identiques](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%2011#se:2) à ceux du Registraire et de la RBQ. Tout changement se déclare dans les 30 jours, sauf un changement d'adresse ou de coordonnées, qui se déclare avant.
@@ -36,7 +36,7 @@ Ayez en main le NEQ, le numéro de licence, les coordonnées et dates de naissan
 | Cotisation horaire à l'AECQ | 0,03 $/h + taxes, minimum 5 $ par mois |
 | [Prélèvement de la CCQ](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%209%20%282013%29#se:1), part de l'employeur | 0,75 % de la paie, minimum 10 $ par mois |
 
-L'adhésion à l'AECQ est [obligatoire](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:40) et automatique. Sa cotisation est facturée avec votre premier rapport qui comporte des heures. Après 24 mois de suite sans rapport ni avis d'inactivité, il faut refaire l'enregistrement et repayer 350 $.
+L'adhésion à l'AECQ est [obligatoire](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:40) et automatique. Sa cotisation annuelle est facturée avec votre premier rapport qui comporte des heures, puis chaque année avec le rapport d'octobre. Après 24 mois de suite sans rapport ni avis d'inactivité, il faut refaire l'enregistrement et repayer 350 $.
 
 ### Vous, le patron, sur le chantier
 
@@ -54,7 +54,7 @@ Attention au piège : un apprenti, même propriétaire, travaille toujours [sous
 Vous avez déjà de l'expérience? Vous pouvez aussi passer [directement l'examen de compagnon](https://www.ccq.org/fr-CA/qualification-acces-industrie/examen-qualification-2/admissibilite). Vous devez prouver un nombre d'heures égal à tout l'apprentissage du métier, avec factures, contrats et déclarations de revenus. Gardez ces preuves dès le premier jour.
 :::
 
-:::attention Vos propres heures : l'obligation est reportée à décembre 2027
+:::attention Vos propres heures : à déclarer dès maintenant si vous êtes seul, sinon dès décembre 2027
 Vous travaillez **seul**, sans aucun salarié? Vous devez [déjà déclarer vos heures](https://chantiernumericcq.ccq.org/fr-CA/rapport-mensuel-modernise) chaque mois. Avec au moins un salarié, c'est facultatif pour l'instant. Les pages de la CCQ se contredisent sur deux points : l'entreprise individuelle, et les avantages sociaux à payer quand on est seul. Faites confirmer votre cas au 1 877 973-5383.
 
 L'obligation pour toutes les entreprises devait commencer le 27 décembre 2026. Un [décret du 25 novembre](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2649-F.pdf) la repousse au **26 décembre 2027**. Déclarer vos heures dès maintenant reste utile : elles comptent pour votre apprentissage et pour le renouvellement de votre carte.
@@ -62,9 +62,11 @@ L'obligation pour toutes les entreprises devait commencer le 27 décembre 2026. 
 
 ### L'erreur qui coûte cher : l'« entrepreneur autonome »
 
-Un entrepreneur qui a des salariés n'a [pas le droit](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:19) de confier des travaux assujettis à un entrepreneur autonome, directement ou par un intermédiaire. Seules la machinerie lourde, l'excavation et le terrassement y échappent.
+L'entrepreneur autonome, au sens de la loi, a sa licence spécialisée de la RBQ et fait les travaux lui-même, sans aucun salarié. Un entrepreneur qui a des salariés n'a [pas le droit](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:19) de lui confier des travaux assujettis, directement ou par un intermédiaire. Seules la machinerie lourde, l'excavation et le terrassement y échappent.
 
 Votre sous-traitant doit donc être un vrai employeur : licence RBQ, enregistrement à la CCQ, salariés avec carte. Un « gars à son compte » payé sur facture sera traité comme votre salarié.
+
+**Et si l'entrepreneur autonome, c'est vous?** Sauf en machinerie lourde, en excavation et en terrassement, vos travaux assujettis se limitent à [l'entretien, à la réparation et à la rénovation mineure](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:19). Votre client ne peut pas être un entrepreneur qui a des salariés, et il ne peut pas avoir deux entrepreneurs autonomes à la fois sur son chantier pour ces travaux. Demandez, à l'heure, au moins ce que la convention collective donne à un salarié : salaire, indemnités et avantages.
 
 ### Les cartes de compétence
 
@@ -75,13 +77,13 @@ La construction compte 25 métiers et une trentaine d'occupations. Une personne 
 | [Diplômé d'un DEP reconnu](https://www.ccq.org/fr-CA/qualification-acces-industrie/certificat-competence/apprenti) | Le diplôme. Depuis le 23 novembre 2026, la garantie d'emploi n'est plus exigée |
 | Étudiant dans un programme reconnu | Une carte de six mois, non renouvelable, sans lettre d'employeur |
 | [Bassin ouvert](https://www.ccq.org/fr-CA/qualification-acces-industrie/bassins-main-oeuvre), sans diplôme | Un employeur qui réserve la place et [garantit 150 heures](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%205#se:3) en trois mois au plus. Il faut aussi les préalables scolaires du DEP, ou s'engager à les compléter en un an |
-| [Reconnaissance d'expérience](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%205#se:2_5) | 35 % des heures d'apprentissage prouvées, soit 2 100 heures en charpenterie, et la garantie de 150 heures |
+| [Reconnaissance d'expérience](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%205#se:2_5) | 35 % des heures d'apprentissage prouvées, soit 2 100 heures en charpenterie, les préalables scolaires du DEP et la garantie de 150 heures. Une femme ou une personne représentative de la diversité est dispensée des deux derniers pour sa première carte dans un métier |
 | Propriétaire titulaire d'une licence | Voir plus haut |
 
 - **Durée de l'apprentissage :** de [2 000 à 10 000 heures](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:13) selon le métier, et 6 000 en charpenterie-menuiserie.
 - **Salaire de l'apprenti charpentier :** [60 %, 70 %, puis 85 %](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:25) du taux du compagnon.
 - **Renouvellement :** la carte vaut un an. Elle se [renouvelle seule](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%205#se:7) si des heures ont été déclarées dans les 14 derniers mois. L'apprenti sans diplôme, propriétaire compris, doit aussi prouver [30 heures de formation](https://www.ccq.org/fr-CA/formation-perfectionnement/obligation-formation) par année.
-- **Ratio sur le chantier :** au moins [autant de compagnons que d'apprentis](https://www.ccq.org/fr-CA/loi-r20/etre-employeur/ratios) du même métier, chaque jour. Un apprenti ne travaille jamais seul.
+- **Ratio, deux calculs :** sur chaque chantier, chaque jour, au moins [autant de compagnons que d'apprentis](https://www.ccq.org/fr-CA/loi-r20/etre-employeur/ratios) du même métier. Et pour l'ensemble de vos chantiers, hors du résidentiel, [deux compagnons pour un apprenti](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:19) dans la plupart des métiers, dont la charpenterie-menuiserie. Avec un seul compagnon, vous avez quand même droit à un apprenti. Sur le chantier, un compagnon peut en [superviser deux](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:20) si l'un d'eux est une femme ou, dans la plupart des métiers, un apprenti en dernière période. Un apprenti ne travaille jamais seul.
 
 ### Embaucher dans les règles
 
@@ -95,7 +97,7 @@ La construction compte 25 métiers et une trentaine d'occupations. Une personne 
 
 Embaucher sans numéro d'embauche, ou oublier l'avis d'embauche ou de fin d'emploi, coûte [de 2 500 $ à 12 500 $](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:119_0_2). La version anglaise de la loi indique plutôt un maximum de 25 000 $. La CCQ écrit parfois « 48 heures » pour l'avis d'embauche. Le [règlement](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:41), lui, dit « au plus tard la journée suivante », sans compter les samedis, dimanches et jours fériés.
 
-Vous cherchez quelqu'un? Passez par le [Carnet référence construction](https://carnet.ccq.org/fr/), le service gratuit de la CCQ. Vous restez libre de choisir, et vous pouvez embaucher une personne que vous connaissez. Embauchez d'abord dans la [région du chantier](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:35), sauf exception.
+Vous cherchez quelqu'un? [Déclarez d'abord votre besoin](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:107_9) au [Carnet référence construction](https://carnet.ccq.org/fr/employeurs/carnet/), le service gratuit de la CCQ. C'est obligatoire, mais vous restez libre de choisir. Vous connaissez déjà la personne? Embauchez-la directement, et avisez la CCQ par le Carnet. Embauchez d'abord dans la [région du chantier](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:35), sauf exception.
 
 ### Ce que coûte vraiment une heure de travail
 
@@ -105,7 +107,7 @@ Vous cherchez quelqu'un? Passez par le [Carnet référence construction](https:/
 Autrement dit, comptez environ **1,5 fois le salaire**, avant le camion, les outils, les frais de bureau et le profit. La [section 9](#ch09) donne le coût d'autres métiers et transforme ce coût en taux à facturer.
 
 :::attention Le même ouvrier coûtera 73,86 $ dès le 25 avril 2027
-Ce jour-là, les salaires montent de [5,5 % en résidentiel léger et de 5 % dans les autres secteurs](https://www.apchq.com/actualites/negos-2025-2029-decision-du-conseil-darbitrage/). Calcul de ce guide, si la cotisation d'assurance ne change pas. Une soumission déposée en janvier pour des travaux en mai doit déjà en tenir compte.
+Ce jour-là, les salaires montent de [5,5 % en résidentiel léger et de 5 % dans les autres secteurs](https://www.apchq.com/actualites/negos-2025-2029-decision-du-conseil-darbitrage/). La cotisation de retraite de l'employeur passe de 5,21 $ à [5,47 $ l'heure](https://www.ccq.org/fr-CA/Nouvelles/2025/Taux-en-vigueur-27-avril-2025). Calcul de ce guide, si la cotisation d'assurance reste à 2,93 $, comme en 2026. Si elle montait aux 3,31 $ prévus dans la même entente, l'heure coûterait 74,28 $. Une soumission déposée en janvier pour des travaux en mai doit déjà en tenir compte.
 :::
 
 Les salaires de tous les métiers se trouvent dans l'[outil de la CCQ](https://www.ccq.org/fr-CA/avantages-sociaux/salaire-taux). Le taux dépend du bâtiment, pas de votre entreprise :
@@ -118,7 +120,7 @@ Les salaires de tous les métiers se trouvent dans l'[outil de la CCQ](https://w
 
 Quelques règles de la [convention résidentielle](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-19) qui changent un prix :
 
-- **Heures supplémentaires** : une fois et demie le salaire en léger, le double en lourd. En léger, une journée perdue à cause de la météo peut être [reprise le samedi](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-18) au taux régulier, si le salarié est d'accord.
+- **Heures supplémentaires** : une fois et demie le salaire en léger, le double en lourd. En léger, une journée perdue à cause de la météo peut être [reprise le samedi](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-18) au taux régulier, si le salarié est d'accord et si vous avisez la CCQ sans délai.
 - **[Présence au chantier](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-20)** : un salarié renvoyé chez lui a droit à 4 heures payées, ou à 1 heure si c'est la météo qui empêche de commencer.
 - **[Déplacements](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-23)** : 0,67 $ le kilomètre quand vous demandez au salarié d'utiliser son véhicule pour l'entreprise. En lourd, c'est aussi dû au-delà de 40 km entre chez lui et le chantier. Chambre et pension : 184 $ par jour si le chantier est à 120 km ou plus de chez lui. Dès le 25 avril 2027, ce sera 0,70 $ et 193 $.
 - **[Rappel](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-12)** : après une mise à pied, vous devez rappeler vos anciens salariés avant d'embaucher quelqu'un d'autre. Ce droit dure jusqu'à 6 mois, ou 12 mois après plus de 1 500 heures chez vous.
@@ -142,7 +144,7 @@ Le calendrier des périodes et des échéances de 2027 est à la [section 16](#c
 
 ### Vos sous-traitants et leurs salaires
 
-Si un sous-traitant ne paie pas ses salariés, vous leur [devez leur salaire](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:54). Cette responsabilité prend fin six mois après la fin de ses travaux, s'il a la bonne licence et qu'aucune plainte n'a été déposée.
+Si un sous-traitant ne paie pas ses salariés, vous leur [devez leur salaire](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:54). Cette responsabilité prend fin six mois après la fin de ses travaux, s'il a la bonne licence. Elle continue si, avant ce délai, un salarié porte plainte, une poursuite est lancée ou la CCQ réclame des sommes.
 
 La [lettre d'état de situation](https://www.ccq.org/fr-CA/annexes/lettre-etat-situation) de la CCQ mesure ce risque. Elle coûte 30 $ et arrive en trois jours ouvrables. Vous pouvez demander la vôtre, qui liste les sous-traitants en défaut sur votre chantier, ou exiger celle de chacun.
 
@@ -175,7 +177,7 @@ Demandez son certificat d'identité, accompagnez-le et répondez aux faits. Ayez
 | Date | Changement |
 | --- | --- |
 | 28 mai 2024 | [Polyvalence](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:4_0_1) : un compagnon peut faire une tâche hors de son métier si elle est reliée, dans la même séquence et de courte durée. Exclus : électricité, tuyauterie, frigoriste, protection-incendie, ascenseurs, grues et structure |
-| 30 novembre 2024 | [Mobilité](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38_1) : un compagnon de 15 000 heures travaille partout au Québec. Vous pouvez emmener hors région un salarié qui a [750 heures chez vous](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38), ou 400 heures dans le cas d'une femme ou d'une personne représentative de la diversité |
+| 30 novembre 2024 | [Mobilité](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38_1) : un compagnon ou un titulaire de certificat d'occupation qui a 15 000 heures travaille partout au Québec. Vous pouvez emmener hors région un salarié qui a fait [750 heures chez vous](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38) dans les deux années environ avant le renouvellement de sa carte, ou 400 heures dans le cas d'une femme ou d'une personne représentative de la diversité. Vérifiez que sa carte le mentionne |
 | 23 novembre 2026 | Diplômés d'un DEP : fin de la garantie d'emploi de 150 heures |
 | 26 décembre 2027 | [Reporté d'un an](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2649-F.pdf) : heures du représentant désigné au rapport mensuel de toutes les entreprises |
 | Date à venir | [Adopté, pas en vigueur](https://www.ccq.org/fr-CA/loi-r20/modernisation) : carte d'apprenti après 4 000 heures dans une occupation, et ratio élargi pour la diversité |

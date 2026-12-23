@@ -13,10 +13,12 @@ Blocs reconnus dans les fichiers Markdown, en plus du Markdown habituel :
   :::astuce Titre             encadré ; aussi : attention, expert, exemple, avis
   :::figure nom | Légende     insère gabarit/figures/nom.svg ou nom.html
   :::calcul nom               insère gabarit/calculs/nom.html
+  :::detail Titre             bloc replié, ouvert d'un clic et toujours ouvert dans le PDF
   :::modele Titre | fichier   modèle à copier ; fichier Word dans modeles/<langue>/fichier.docx
   :::                         ferme le bloc
 
 Dans gabarit/, ⟦texte français|English text⟧ donne le texte dans les deux langues.
+À la section 16, la table des lois et la liste des sources viennent des liens du texte : elles suivent le guide toutes seules.
 Les fichiers anglais gardent les adresses françaises : gabarit/liens-en.json donne la page anglaise.
 """
 import base64
@@ -27,6 +29,7 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+from urllib.parse import unquote
 
 import markdown
 
@@ -35,7 +38,7 @@ CONTENU = RACINE / "contenu"
 GABARIT = RACINE / "gabarit"
 SITE = "https://constructoai.github.io/guide-entrepreneur-construction-quebec/"
 
-VERIFIE_LE = ("22 décembre 2026", "December 22, 2026")
+VERIFIE_LE = ("23 décembre 2026", "December 23, 2026")
 LANGUES = [  # code, fichier produit, chemin vers la racine, adresse publique
     ("fr", "index.html", "", SITE),
     ("en", "en/index.html", "../", SITE + "en/"),
@@ -57,6 +60,7 @@ ENCADRES = {
 NBSP = "\u00a0"
 LIENS_EN = json.loads(f.read_text(encoding="utf-8")) if (f := GABARIT / "liens-en.json").exists() else {}
 SANS_ANGLAIS = set()  # adresses françaises absentes de liens-en.json
+LOIS = json.loads((GABARIT / "lois.json").read_text(encoding="utf-8"))  # titres officiels, français et anglais
 
 
 def choisir(texte, g):
@@ -115,7 +119,7 @@ def en_ligne(texte):
 def adresse_anglaise(url):
     """Page anglaise d'une adresse française, et vrai si la page n'existe qu'en français."""
     if "legisquebec.gouv.qc.ca/fr/" in url:
-        return url.replace("/fr/document/lc/", "/en/document/cs/").replace("/fr/document/rc/", "/en/document/cr/"), False
+        return url.replace("/fr/document/lc/", "/en/document/cs/").replace("/fr/document/rc/", "/en/document/cr/").replace("/fr/pdf/", "/en/pdf/"), False
     base = url.split("#")[0]
     if base not in LIENS_EN:
         SANS_ANGLAIS.add(base)
@@ -150,7 +154,8 @@ class Chapitre:
         texte = re.sub(r"^:::(\w+)[ \t]*([^\n]*)\n(.*?)^:::[ \t]*$", self.directive, texte, flags=re.S | re.M)
         texte = re.sub(r"(?:^\|[^\n]*\n?)+", self.tableau, texte, flags=re.M)
         texte = re.sub(r"(?:^- \[ \] [^\n]*\n?)+", self.cases, texte, flags=re.M)
-        return markdown.markdown(texte, extensions=["sane_lists", "attr_list"])
+        h = markdown.markdown(texte, extensions=["sane_lists", "attr_list"])
+        return re.sub(r"<ul>(?=\s*<li>☐ )", '<ul class="a-cocher">', h)  # la case remplace la puce
 
     def directive(self, m):
         genre, arg, corps = m.group(1), m.group(2).strip(), m.group(3)
@@ -160,6 +165,8 @@ class Chapitre:
             nom = ENCADRES[genre][self.g]
             marque = "" if not titre else f'<span class="genre">{nom}</span>'
             return self.garder(f'<aside class="encadre {genre}">{marque}<p class="t">{en_ligne(titre) if titre else nom}</p>{h}</aside>')
+        if genre == "detail":
+            return self.garder(f"<details><summary>{en_ligne(titre)}</summary>{self.rendre(corps)}</details>")
         if genre == "figure":
             f = next((GABARIT / "figures" / (titre + e) for e in (".svg", ".html") if (GABARIT / "figures" / (titre + e)).exists()), None)
             if not f:
@@ -279,6 +286,31 @@ def sources(chapitres, g):
     return h
 
 
+def lois(chapitres, g):
+    """Les lois et règlements du Québec cités dans le guide, avec les sections qui en parlent."""
+    cites = {}
+    for c in chapitres:
+        for url, *_ in c.liens:
+            if m := re.search(r"legisquebec\.gouv\.qc\.ca/\w+/(?:document|pdf)/\w+/([^#?]+)", url):
+                ref = unquote(m.group(1)).replace(", R.", ", r.").removesuffix(".pdf")
+                if not all(LOIS.get(ref, [])[:2]) or ref not in LOIS:
+                    sys.exit(f"gabarit/lois.json : ajoutez le titre officiel de « {ref} », en français et en anglais")
+                cites.setdefault(ref, (url.split("#")[0], set()))[1].add(c.num)
+    ordre = lambda ref: [(0, int(x), "") if x.isdigit() else (1, 0, x) for x in re.findall(r"\d+|[^\d\s,.()-]+", ref)]
+    noms = (("Référence", "Loi ou code", "Sections"), ("Reference", "Act or code", "Sections")), (("Référence", "Règlement", "Sections"), ("Reference", "Regulation", "Sections"))
+    h = ""
+    for reglement in (False, True):
+        refs = sorted((r for r in cites if (", r." in r) == reglement), key=ordre)
+        tete = noms[reglement][g]
+        rangs = "".join(
+            f'<tr><td data-l="{tete[0]}">{ref}</td><td data-l="{tete[1]}"><a href="{html.escape(cites[ref][0])}" target="_blank" rel="noopener">{html.escape(LOIS[ref][g], quote=False)}</a></td>'
+            f'<td data-l="{tete[2]}">' + ", ".join(f'<a href="#ch{n}">{int(n)}</a>' for n in sorted(cites[ref][1])) + "</td></tr>" for ref in refs)
+        titre = (("Lois, codes et chartes", "Acts, codes and charters"), ("Règlements", "Regulations"))[reglement][g]
+        h += (f'<details><summary>{titre} <span class="hote">{len(refs)} {("textes", "texts")[g]}</span></summary><div class="tableau lois" tabindex="0" role="region" aria-label="{titre}">'
+              f'<table><thead><tr>' + "".join(f'<th scope="col">{x}</th>' for x in tete) + f"</tr></thead><tbody>{rangs}</tbody></table></div></details>")
+    return h
+
+
 def assembler(g, jumeaux):
     langue, sortie, racine, adresse = LANGUES[g]
     chapitres = [Chapitre(f, g, racine, jumeaux.get(f.name[:2])) for f in sorted((CONTENU / langue).glob("[0-9][0-9]-*.md"))]
@@ -317,7 +349,7 @@ def assembler(g, jumeaux):
     for cle, val in {
         "%%HERO%%": t(choisir((GABARIT / "figures" / "maison.svg").read_text(encoding="utf-8"), g)),
         "%%NAV%%": nav,
-        "%%CORPS%%": corps.replace("%%SOURCES%%", t(sources(chapitres, g))),
+        "%%CORPS%%": corps.replace("%%SOURCES%%", t(sources(chapitres, g))).replace("%%LOIS%%", t(lois(chapitres, g))),
         "%%DATE%%": VERIFIE_LE[g],
         "%%ADRESSE%%": adresse,
         "%%LOGO%%": "data:image/png;base64," + b64(GABARIT / "logo-constructo-ai.png"),

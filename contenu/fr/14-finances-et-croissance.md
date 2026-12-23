@@ -1,13 +1,13 @@
 ## 14. Finances et croissance
 
-Une entreprise rentable peut manquer d'argent, parce qu'elle paie ses employés et ses fournisseurs des semaines avant d'être payée. Surveillez trois chiffres : l'argent disponible dans les 13 prochaines semaines, la marge brute de chaque projet et vos frais fixes.
+Une entreprise rentable peut manquer d'argent, parce qu'elle paie ses employés et ses fournisseurs des semaines avant d'être payée. Surveillez trois chiffres : l'argent disponible dans les 13 prochaines semaines, la marge brute de chaque projet et vos frais généraux, aussi appelés frais fixes.
 
 ### Les quatre chiffres à comprendre
 
 | Mot | Ce que c'est | À quoi il sert |
 | --- | --- | --- |
 | Coûts directs | Main-d'œuvre, matériaux, sous-traitants et locations d'un projet précis | À savoir ce que le projet coûte vraiment |
-| Marge brute | Prix de vente moins coûts directs | À payer les frais fixes, puis à faire du profit |
+| Marge brute | Prix de vente moins coûts directs | À payer les frais généraux, puis à faire du profit |
 | Frais généraux | Bureau, camions, assurances, licences, logiciels, salaire du dirigeant non facturé | À fixer le minimum de ventes à atteindre |
 | Profit net | Marge brute moins frais généraux | À investir, à rembourser et à absorber les coups durs |
 
@@ -24,7 +24,7 @@ Cinq façons de réduire ce creux :
 1. **Facturez plus souvent.** Une facture aux deux semaines vaut mieux qu'une seule à la fin du mois.
 2. **Liez chaque paiement à une étape visible** : fondations coulées, charpente terminée, gypse posé. Le client voit ce qu'il paie.
 3. **Demandez un acompte raisonnable** et commandez les matériaux coûteux après l'avoir encaissé.
-4. **Négociez 30 jours chez vos fournisseurs** avant d'en avoir besoin.
+4. **Négociez un délai de paiement de 30 jours avec vos fournisseurs** avant d'en avoir besoin.
 5. **Ouvrez une marge de crédit quand tout va bien.** La banque prête mal à une entreprise déjà à court.
 
 ### Prévoir l'argent sur 13 semaines
@@ -55,7 +55,7 @@ Ces seuils sont des repères de gestion, pas des normes officielles. Ajustez-les
 | Indicateur | Calcul | Signal d'alarme |
 | --- | --- | --- |
 | Marge brute par projet | (Prix − coûts directs) ÷ prix | Plus de 3 points sous la soumission |
-| Ratio de liquidité | Actif à court terme ÷ passif à court terme | Moins de 1,2 |
+| Ratio du fonds de roulement | Actif à court terme ÷ passif à court terme | Moins de 1,2, juste au-dessus du 1,15 que demande GCR ([section 7](#ch07)) |
 | Délai moyen de paiement | Comptes clients ÷ ventes annuelles × 365 | Plus de 45 jours |
 | Carnet de commandes | Contrats signés, pas encore exécutés | Moins de 3 mois de travail |
 | Taux de réussite | Contrats gagnés ÷ soumissions déposées | Moins de 20 %, ou plus de 50 % (prix trop bas) |
@@ -75,7 +75,7 @@ Une société peut verser au dirigeant un salaire, un dividende ou un mélange d
 La bonne réponse change selon vos revenus, votre famille et vos projets : revoyez-la chaque automne avec un CPA, avant la fin de l'année.
 
 :::attention L'argent de la société n'est pas le vôtre
-- **Un retrait sans décision** est un prêt de la société. En général, s'il n'est pas remboursé [dans l'année qui suit la fin de l'exercice](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-3#se:115), il s'ajoute à votre revenu.
+- **Un retrait qui n'est déclaré ni en salaire ni en dividende** est un prêt de la société. En général, s'il n'est pas remboursé [dans l'année qui suit la fin de l'exercice](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-3#se:115), il s'ajoute à votre revenu.
 - **Un dividende** est interdit si la société [ne peut plus payer ses dettes](https://www.legisquebec.gouv.qc.ca/fr/document/lc/S-31.1#se:104) à temps. Les administrateurs qui l'ont approuvé doivent [le rembourser](https://www.legisquebec.gouv.qc.ca/fr/document/lc/S-31.1#se:156).
 :::
 
@@ -124,7 +124,7 @@ Quatre signes doivent vous faire agir la même semaine :
 - La marge de crédit reste au maximum pendant des mois.
 - Des fournisseurs exigent d'être payés à la livraison.
 
-Agissez dans cet ordre, **avant** l'échéance manquée :
+Agissez dans cet ordre, **avant** de manquer une échéance :
 
 1. **Faites établir le vrai solde** par votre CPA, projet par projet.
 2. **Payez d'abord les salaires, les retenues et les taxes.** Les administrateurs en répondent personnellement ([section 6](#ch06)).

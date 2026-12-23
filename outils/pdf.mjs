@@ -11,6 +11,16 @@ const navigateur = [process.env.CHROME, 'C:/Program Files/Google/Chrome/Applicat
 if (!navigateur) throw new Error('Chrome introuvable : indiquez son chemin dans la variable CHROME');
 const attendre = ms => new Promise(r => setTimeout(r, ms));
 
+/* Page où commence chaque partie, lue dans le PDF : Chrome y note « /ch01 [114 0 R /XYZ …] », et /Kids donne l'ordre des pages. */
+function pagesDesParties(octets) {
+  const t = octets.toString('latin1');
+  const objet = n => { const i = t.indexOf(`\n${n} 0 obj\n`); return t.slice(i, t.indexOf('\nendobj', i)); };
+  const feuilles = n => { const o = objet(n); return o.includes('/Type /Pages') ? o.match(/\/Kids \[([^\]]*)\]/)[1].match(/\d+(?= 0 R)/g).flatMap(feuilles) : [n]; };
+  const catalogue = t.slice(t.lastIndexOf('/Type /Catalog'));
+  const ordre = feuilles(catalogue.match(/\/Pages (\d+) 0 R/)[1]);
+  return Object.fromEntries([...objet(catalogue.match(/\/Dests (\d+) 0 R/)[1]).matchAll(/\/([\w-]+) \[(\d+) 0 R/g)].map(([, partie, page]) => [partie, ordre.indexOf(page) + 1]));
+}
+
 /* Un navigateur par langue : dans un seul, Chrome ralentit l'onglet qui n'est pas devant. */
 async function imprimer(page, sortie, port) {
   const profil = mkdtempSync(join(tmpdir(), 'guide-pdf-'));
@@ -37,10 +47,20 @@ async function imprimer(page, sortie, port) {
       document.querySelectorAll('details').forEach(d => { d.open = true; });
       await document.fonts.ready;
     })()` });
-    const { data } = await cdp('Page.printToPDF', { preferCSSPageSize: true, printBackground: true, generateDocumentOutline: true, generateTaggedPDF: true });
-    const octets = Buffer.from(data, 'base64');
+    // La table des matières a besoin des numéros de page : on imprime, on les lit, on les inscrit, puis on réimprime jusqu'à ce qu'ils ne bougent plus.
+    let octets, pages = '', stable = false;
+    for (let essai = 0; essai < 4 && !stable; essai++) {
+      const { data } = await cdp('Page.printToPDF', { preferCSSPageSize: true, printBackground: true, generateDocumentOutline: true, generateTaggedPDF: true });
+      octets = Buffer.from(data, 'base64');
+      const lues = JSON.stringify(pagesDesParties(octets));
+      stable = lues === pages;
+      pages = lues;
+      const { result } = await cdp('Runtime.evaluate', { expression: `(p => [...document.querySelectorAll('.sommaire a')].filter(a => !(a.dataset.page = p[a.hash.slice(1)] ?? '')).length)(${pages})` });
+      if (result.value !== 0) throw new Error(`${sortie} : ${result.value} lignes de la table des matières sans numéro de page`);
+    }
+    if (!stable) throw new Error(`${sortie} : les numéros de page changent à chaque impression`);
     writeFileSync(join(racine, sortie), octets);
-    console.log(`${sortie} : ${(octets.length / 1e6).toFixed(1)} Mo`);
+    console.log(`${sortie} : ${(octets.length / 1e6).toFixed(1)} Mo, table des matières de ${Object.keys(JSON.parse(pages)).length} repères`);
     ws.close();
   } finally {
     chrome.kill();

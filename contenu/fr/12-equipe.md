@@ -18,12 +18,13 @@ Embauchez quand vous avez du travail **signé** pour trois mois, pas quand vous 
 - **Carnet référence construction :** c'est le [service gratuit de la CCQ](https://carnet.ccq.org/fr/). Vous déclarez votre besoin et recevez une liste de personnes disponibles.
 - **Écoles de métiers :** offrez un stage, puis gardez les meilleurs. Depuis novembre 2026, un diplômé obtient sa carte sans [garantie d'emploi](https://www.ccq.org/fr-CA/qualification-acces-industrie/certificat-competence/apprenti).
 - **Votre équipe :** versez une prime de recommandation en deux temps, à l'embauche et après trois mois.
+- **Travailleurs étrangers temporaires :** Québec [explique les démarches](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/recruter/embaucher-immigrant/embaucher-travailleur-etranger-temporaire). Avisez la CNESST de leur arrivée [sans délai](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:92_9). Ne gardez [jamais leurs papiers](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:92_11) et ne leur faites pas [payer leur recrutement](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:92_12). Sur un chantier assujetti, la carte de la CCQ reste obligatoire ([section 3](#ch03)).
 - **Vos chantiers et vos réseaux sociaux :** une photo de l'équipe et un message clair rapportent plus qu'une longue annonce.
 
 Une bonne annonce tient en six lignes : métier et période d'apprentissage, type de chantiers, région, horaire, salaire et ce que vous offrez de plus. Écrivez-la [en français](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11#se:41).
 
 :::attention Deux façons interdites de recruter
-Un employeur ne peut pas [demander directement un travailleur à un syndicat](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:107_9). De plus, la référence de main-d'œuvre est réservée à la CCQ et aux syndicats qui ont un permis. Une agence qui l'offre pour un chantier risque une amende de [2 500 $ à 37 500 $](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:119_0_1).
+Un employeur ne peut pas [demander directement un travailleur à un syndicat](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:107_9). De plus, la référence de main-d'œuvre est réservée à la CCQ et aux syndicats qui ont un permis. Une agence qui l'offre pour un chantier risque une amende de [7 500 $ à 37 500 $](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:119_0_1), et une personne, de 2 500 $ à 12 500 $.
 :::
 
 ### L'entrevue en 30 minutes
@@ -79,12 +80,15 @@ C'est un repère, pas une règle. Pour chaque tâche confiée, écrivez trois ch
 
 | Seuil | Ce qui s'ajoute |
 | --- | --- |
-| 1 salarié | CCQ, CNESST, retenues sur la paie et [politique contre le harcèlement](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:81_19) |
+| Aucun salarié | Licence de la RBQ, enregistrement à la CCQ avant les premiers travaux assujettis et déclaration de vos propres heures ([section 3](#ch03)) |
+| 1 salarié | CNESST, retenues sur la paie, ses heures de chantier au rapport de la CCQ et [politique contre le harcèlement](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:81_19) |
 | 5 salariés | Dire au [Registraire](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/emploi-solidarite-sociale/registraire_entreprises/RE-401-G_REQ_Guide_DMJA_DMJC.pdf) quelle part du personnel ne peut pas communiquer en français |
 | 10 salariés en moyenne | [Équité salariale](https://www.legisquebec.gouv.qc.ca/fr/document/lc/E-12.001#se:4) : un exercice à faire dans les 4 ans |
+| 10 employés de 18 ans et plus, avec un an de service, le 30 juin | Un [régime d'épargne-retraite](https://www.retraitequebec.gouv.qc.ca/fr/professionnels-et-employeurs/regime-volontaire-epargne-retraite-rver/employeur-et-rver) à offrir avant la fin de l'année à ceux qui n'en ont pas déjà un. Vous n'êtes pas obligé d'y cotiser. Sans régime, l'amende va de [500 $ à 10 000 $](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-17.0.1#se:118) |
+| 20 travailleurs dans un établissement | [Programme de prévention](https://www.legisquebec.gouv.qc.ca/fr/document/lc/S-2.1#se:58), comité de santé et de sécurité et représentant des travailleurs ([section 4](#ch04)) |
 | 25 employés pendant six mois | [Inscription à l'Office québécois de la langue française](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11#se:139) |
 | Plus de 1 000 000 $ de salaires par année | Cotisation plus élevée au Fonds des services de santé ([section 6](#ch06)) |
-| Plus de 2 000 000 $ de salaires par année | [1 % des salaires](https://www.legisquebec.gouv.qc.ca/fr/document/lc/D-8.3#se:3) à dépenser en formation |
+| [Plus de 2 000 000 $](https://www.legisquebec.gouv.qc.ca/fr/document/rc/D-8.3,%20r.%204#se:1) de salaires par année | [1 % des salaires](https://www.legisquebec.gouv.qc.ca/fr/document/lc/D-8.3#se:3) à dépenser en formation |
 
 Pour la sécurité, le nombre de personnes présentes sur le chantier a ses propres seuils ([section 4](#ch04)).
 
@@ -97,6 +101,8 @@ Les salariés de chantier suivent surtout leur convention collective. Les autres
 | [Salaire](https://www.legisquebec.gouv.qc.ca/fr/document/rc/N-1.1,%20r.%203#se:3) | 16,60 $ l'heure depuis le 1er mai 2026 |
 | [Semaine normale](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:52) | 40 heures, puis 50 % de plus |
 | [Vacances](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:68) | 2 semaines après un an, 3 semaines après 3 ans |
+| [Jours fériés](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:60) | [8 jours payés](https://www.cnesst.gouv.qc.ca/fr/conditions-travail/conges/jours-feries/liste-jours-feries) par année, en comptant la fête nationale |
+| [Absences payées](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:79_7) | 2 jours par année après 3 mois de service, pour une maladie ou une obligation familiale |
 | [Préavis de fin d'emploi](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:82) | Après 3 mois : 1 semaine. Après 1 an : 2. Après 5 ans : 4. Après 10 ans : 8 |
 | [Maladie](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:79_2) | Aucun billet médical à demander pour les 3 premières absences de 3 jours ou moins en 12 mois |
 | [Congédiement](https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1#se:124) | Après 2 ans, il faut une cause juste et suffisante |
@@ -114,7 +120,7 @@ La CNESST offre un [modèle gratuit](https://www.cnesst.gouv.qc.ca/fr/organisati
 3. **Inscrivez l'accident** au [registre](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-3.001#se:280), même s'il est mineur, et faites signer la personne.
 4. **Payez** selon le tableau plus bas.
 5. **Demandez le remboursement** à la CNESST avec le [formulaire de l'employeur](https://www.cnesst.gouv.qc.ca/sites/default/files/documents/avis-employeur-demande-remboursement.pdf) et l'attestation médicale. Vous avez [2 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-3.001#se:269) après le retour au travail, ou après les 14 premiers jours.
-6. **Proposez un travail allégé.** Il faut l'[accord du médecin](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-3.001#se:179) sur le formulaire prévu.
+6. **Proposez un travail allégé**, que la loi appelle « assignation temporaire ». Il faut l'[accord écrit du professionnel de la santé](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-3.001#se:179) sur le formulaire prévu, envoyé ensuite à la CNESST. Vous payez alors [le salaire](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-3.001#se:180) de la personne.
 7. **Corrigez la cause** dans la semaine, et dites à l'équipe ce qui change.
 
 | Période | Ce que reçoit la personne | Qui paie |
@@ -130,7 +136,7 @@ Est grave un décès, un traumatisme important ou un accident qui empêche plusi
 | Programme | Aide | À savoir |
 | --- | --- | --- |
 | [Crédit fédéral pour apprentis](https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/tout-votre-declaration-revenus/declaration-revenus/remplir-declaration-revenus/deductions-credits-depenses/ligne-41200-credit-impot-a-investissement/credit-impot-creation-emplois-apprentis.html) | 10 % du salaire, au plus 2 000 $ par an | Les 24 premiers mois, dans un métier Sceau rouge |
-| [Crédit du Québec pour un stage](https://www.revenuquebec.ca/fr/entreprises/impots/impot-des-societes/credits-dimpot-des-societes/credits-auxquels-une-societe-peut-avoir-droit/credit-dimpot-stage-en-milieu-de-travail-etudiant-temps-plein/) | 24 % du salaire, remboursable | Obtenir l'attestation de l'école dans les 6 mois |
+| [Crédit du Québec pour un stage](https://www.revenuquebec.ca/fr/entreprises/impots/impot-des-societes/credits-dimpot-des-societes/credits-auxquels-une-societe-peut-avoir-droit/credit-dimpot-stage-en-milieu-de-travail-etudiant-temps-plein/) | [24 % du salaire](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2025-9.pdf), 32 % en région admissible; remboursable | Obtenir l'attestation de l'école dans les 6 mois |
 | [Un premier emploi pour toi](https://www.quebec.ca/nouvelles/actualites/details/un-premier-emploi-pour-toi-quebec-donne-aux-jeunes-diplomes-les-moyens-dentrer-sur-le-marche-du-travail-70537) | Jusqu'à 50 % du salaire pendant 16 semaines, dans la limite du salaire minimum | Diplômés de 16 à 30 ans ayant fini leurs études entre le 1er avril 2025 et le 31 décembre 2026, avec une lettre d'admissibilité. Jusqu'au 31 mars 2027 |
 | [PRIIME](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/recruter/embaucher-immigrant/aide-financiere-embauche-personnes-immigrantes-minorites-visibles) | Une part du salaire | Personnes immigrantes ou de minorités visibles, sans expérience nord-américaine dans leur domaine |
 | [Alternance travail-études de la CCQ](https://www.ccq.org/fr-CA/formation-perfectionnement/parcours-alternance-travail-etudes) | Jusqu'à 25 000 $ par participant | Inscriptions fermées au 22 décembre 2026 |

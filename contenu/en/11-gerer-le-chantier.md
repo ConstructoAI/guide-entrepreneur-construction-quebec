@@ -7,13 +7,19 @@ A project's margin is mostly decided before the first day: a realistic schedule,
 - [ ] Contract signed, advance payment received and building permit posted
 - [ ] "For construction" drawings handed out, with everyone on the same version
 - [ ] A complete file for each subcontractor
-- [ ] Notice of opening sent to the CNESST at least 10 days ahead ([section 4](#ch04))
+- [ ] Opening notice sent to the CNESST at least 10 days ahead ([section 4](#ch04))
 - [ ] Prevention program on site, if one is required
 - [ ] Underground utilities located before any excavation ([section 5](#ch05))
 - [ ] Noise hours, dumpster and street occupancy checked with the municipality
 - [ ] Long-lead orders placed: windows, roof trusses, cabinets, mechanical equipment
 - [ ] Dated photos of existing conditions and neighbouring properties
 - [ ] Budget entered item by item, with the planned hours for each
+
+**The neighbour's land.** If you must cross it to build, the neighbour has to [allow it](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:987) after a notice, even a verbal one. In return, their land is [restored and any damage is paid for](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:988). Your work must never [undermine their land or their house](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:991): that is what the dated photos are for.
+
+The roof must shed water, snow and ice [onto the client's own land](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:983), and the grading must not [send more water to the neighbour](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:979). A window facing straight onto their property must be [1.5 m or more](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:993) from the line. Crossing the line, even by mistake, can force you to pay for the land or to [demolish](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:992): have a land surveyor stake it.
+
+**A rented and occupied dwelling.** For major work, your client must notify the tenant in writing [at least 10 days ahead](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:1923), or 3 months ahead if the tenant must leave for more than a week. Having to leave, even briefly, gives a right to [compensation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:1922). Except in an emergency, [24 hours' notice](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:1931) is also required before entering, and the tenant may refuse access [before 7 a.m. and after 7 p.m.](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:1933) Ask for a copy of the notice before you set the start date.
 
 ### Building a schedule that holds
 
@@ -45,10 +51,10 @@ A subcontractor in default can cost you their wages, their premiums and a fine. 
 
 | When | What you need | Section |
 | --- | --- | --- |
-| **Before signing** | Active licence and the right subclass, in the [RBQ register](https://www.rbq.gouv.qc.ca/services-en-ligne/licence/registre-des-detenteurs-de-licence/); CNESST confirmation of compliance; Attestation de Revenu Québec, if your contracts with them for the year reach $25,000 | [2](#ch02), [4](#ch04), [6](#ch06) |
+| **Before signing** | Active licence and the right subclass, in the [RBQ register](https://www.rbq.gouv.qc.ca/services-en-ligne/licence/registre-des-detenteurs-de-licence/); CNESST confirmation of compliance; Attestation de Revenu Québec, if your contracts with them have reached $25,000 in any one year, including this one | [2](#ch02), [4](#ch04), [6](#ch06) |
 | **Before their first day** | Signed contract; certificate of insurance; their workers' cards | [10](#ch10), [7](#ch07), [3](#ch03) |
 | **Before the first payment and every large payment** | CCQ situation letter; statement of what they owe their suppliers | [3](#ch03), [10](#ch10) |
-| **Before the last payment** | CNESST certificate of compliance; latest CCQ letter; release | [4](#ch04), [3](#ch03), [10](#ch10) |
+| **Before the last payment** | CNESST certificate of compliance; latest CCQ letter; release | [4](#ch04), [3](#ch03), [15](#ch15) |
 
 ### Ordering and receiving materials
 
@@ -57,6 +63,8 @@ A subcontractor in default can cost you their wages, their premiums and a fine. 
 3. On delivery, count, inspect and write any damage on the slip **before** you sign it.
 4. Store materials dry, flat and locked up. You pay twice for wet lumber or warped drywall.
 5. Keep the colour codes and batch numbers: the client will need them.
+
+**Is the client supplying the materials?** Check them before you install them. If you see a defect, or a product that is not suitable, [tell the client right away](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:2104) in writing. Otherwise, you are liable for the damage.
 
 ### Checking before covering up
 
@@ -77,7 +85,7 @@ The municipality may also require its own inspections: read the conditions of th
 ### Winter and the spring thaw
 
 - **Protect people.** In extreme cold, provide a [heated shelter](https://www.cnesst.gouv.qc.ca/fr/prevention-securite/identifier-corriger-risques/liste-informations-prevention/travail-au-froid) and alternate work and warm-up periods. At −23 °C with a 40 km/h wind, exposed skin can freeze in 10 to 30 minutes.
-- **Ventilate the heating.** A combustion heater in a poorly ventilated space can kill through [carbon monoxide](https://www.cnesst.gouv.qc.ca/fr/prevention-securite/informations-prevention/categories-priorites-sst). It is one of the CNESST's zero-tolerance targets. Choose a unit vented to the outside and install a detector.
+- **Vent your heaters.** A combustion heater in a poorly ventilated space can kill through [carbon monoxide](https://www.cnesst.gouv.qc.ca/fr/prevention-securite/informations-prevention/categories-priorites-sst). It is one of the CNESST's zero-tolerance targets. Choose a unit vented to the outside and install a detector.
 - **Protect the work.** Never pour on frozen ground. Keep concrete warm for as long as the specifications and the supplier require.
 - **Include it in the price.** Shelters, heating, snow removal and lost hours are priced in the bid, not in February.
 - **In spring, trucks carry less.** During the [thaw](https://www.quebec.ca/nouvelles/actualites/details/periode-de-degel-2026-le-16-mars-debut-de-la-periode-de-restrictions-de-charges-des-vehicules-lourds-dans-la-zone-1-69018), the loads allowed on roads go down. In 2026, the period began on March 16 in southern Québec. Plan more trips for concrete, backfill and lumber.
@@ -114,7 +122,7 @@ Example: a framing item budgeted at $40,000 has already cost $22,000. There is $
 
 ### Closing the site
 
-- [ ] Notice of closing sent to the CNESST 10 days ahead, if the site lasts more than one month ([section 4](#ch04))
+- [ ] Closing notice sent to the CNESST 10 days ahead, if the site lasts more than one month ([section 4](#ch04))
 - [ ] Acceptance visit with the client and signed deficiency list, with a correction date for each item
 - [ ] End date of the work recorded in writing: it starts legal time limits ([section 10](#ch10))
 - [ ] Manuals, warranties, colours and product codes given to the client

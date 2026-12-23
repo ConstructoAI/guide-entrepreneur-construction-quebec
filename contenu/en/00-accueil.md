@@ -10,7 +10,7 @@ Just starting out? Follow the sections in order. Already have your licence? Go s
 <li><a href="#ch02-choosing-the-right-subclass">Choose your RBQ licence</a></li>
 <li><a href="pre-examen">Practise for the RBQ examinations</a></li>
 <li><a href="#ch03-does-your-work-fall-under-the-act">Find out if the CCQ concerns you</a></li>
-<li><a href="#ch09-overhead-and-margin">Calculate your hourly rate</a></li>
+<li><a href="#calcul-taux">Calculate your hourly rate</a></li>
 </ol></div>
 <div><h4>You have your first clients</h4><p>The company is running, but money and time are short.</p><ol>
 <li><a href="#ch08-sorting-before-you-travel">Sort the requests</a></li>
@@ -21,6 +21,7 @@ Just starting out? Follow the sections in order. Already have your licence? Go s
 <div><h4>You have experience</h4><p>You are checking a rule or preparing the next step.</p><ol>
 <li><a href="#ch03-your-subcontractors-and-their-wages">Avoid a subcontractor's debts</a></li>
 <li><a href="#ch10-the-legal-hypothec-your-best-protection">Protect an unpaid amount</a></li>
+<li><a href="#ch09-where-the-money-goes-in-a-new-house">See where the money goes in a new house</a></li>
 <li><a href="#ch14-moving-up-to-bigger-contracts">Move up to bigger contracts</a></li>
 <li><a href="#ch14-preparing-the-sale-or-the-succession">Prepare the sale or the succession</a></li>
 </ol></div>
@@ -40,7 +41,7 @@ Just starting out? Follow the sections in order. Already have your licence? Go s
 | Organization | Its role | When you deal with it | Details |
 | --- | --- | --- | --- |
 | **RBQ** | Issues licences and oversees the quality of the work | Before any bid and any advertising | [2](#ch02), [5](#ch05) |
-| **CCQ** | Enforces the collective agreements and issues competency certificates | Before you hire for covered work, then every month | [3](#ch03) |
+| **CCQ** | Enforces the collective agreements and issues competency certificates | Before the first covered work, even with no employees, then every month | [3](#ch03) |
 | **CNESST** | Insures workers and oversees safety and labour standards | At your first hire, then on every site | [4](#ch04), [12](#ch12) |
 | **The city** | Issues permits and applies the zoning | Before every project | [5](#ch05) |
 | **Revenu Québec and the Canada Revenue Agency** | Collect sales taxes, income tax and source deductions | When you register, then on fixed dates | [6](#ch06) |
@@ -68,7 +69,7 @@ All the deadlines of the year, taxes included, are in [section 16](#ch16).
 - **Subcontractor who works alone.** Since October 28, 2025, even when incorporated, they may count as your worker for the CNESST ([section 4](#ch04)).
 - **Extra not requested.** Since June 12, 2026, a consumer can have it refunded ([section 10](#ch10)).
 - **Shorelines and flood zones.** New rules have applied since March 1, 2026 ([section 5](#ch05)).
-- **The boss's hours.** The obligation planned for December 27, 2026 is postponed by one year ([section 3](#ch03)).
+- **The boss's hours.** With employees, the obligation planned for December 27, 2026 is postponed by one year. If you work alone, you must already declare them ([section 3](#ch03)).
 - **Old Construction Code.** The transition ends on October 17, 2027, not 2026 ([section 5](#ch05)).
 :::
 
@@ -76,11 +77,11 @@ All the deadlines of the year, taxes included, are in [section 16](#ch16).
 
 - **Orange boxes** point out an expensive trap. The "Going further" boxes are mostly for established companies.
 - **Checkboxes** stay checked on your device, even if you close the page.
-- **Five calculators** do the work for you: [licence](#ch02), [hourly rate and margin](#ch09), [legal hypothec deadlines](#ch10), [break-even point](#ch14).
-- **Ten Word templates** are in [section 15](#ch15). The calendar, the glossary and the useful numbers are in [section 16](#ch16).
+- **Six calculators** do the work for you: [licence](#ch02), [hourly rate, margin and new house](#ch09), [legal hypothec deadlines](#ch10), [break-even point](#ch14).
+- **Ten Word templates** are in [section 15](#ch15). The calendar, the glossary, the useful numbers and the table of laws are in [section 16](#ch16).
 - **"In force", "adopted" and "draft"** do not mean the same thing. A draft regulation does not bind you. An adopted regulation is waiting for its date.
-- **A "benchmark"** comes from practice, not from the law. Replace it with your own figures as soon as you have them.
+- **A "benchmark" or a "rule of thumb"** comes from practice, not from the law. Replace it with your own figures as soon as you have them.
 
 :::avis Before an important decision
-This guide gives general information, checked on December 22, 2026. Rates and rules change, often on January 1. Open the source, then talk to a lawyer, a notary or a CPA.
+This guide gives general information, checked on December 23, 2026. Rates and rules change, often on January 1. Open the source, then talk to a lawyer, a notary or a CPA.
 :::

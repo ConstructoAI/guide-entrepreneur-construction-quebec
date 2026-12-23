@@ -148,6 +148,7 @@ main{padding-block:44px 90px;max-width:880px}
 .corps li::marker{color:var(--bleu);font-weight:600}
 .corps ol>li::marker{font:600 .9em var(--mono)}
 .corps>p,.corps>ul,.corps>ol{max-width:41em}
+.corps .a-cocher{list-style:none;padding-left:0}.corps .a-cocher>li{padding-left:1.7em;text-indent:-1.55em}
 .corps code{font:.88em var(--mono);background:var(--teinte);padding:.1em .35em;border-radius:2px}
 
 /* Tableaux */
@@ -156,6 +157,7 @@ table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.45}
 .large table{min-width:760px;font-size:15px}
 thead th{background:var(--marine);color:#fff;text-align:left;font:600 17.5px/1.2 var(--condense);padding:11px 14px;vertical-align:bottom}
 thead th strong{color:#fff}
+thead th a{color:var(--azur)}thead th .fr-seul,.cartouche .fr-seul{color:#c4d6ea}
 td{padding:11px 14px;border-top:1px solid var(--trait);vertical-align:top}
 tbody tr:first-child td{border-top:0}
 tbody tr:nth-child(even){background:var(--voile)}
@@ -210,11 +212,15 @@ figcaption{font-size:15px;line-height:1.45;color:var(--doux);margin-top:14px;pad
 .gantt .axe span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
 .gantt .axe span:first-child{left:0;transform:none}.gantt .axe span:last-child{right:0;transform:none}
 .gantt b{font-weight:600;color:var(--titre);align-self:center}
-.gantt .rail{position:relative;height:30px;background:repeating-linear-gradient(90deg,var(--trait) 0 1px,transparent 1px var(--pas,20%))}
+.gantt .rail{position:relative;height:30px;background:linear-gradient(90deg,var(--trait) 1px,transparent 1px) 0 0/var(--pas,20%) 100%}
 .gantt .rail i{position:absolute;top:3px;bottom:3px;border-radius:2px;background:var(--bleu);color:#fff;font:600 13.5px/24px Barlow,sans-serif;padding-inline:8px;white-space:nowrap;overflow:hidden}
 .gantt .rail i.cle{background:var(--orange);color:#00102a}
 .gantt .rail i.fin{background:var(--marine)}
+.gantt .rail i.dehors{overflow:visible}.gantt .rail i.dehors span{position:absolute;right:calc(100% + 7px);color:var(--encre)}
 @media (prefers-color-scheme:dark){.gantt .rail i.fin{background:#e7f2fd;color:#002050}}
+/* Figure étroite : le nom passe au-dessus de sa barre, sinon le texte des barres serait coupé */
+.corps figure{container-type:inline-size}
+@media screen{@container (max-width:775px){.gantt{grid-template-columns:minmax(0,1fr);row-gap:3px}.gantt .axe{grid-column:1}.gantt .rail{margin-bottom:8px}}}
 
 /* Barres horizontales */
 .barres{display:grid;grid-template-columns:minmax(120px,215px) minmax(0,1fr);gap:7px 16px;font-size:15.5px;line-height:1.2;align-items:center}
@@ -223,6 +229,9 @@ figcaption{font-size:15px;line-height:1.45;color:var(--doux);margin-top:14px;pad
 .barres i{position:absolute;top:2px;bottom:2px;background:var(--bleu);border-radius:2px}
 .barres i.bas{background:var(--orange)}
 .barres i.ref{background:var(--marine)}
+.barres i.heures,.legende i.heures{background:#ea580c}
+.barres i.heures+i{border-left:2px solid var(--voile);border-radius:0 2px 2px 0}
+.pile-l.legende{margin-bottom:18px}.legende i{background:var(--bleu)}
 .barres em{position:absolute;top:3px;padding-left:8px;font:500 14.5px/22px var(--mono);color:var(--titre);white-space:nowrap}
 @media (prefers-color-scheme:dark){.barres i.ref{background:#e7f2fd}}
 
@@ -295,7 +304,9 @@ figcaption{font-size:15px;line-height:1.45;color:var(--doux);margin-top:14px;pad
 details{border-top:1px solid var(--trait)}
 details:last-of-type{border-bottom:1px solid var(--trait)}
 summary{cursor:pointer;padding:12px 4px;font:600 20px/1.2 var(--condense);color:var(--titre)}
-details ul{font-size:15.5px;line-height:1.4}
+.sources ul{font-size:15.5px;line-height:1.4}
+.corps>details>p,.corps>details>ul{max-width:41em}
+.corps>details:last-of-type{margin-bottom:1.8em}
 .fr-seul{color:var(--doux);font-size:.9em}
 .hote{font:400 13.5px var(--mono);color:var(--doux);margin-left:6px;overflow-wrap:anywhere}
 
@@ -366,9 +377,20 @@ details ul{font-size:15.5px;line-height:1.4}
     @bottom-right{content:counter(page) " of " counter(pages);font:8pt Barlow,sans-serif;color:#51657f}}
   @page couverture{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  body{font-size:9.8pt;line-height:1.48;overflow:visible;orphans:3;widows:3}
-  .barre,.sommaire,.appels,.ancre,.actions,.suivi,.calcul,.saut{display:none!important}
+  body{font-size:9.8pt;line-height:1.48;overflow:visible;orphans:2;widows:2}
+  p{text-wrap:wrap}  /* avec « pretty », Chrome oublie orphans et widows : des lignes seules en haut de page */
+  .barre,.appels,.ancre,.actions,.suivi,.calcul,.saut{display:none!important}
   .cadre{display:block;padding:0;max-width:none}
+  /* Table des matières. outils/pdf.mjs y inscrit les numéros de page (data-page). */
+  .sommaire{display:block;position:static;max-height:none;overflow:visible;padding:0;font-size:9.6pt;line-height:1.2;break-after:page}
+  .sommaire::before{content:"Table of contents";display:block;font:700 27pt/1 var(--condense);color:var(--titre);margin-bottom:7mm}
+  .sommaire>ul{columns:2;column-gap:12mm}
+  .sommaire a,.sommaire .ici>a{padding:1.4pt 0;gap:6pt;color:var(--encre);background:none}
+  .sommaire a::after{content:attr(data-page);margin-left:auto;padding-left:8pt;font-weight:400;font-variant-numeric:tabular-nums;color:var(--doux)}
+  .sommaire .n,.sommaire .ici>a .n{flex-basis:13pt;font:600 9.6pt/1.25 Barlow,sans-serif;text-align:left;color:var(--lien)}
+  .sommaire .partie{font-size:14pt;margin:9pt 0 4pt;padding-top:6pt;break-after:avoid}
+  .sommaire .ch{break-inside:avoid}.sommaire .ch>a{font-weight:600;color:var(--titre)}
+  .sommaire .ch>ul{display:block;margin:0 0 5pt 19pt;font-size:8.7pt}.sommaire .ch>ul a{padding:.7pt 0;color:var(--doux)}
   main{max-width:none;padding:0}
   .ouverture{page:couverture;break-after:page;height:279.4mm;display:flex;align-items:center}
   .ouverture .dedans{grid-template-columns:minmax(0,1fr);gap:9mm;width:100%;box-sizing:border-box;padding:0 19mm}
@@ -377,12 +399,14 @@ details ul{font-size:15.5px;line-height:1.4}
   .profils{grid-template-columns:repeat(3,minmax(0,1fr))}.profils>div{border-top:0;border-left:1px solid var(--trait)}.profils>div:first-child{border-left:0}
   .cles{grid-template-columns:repeat(4,minmax(0,1fr))}.cles b{font-size:24pt}.cles span{font-size:9pt}
   .cartouche .amorce{font-size:13pt}.cartouche dd{font-size:9.5pt}.accueil>.amorce{font-size:14pt}
-  .sources ul{columns:2;column-gap:9mm}.sources li{break-inside:avoid}
+  .sources ul{columns:2;column-gap:9mm;font-size:8.6pt;line-height:1.35}.sources .hote{font-size:7.8pt}.sources li{break-inside:avoid}
   .pied{break-inside:avoid;margin-top:12mm}
   .chapitre{break-before:page;margin:0}
   .cartouche{break-inside:avoid}
-  h3,h4{break-after:avoid}
-  .encadre,figure,tr,.cases li,.cles{break-inside:avoid}
+  h3,h4,summary,p:has(+ul),p:has(+ol),p:has(+.tableau){break-after:avoid}
+  tbody tr:first-child{break-after:avoid}tbody tr:last-child{break-before:avoid}
+  .gantt{grid-template-columns:200px minmax(0,1fr);font-size:10pt}.gantt .rail i{font-size:11px;padding-inline:4px}.legende{font-size:9.4pt}
+  .encadre,figure,tr,.cases li,.cles,.glossaire div{break-inside:avoid}
   .cases label{padding:7px 14px;gap:12px}.cases input{flex-basis:17px;width:17px;height:17px;margin:1px 0 0}
   .tableau{overflow:visible}.large table{min-width:0;font-size:8.6pt}
   table{font-size:9.4pt}td,thead th{padding:6px 8px}
@@ -591,7 +615,7 @@ dialog h2{font:700 30px/1.1 var(--condense);color:var(--titre);margin:0 0 .4em}
           <div><dt>RBQ pass mark</dt><dd>60%</dd></div>
           <div><dt>Cost and sign-up</dt><dd>None</dd></div>
         </dl>
-        <p class="date">Courtesy of <a href="https://constructoai.ca/" target="_blank" rel="noopener">Constructo AI</a>. Checked on December 22, 2026. Your answers stay in your browser.</p>
+        <p class="date">Courtesy of <a href="https://constructoai.ca/" target="_blank" rel="noopener">Constructo AI</a>. Checked on December 23, 2026. Your answers stay in your browser.</p>
       </div>
 
       <div class="copie">

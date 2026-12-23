@@ -24,7 +24,7 @@ Register [before the first work begins](https://www.legisquebec.gouv.qc.ca/fr/do
 1. Registraire des entreprises (enterprise registrar), to get your NEQ.
 2. GST and QST registration.
 3. CNESST registration.
-4. Licence from the RBQ, or from the CMEQ for electrical work and the CMMTQ for plumbing and heating.
+4. RBQ licence. For electrical work, the corporation of master electricians (CMEQ) issues it, and for plumbing and heating, the corporation of master pipe-mechanics (CMMTQ).
 5. Registration with the CCQ, online, with or without employees.
 
 Have these ready: your NEQ, your licence number, the contact details and birth dates of the directors, and the name of the person who will file the reports. Your information must be [identical](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%2011#se:2) to what the enterprise registrar and the RBQ have on file. Any change must be declared within 30 days, except a change of address or contact details, which must be declared beforehand.
@@ -36,7 +36,7 @@ Have these ready: your NEQ, your licence number, the contact details and birth d
 | Hourly dues to the AECQ | $0.03/h + taxes, minimum $5 per month |
 | [CCQ levy](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%209%20%282013%29#se:1), employer's share | 0.75% of pay, minimum $10 per month |
 
-Membership in the AECQ is [mandatory](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:40) and automatic. Its dues are billed with your first report that includes hours. After 24 straight months without a report or a notice of inactivity, you must register again and pay another $350.
+Membership in the AECQ is [mandatory](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:40) and automatic. Its annual dues are billed with your first report that includes hours, then every year with the October report. After 24 straight months without a report or a notice of inactivity, you must register again and pay another $350.
 
 ### You, the boss, on the job site
 
@@ -54,7 +54,7 @@ Here is the catch: an apprentice, even an owner, always works [under the supervi
 Already experienced? You can also go [straight to the journeyperson exam](https://www.ccq.org/fr-CA/qualification-acces-industrie/examen-qualification-2/admissibilite). You must prove a number of hours equal to the full apprenticeship of the trade, with invoices, contracts and income tax returns. Keep that proof from day one.
 :::
 
-:::attention Your own hours: the obligation is postponed to December 2027
+:::attention Your own hours: to declare now if you work alone, otherwise from December 2027
 Do you work **alone**, with no employee? You must [already declare your hours](https://chantiernumericcq.ccq.org/fr-CA/rapport-mensuel-modernise) every month. With at least one employee, it is optional for now. The CCQ's pages contradict each other on two points: sole proprietorships, and the benefits to pay when you work alone. Have your case confirmed at 1 877 973-5383.
 
 The obligation for every company was to begin on December 27, 2026. A [November 25 order in council](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2649-F.pdf) pushes it back to **December 26, 2027**. Declaring your hours now is still useful: they count toward your apprenticeship and the renewal of your card.
@@ -62,9 +62,11 @@ The obligation for every company was to begin on December 27, 2026. A [November 
 
 ### The expensive mistake: the "independent contractor"
 
-A contractor who has employees has [no right](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:19) to give work covered by the Act to an independent contractor, directly or through someone else. The only exceptions are heavy machinery, excavation and earthwork.
+An independent contractor, within the meaning of the Act, holds a specialized RBQ licence and does the work personally, with no employees at all. A contractor who has employees has [no right](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:19) to give them work covered by the Act, directly or through someone else. The only exceptions are heavy machinery, excavation and earthwork.
 
 So your subcontractor must be a real employer: RBQ licence, CCQ registration, employees who hold cards. A "guy who works for himself", paid by invoice, will be treated as your employee.
+
+**What if you are the independent contractor?** Except for heavy machinery, excavation and earthwork, your covered work is limited to [maintenance, repair and minor renovation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:19). Your client cannot be a contractor who has employees, and cannot have two independent contractors at a time on the site for this work. Charge, per hour, at least what the collective agreement gives an employee: wages, indemnities and benefits.
 
 ### Competency certificates, or "cards"
 
@@ -75,13 +77,13 @@ Construction has 25 trades and about thirty occupations. A person works as a jou
 | [Graduate of a recognized DEP](https://www.ccq.org/fr-CA/qualification-acces-industrie/certificat-competence/apprenti) (vocational diploma) | The diploma. Since November 23, 2026, a job guarantee is no longer required |
 | Student in a recognized program | A six-month card, not renewable, with no employer letter |
 | [Open labour pool](https://www.ccq.org/fr-CA/qualification-acces-industrie/bassins-main-oeuvre), no diploma | An employer who reserves the spot and [guarantees 150 hours](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%205#se:3) within three months at most. You also need the academic prerequisites for the DEP, or must commit to completing them within a year |
-| [Recognition of experience](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%205#se:2_5) | Proof of 35% of the apprenticeship hours, which is 2,100 hours in carpentry, and the 150-hour guarantee |
+| [Recognition of experience](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%205#se:2_5) | Proof of 35% of the apprenticeship hours, which is 2,100 hours in carpentry, the academic prerequisites for the DEP and the 150-hour guarantee. A woman or a person representative of diversity does not need the last two for a first card in a trade |
 | Owner who holds a licence | See above |
 
 - **Length of apprenticeship:** from [2,000 to 10,000 hours](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:13) depending on the trade, and 6,000 for carpenter-joiners.
 - **Apprentice carpenter's wage:** [60%, 70%, then 85%](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:25) of the journeyperson rate.
 - **Renewal:** the card is good for one year. It [renews by itself](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%205#se:7) if hours were reported in the last 14 months. An apprentice without a diploma, owners included, must also prove [30 hours of training](https://www.ccq.org/fr-CA/formation-perfectionnement/obligation-formation) per year.
-- **Ratio on the site:** at least [as many journeypersons as apprentices](https://www.ccq.org/fr-CA/loi-r20/etre-employeur/ratios) in the same trade, every day. An apprentice never works alone.
+- **Ratio, two counts:** on each site, every day, at least [as many journeypersons as apprentices](https://www.ccq.org/fr-CA/loi-r20/etre-employeur/ratios) in the same trade. And for all your sites together, outside the residential sector, [two journeypersons for one apprentice](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:19) in most trades, including carpentry-joinery. With a single journeyperson, you may still have one apprentice. On the site, a journeyperson can [supervise two](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:20) if one of them is a woman or, in most trades, an apprentice in the final period. An apprentice never works alone.
 
 ### Hiring by the book
 
@@ -91,11 +93,11 @@ Construction has 25 trades and about thirty occupations. A person works as a jou
 - [ ] Have the employee sign the declaration (choice of union) within 5 working days and send it to the CCQ and the union
 - [ ] Keep the register every day: start, break, end, site, trade
 - [ ] When laying someone off, give the 48-hour written notice where it applies
-- [ ] Send the end-of-employment notice (temporary layoff, layoff or departure), the next day at the latest
+- [ ] Send the end-of-employment notice (temporary layoff, permanent layoff or departure), the next day at the latest
 
 Hiring without a hiring number, or forgetting the notice of hiring or of the end of employment, costs [from $2,500 to $12,500](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:119_0_2) in the French version of the Act. The English version gives a maximum of $25,000 instead. The CCQ sometimes writes "48 hours" for the hiring notice. The [regulation](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:41) says "the next day at the latest", not counting Saturdays, Sundays and holidays.
 
-Looking for someone? Use the [Carnet référence construction](https://carnet.ccq.org/fr/), the CCQ's free referral service. The choice stays yours, and you can hire a person you already know. Hire first in the [region of the site](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:35), unless an exception applies.
+Looking for someone? [Declare your need first](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:107_9) in the [Carnet référence construction](https://carnet.ccq.org/fr/employeurs/carnet/), the CCQ's free referral service. This is mandatory, but the choice stays yours. Already know the person? Hire them directly, and notify the CCQ through the Carnet. Hire first in the [region of the site](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:35), unless an exception applies.
 
 ### What an hour of work really costs
 
@@ -105,7 +107,7 @@ Looking for someone? Use the [Carnet référence construction](https://carnet.cc
 In other words, count on about **1.5 times the wage**, before the truck, the tools, office costs and profit. [Section 9](#ch09) gives the cost of other trades and turns this cost into a rate to bill.
 
 :::attention The same worker will cost $73.86 as of April 25, 2027
-On that day, wages rise by [5.5% in light residential and 5% in the other sectors](https://www.apchq.com/actualites/negos-2025-2029-decision-du-conseil-darbitrage/). Calculated by this guide, assuming the insurance contribution does not change. A bid submitted in January for work in May must already take it into account.
+On that day, wages rise by [5.5% in light residential and 5% in the other sectors](https://www.apchq.com/actualites/negos-2025-2029-decision-du-conseil-darbitrage/). The employer's pension contribution goes from $5.21 to [$5.47 per hour](https://www.ccq.org/fr-CA/Nouvelles/2025/Taux-en-vigueur-27-avril-2025). Calculated by this guide, if the insurance contribution stays at $2.93, as in 2026. If it rose to the $3.31 planned in the same agreement, the hour would cost $74.28. A bid submitted in January for work in May must already take it into account.
 :::
 
 The wages of every trade are in the [CCQ tool](https://www.ccq.org/fr-CA/avantages-sociaux/salaire-taux). The rate depends on the building, not on your company:
@@ -118,7 +120,7 @@ The wages of every trade are in the [CCQ tool](https://www.ccq.org/fr-CA/avantag
 
 Some rules of the [residential collective agreement](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-19) that change a price:
 
-- **Overtime**: time and a half in light residential, double time in heavy. In light residential, a day lost to weather can be [made up on Saturday](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-18) at the regular rate, if the employee agrees.
+- **Overtime**: time and a half in light residential, double time in heavy. In light residential, a day lost to weather can be [made up on Saturday](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-18) at the regular rate, if the employee agrees and you notify the CCQ without delay.
 - **[Showing up on site](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-20)**: an employee sent home is owed 4 hours of pay, or 1 hour if the weather prevents the start.
 - **[Travel](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-23)**: $0.67 per kilometre when you ask the employee to use their vehicle for the business. In heavy residential, it is also owed beyond 40 km between their home and the site. Room and board: $184 a day if the site is 120 km or more from home. From April 25, 2027, it will be $0.70 and $193.
 - **[Recall](https://www.ccq.org/fr-CA/loi-r20/conventions-collectives/conventions-collectives/residentiel/section-12)**: after a layoff, you must call back your former employees before hiring anyone else. This right lasts up to 6 months, or 12 months after more than 1,500 hours with you.
@@ -142,7 +144,7 @@ The calendar of 2027 periods and due dates is in [section 16](#ch16).
 
 ### Your subcontractors and their wages
 
-If a subcontractor does not pay its employees, you [owe them their wages](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:54). This responsibility ends six months after the end of the subcontractor's work, if it holds the right licence and no complaint was filed.
+If a subcontractor does not pay its employees, you [owe them their wages](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:54). This responsibility ends six months after the end of the subcontractor's work, if it holds the right licence. It continues if, before that date, an employee files a complaint, a lawsuit is started or the CCQ claims amounts.
 
 The CCQ's [situation letter](https://www.ccq.org/fr-CA/annexes/lettre-etat-situation) measures this risk. It costs $30 and arrives in three working days. You can request your own, which lists the subcontractors in default on your site, or require one from each of them.
 
@@ -175,7 +177,7 @@ Ask for their identity certificate, walk with them and stick to the facts. Keep 
 | Date | Change |
 | --- | --- |
 | May 28, 2024 | [Versatility](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:4_0_1): a journeyperson can do a task outside their trade if it is related, part of the same work sequence and short. Excluded: electrical, pipefitting, refrigeration, fire protection, elevators, cranes and structure |
-| November 30, 2024 | [Mobility](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38_1): a journeyperson with 15,000 hours can work anywhere in Québec. You can take an employee outside their region once they have [750 hours with you](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38), or 400 hours for a woman or a person representative of diversity |
+| November 30, 2024 | [Mobility](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38_1): a journeyperson or an occupation certificate holder with 15,000 hours can work anywhere in Québec. You can take an employee outside their region if they worked [750 hours with you](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38) in roughly the two years before their card was renewed, or 400 hours for a woman or a person representative of diversity. Check that their card says so |
 | November 23, 2026 | DEP graduates: the 150-hour job guarantee is gone |
 | December 26, 2027 | [Postponed by one year](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2649-F.pdf): hours of the designated representative go in every company's monthly report |
 | Date to come | [Adopted, not in force](https://www.ccq.org/fr-CA/loi-r20/modernisation): apprentice card after 4,000 hours in an occupation, and a wider ratio for diversity |

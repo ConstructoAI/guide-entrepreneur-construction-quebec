@@ -1,13 +1,13 @@
 ## 14. Finances and growth
 
-A profitable company can run out of cash, because it pays its employees and suppliers weeks before it gets paid. Watch three numbers: the cash available over the next 13 weeks, the gross margin of each project and your fixed costs.
+A profitable company can run out of cash, because it pays its employees and suppliers weeks before it gets paid. Watch three numbers: the cash available over the next 13 weeks, the gross margin of each project and your overhead, also called fixed costs.
 
 ### The four figures to understand
 
 | Term | What it is | What it is for |
 | --- | --- | --- |
 | Direct costs | Labour, materials, subcontractors and rentals for a specific project | Knowing what the project really costs |
-| Gross margin | Selling price minus direct costs | Paying the fixed costs, then making a profit |
+| Gross margin | Selling price minus direct costs | Paying the overhead, then making a profit |
 | Overhead | Office, trucks, insurance, licences, software, the owner's unbilled salary | Setting the minimum sales to reach |
 | Net profit | Gross margin minus overhead | Investing, repaying debt and absorbing setbacks |
 
@@ -24,7 +24,7 @@ Five ways to reduce this gap:
 1. **Invoice more often.** One invoice every two weeks is better than a single one at the end of the month.
 2. **Link each payment to a visible milestone**: foundation poured, framing completed, drywall installed. The client sees what they are paying for.
 3. **Ask for a reasonable advance payment** and order expensive materials after you have received it.
-4. **Negotiate 30 days with your suppliers** before you need it.
+4. **Negotiate 30-day payment terms with your suppliers** before you need them.
 5. **Open a line of credit when everything is going well.** Banks are reluctant to lend to a company that is already short of cash.
 
 ### Forecasting cash over 13 weeks
@@ -55,7 +55,7 @@ These thresholds are management benchmarks, not official standards. Adjust them 
 | Indicator | Calculation | Warning sign |
 | --- | --- | --- |
 | Gross margin per project | (Price − direct costs) ÷ price | More than 3 points below the bid |
-| Current ratio | Current assets ÷ current liabilities | Less than 1.2 |
+| Working capital ratio | Current assets ÷ current liabilities | Less than 1.2, just above the 1.15 that GCR asks for ([section 7](#ch07)) |
 | Average collection period | Accounts receivable ÷ annual sales × 365 | More than 45 days |
 | Backlog | Contracts signed, not yet carried out | Less than 3 months of work |
 | Win rate | Contracts won ÷ bids submitted | Less than 20%, or more than 50% (prices too low) |
@@ -75,7 +75,7 @@ A corporation can pay its owner a salary, a dividend or a mix of both.
 The right answer depends on your income, your family and your plans: review it every fall with a CPA, before the end of the year.
 
 :::attention The corporation's money is not yours
-- **A withdrawal without a decision** is a loan from the corporation. In general, if it is not repaid [within the year following the end of the fiscal period](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-3#se:115), it is added to your income.
+- **Money you take out without declaring it as salary or a dividend** is a loan from the corporation. In general, if it is not repaid [within the year following the end of the fiscal period](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-3#se:115), it is added to your income.
 - **A dividend** is prohibited if the corporation [can no longer pay its debts](https://www.legisquebec.gouv.qc.ca/fr/document/lc/S-31.1#se:104) on time. The directors who approved it must [pay it back](https://www.legisquebec.gouv.qc.ca/fr/document/lc/S-31.1#se:156).
 :::
 
@@ -120,14 +120,14 @@ Many contractors add a second corporation, which holds the shares of the first. 
 Four signs should make you act the same week:
 
 - A new client's advance payment is used to pay for an old project.
-- Tax or source deduction remittances are falling behind.
+- Sales tax or source deduction remittances are falling behind.
 - The line of credit stays maxed out for months.
 - Suppliers demand payment on delivery.
 
-Act in this order, **before** the missed deadline:
+Act in this order, **before** you miss a deadline:
 
 1. **Have your CPA work out the real balance**, project by project.
-2. **Pay wages, source deductions and taxes first.** Directors are personally liable for them ([section 6](#ch06)).
+2. **Pay wages, source deductions and sales taxes first.** Directors are personally liable for them ([section 6](#ch06)).
 3. **Call Revenu Québec and the bank** to propose a payment schedule.
 4. **Consult a licensed insolvency trustee.** This does not commit you to bankruptcy. A [proposal](https://ised-isde.canada.ca/site/bureau-surintendant-faillites/fr/vous-devez-largent/vous-devez-largent-proposition-vertu-section-i) lets a business negotiate its debts, and it suspends legal action by unsecured creditors.
 

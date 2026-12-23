@@ -26,6 +26,24 @@ test('taux : les parts font le prix', () => {
 });
 test('marge de 25 % = majoration de 33,3 %', () => { const r = c.marge({ cout: 50000, marge: 25 }); proche(r.prix, 66666.6667, 'prix'); proche(r.majoration, 33.3333, 'majoration'); proche(r.siMajoration, 62500, 'erreur'); });
 test('seuil : 90 000 $ à 25 % = 360 000 $, 12 contrats de 30 000 $', () => { const r = c.seuil({ fixes: 90000, brute: 25, contrat: 30000 }); proche(r.ventes, 360000, 'ventes'); proche(r.contrats, 12, 'contrats'); });
+test('maison neuve : les parts font 100 %, avec ou sans puits', () => {
+  for (const puits of [true, false]) {
+    const r = c.maison({ cout: 400000, puits });
+    assert.equal(r.length, 13); proche(r.reduce((s, l) => s + l.part, 0), 100, 'parts');
+    assert.ok(Math.abs(r.reduce((s, l) => s + l.montant, 0) - 400000) <= 650, 'montants');
+  }
+  const terrain = r => r.find(l => l.nom.includes('Excavation')).part;
+  proche(terrain(c.maison({ cout: 1 })), 11.402, 'avec puits'); proche(terrain(c.maison({ cout: 1, puits: false })), (11.402 - 6.483) / (100 - 6.483) * 100, 'sans puits');
+});
+test('maison neuve : mêmes parts dans le calculateur, la figure et le tableau', () => {
+  const lire = (...p) => readFileSync(join(ici, '..', ...p), 'utf8'), fr = v => v.toFixed(1).replace('.', ',') + ' %';
+  const figure = lire('gabarit', 'figures', 'maison-neuve.html'), fiche = lire('contenu', 'fr', '09-estimer-et-soumissionner.md');
+  for (const l of c.maison({ cout: 1 })) {
+    const nom = l.nom.slice(1).split('|')[0];
+    assert.ok(figure.includes(`${nom} : ${fr(l.part)}`), `figure : ${nom} ${fr(l.part)}`);
+    assert.ok(fiche.includes(`| ${nom} | ${fr(l.part)} |`), `tableau : ${nom} ${fr(l.part)}`);
+  }
+});
 test('hypothèque légale : 30 jours et 6 mois', () => {
   let r = c.hypotheque({ fin: '2027-06-18' }); assert.equal(iso(r.avis), '2027-07-18'); assert.equal(iso(r.extinction), '2027-12-18');
   r = c.hypotheque({ fin: '2027-08-31' }); assert.equal(iso(r.avis), '2027-09-30'); assert.equal(iso(r.extinction), '2028-02-29');

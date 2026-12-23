@@ -10,7 +10,7 @@ Vous débutez? Suivez les sections dans l'ordre. Vous avez déjà votre licence?
 <li><a href="#ch02-choisir-la-bonne-sous-categorie">Choisir votre licence RBQ</a></li>
 <li><a href="pre-examen">Vous exercer pour les examens de la RBQ</a></li>
 <li><a href="#ch03-vos-travaux-sont-ils-assujettis">Savoir si la CCQ vous concerne</a></li>
-<li><a href="#ch09-frais-generaux-et-marge">Calculer votre taux horaire</a></li>
+<li><a href="#calcul-taux">Calculer votre taux horaire</a></li>
 </ol></div>
 <div><h4>Vous avez vos premiers clients</h4><p>L'entreprise roule, mais l'argent et le temps manquent.</p><ol>
 <li><a href="#ch08-trier-avant-de-se-deplacer">Trier les demandes</a></li>
@@ -21,6 +21,7 @@ Vous débutez? Suivez les sections dans l'ordre. Vous avez déjà votre licence?
 <div><h4>Vous avez de l'expérience</h4><p>Vous vérifiez une règle ou préparez la prochaine étape.</p><ol>
 <li><a href="#ch03-vos-sous-traitants-et-leurs-salaires">Éviter les dettes d'un sous-traitant</a></li>
 <li><a href="#ch10-l-hypotheque-legale-votre-meilleure-protection">Protéger une somme impayée</a></li>
+<li><a href="#ch09-ou-va-l-argent-d-une-maison-neuve">Voir où va l'argent d'une maison neuve</a></li>
 <li><a href="#ch14-passer-a-de-plus-gros-contrats">Passer à de plus gros contrats</a></li>
 <li><a href="#ch14-preparer-la-vente-ou-la-releve">Préparer la vente ou la relève</a></li>
 </ol></div>
@@ -40,7 +41,7 @@ Vous débutez? Suivez les sections dans l'ordre. Vous avez déjà votre licence?
 | Organisme | Son rôle | Quand vous y avez affaire | Détails |
 | --- | --- | --- | --- |
 | **RBQ** | Délivre les licences et surveille la qualité des travaux | Avant toute soumission et toute publicité | [2](#ch02), [5](#ch05) |
-| **CCQ** | Applique les conventions collectives et délivre les cartes de compétence | Avant d'embaucher pour des travaux assujettis, puis chaque mois | [3](#ch03) |
+| **CCQ** | Applique les conventions collectives et délivre les cartes de compétence | Avant les premiers travaux assujettis, même sans salarié, puis chaque mois | [3](#ch03) |
 | **CNESST** | Assure les travailleurs et surveille la sécurité et les normes du travail | À la première embauche, puis à chaque chantier | [4](#ch04), [12](#ch12) |
 | **La ville** | Délivre les permis et applique le zonage | Avant chaque projet | [5](#ch05) |
 | **Revenu Québec et Agence du revenu du Canada** | Perçoivent les taxes, l'impôt et les retenues | À l'inscription, puis à dates fixes | [6](#ch06) |
@@ -68,7 +69,7 @@ Toutes les échéances de l'année, impôts compris, sont à la [section 16](#ch
 - **Sous-traitant qui travaille seul.** Depuis le 28 octobre 2025, même incorporé, il peut compter comme votre travailleur à la CNESST ([section 4](#ch04)).
 - **Extra non demandé.** Depuis le 12 juin 2026, un particulier peut se le faire rembourser ([section 10](#ch10)).
 - **Rives et zones inondables.** De nouvelles règles s'appliquent depuis le 1er mars 2026 ([section 5](#ch05)).
-- **Heures du patron.** L'obligation prévue pour le 27 décembre 2026 est reportée d'un an ([section 3](#ch03)).
+- **Heures du patron.** Avec des salariés, l'obligation prévue pour le 27 décembre 2026 est reportée d'un an. Si vous travaillez seul, vous devez déjà les déclarer ([section 3](#ch03)).
 - **Ancien Code de construction.** La transition finit le 17 octobre 2027, et non 2026 ([section 5](#ch05)).
 :::
 
@@ -76,11 +77,11 @@ Toutes les échéances de l'année, impôts compris, sont à la [section 16](#ch
 
 - **Les encadrés orange** signalent un piège qui coûte cher. Les encadrés « Pour aller plus loin » s'adressent surtout aux entreprises établies.
 - **Les cases à cocher** restent cochées sur votre appareil, même si vous fermez la page.
-- **Cinq calculateurs** font le travail à votre place : [licence](#ch02), [taux horaire et marge](#ch09), [délais de l'hypothèque légale](#ch10), [seuil de rentabilité](#ch14).
-- **Dix modèles Word** sont à la [section 15](#ch15). Le calendrier, le glossaire et les numéros utiles sont à la [section 16](#ch16).
+- **Six calculateurs** font le travail à votre place : [licence](#ch02), [taux horaire, marge et maison neuve](#ch09), [délais de l'hypothèque légale](#ch10), [seuil de rentabilité](#ch14).
+- **Dix modèles Word** sont à la [section 15](#ch15). Le calendrier, le glossaire, les numéros utiles et la table des lois sont à la [section 16](#ch16).
 - **« En vigueur », « adopté » et « projet »** ne veulent pas dire la même chose. Un projet de règlement ne vous oblige à rien. Un règlement adopté attend sa date.
 - **Un « repère »** vient de la pratique, pas de la loi. Remplacez-le par vos propres chiffres dès que vous les avez.
 
 :::avis Avant une décision importante
-Ce guide donne de l'information générale, vérifiée le 22 décembre 2026. Les taux et les règles changent, souvent le 1er janvier. Ouvrez la source, puis parlez à un avocat, à un notaire ou à un CPA.
+Ce guide donne de l'information générale, vérifiée le 23 décembre 2026. Les taux et les règles changent, souvent le 1er janvier. Ouvrez la source, puis parlez à un avocat, à un notaire ou à un CPA.
 :::

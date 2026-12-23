@@ -13,7 +13,7 @@ def ecrire(nom, lignes):
 PAIE = dict(
     salaire=45.76, conges=0.13, retraite=5.21, medic=2.93, taxe_assurance=0.09975, equipement=0.65,
     rrq=0.063, exemption_rrq=67.30, assurance_emploi=0.0129 * 1.4, rqap=0.00602, fss=0.0165, prelevement=0.0075,
-    cnesst=0.0682 + 0.00044, plafond_cnesst=106000 / 52.14, avantage_imposable=2.79,
+    cnesst=0.0682 + 0.00044, plafond_cnesst=106000 / 52.14, avantage_imposable=2.815,
     aecq=0.03, indemnisation=0.02, formation=0.20, sectorielle=0.043,
 )
 
@@ -32,8 +32,11 @@ def cout_horaire(p, heures=40):
 
 def salaire():
     """Coût d'une heure à compter du 1er janvier 2027."""
-    lourd = dict(PAIE, salaire=49.61, taxe_assurance=0.09, assurance_emploi=0.013 * 1.4, cnesst=0.0608, plafond_cnesst=1975.46)
+    lourd = dict(PAIE, salaire=49.61, taxe_assurance=0.09, assurance_emploi=0.013 * 1.4, cnesst=0.0608, plafond_cnesst=1975.46, avantage_imposable=2.79)
     assert round(sum(cout_horaire(lourd)), 2) == 74.76, "la méthode ne redonne plus l'exemple publié"
+    # Section 3 : salaire et retraite du 25 avril 2027, avec l'assurance de 2026 (2,93 $) puis celle de l'entente de 2025 (3,31 $)
+    avril = dict(PAIE, salaire=48.28, retraite=5.47)
+    assert [round(sum(cout_horaire(dict(avril, medic=m))), 2) for m in (2.93, 3.31)] == [73.86, 74.28], "corriger l'encadré du 25 avril 2027, à la section 3"
     noms = [
         ("Salaire de base", "Base wage", "#0078d4", "#fff"),
         ("Vacances et jours fériés (13 %)", "Vacation and holidays (13%)", "#6cb8f6", "#00102a"),
@@ -124,6 +127,37 @@ def prix():
     ecrire("prix.html", o + ["</div>"])
 
 
+def maison_neuve():
+    """Coût direct d'une maison neuve, en % : moyenne de quatre soumissions lues le 23 décembre 2026 (chapitre 9).
+    Total du corps de métier, puis ce qui va aux heures de l'équipe. Mêmes parts dans gabarit/calculs.js : tester.mjs les compare."""
+    d = [("Structure et charpente", "Structure and framing", 24.972, 15.265), ("Finition intérieure", "Interior finishing", 16.434, 1.825),
+         ("Finition extérieure", "Exterior finishing", 15.308, 11.625), ("Excavation et terrassement", "Excavation and site work", 11.402, 0),
+         ("Fondation", "Foundation", 6.890, 0.439), ("Portes et fenêtres", "Doors and windows", 5.659, 1.340), ("Isolation", "Insulation", 5.077, 4.531),
+         ("Toiture", "Roofing", 3.721, 1.592), ("Plomberie", "Plumbing", 3.441, 0), ("Électricité", "Electrical", 2.941, 0),
+         ("Ventilation et chauffage", "Ventilation and heating", 2.124, 0), ("Location d'équipement", "Equipment rental", 1.247, 0),
+         ("Garanties et assurances", "Guarantee and insurance", 0.780, 0)]
+    total, equipe = sum(t for _, _, t, _ in d), sum(e for *_, e in d)
+    assert abs(total - 100) < 0.01 and round(equipe) == 37, "les parts ne font plus 100 %, ou l'équipe n'est plus à 37 %"
+    assert d == sorted(d, key=lambda x: -x[2]), "les corps de métier ne sont plus en ordre"
+    fr = lambda v: f"{v:.1f} %".replace(".", ",")
+    en = lambda v: f"{v:.1f}%"
+    dit_fr = "; ".join(a + " " + fr(t) + (f", dont {fr(e)} pour les heures de l'équipe" if e else "") for a, _, t, e in d)
+    dit_en = "; ".join(b + " " + en(t) + (f", including {en(e)} for the crew's hours" if e else "") for _, b, t, e in d)
+    o = ['<div class="pile-l legende">',
+         f'<div><i class="heures"></i><span>⟦Heures de l\'équipe|Crew hours⟧</span><b>⟦{equipe:.0f} %|{equipe:.0f}%⟧</b></div>',
+         f'<div><i></i><span>⟦Matériaux, sous-traitants et le reste|Materials, subcontractors and the rest⟧</span><b>⟦{100 - equipe:.0f} %|{100 - equipe:.0f}%⟧</b></div>',
+         '</div>',
+         f'<div class="barres" role="img" aria-label="⟦Part de chaque corps de métier dans le coût direct d\'une maison neuve : {dit_fr}|Share of each trade in the direct cost of a new house: {dit_en}⟧">']
+    echelle = 86 / d[0][2]
+    for a, b, t, e in d:
+        bulle_fr = f"{a} : {fr(t)}" + (f", dont {fr(e)} pour les heures de l'équipe" if e else "")
+        bulle_en = f"{b}: {en(t)}" + (f", including {en(e)} for the crew's hours" if e else "")
+        o.append(f'<b>⟦{a}|{b}⟧</b><span class="rail" title="⟦{bulle_fr}|{bulle_en}⟧">'
+                 + (f'<i class="heures" style="left:0;width:{e * echelle:.2f}%"></i>' if e else "")
+                 + f'<i style="left:{e * echelle:.2f}%;width:{(t - e) * echelle:.2f}%"></i><em style="left:{t * echelle:.2f}%">⟦{fr(t)}|{en(t)}⟧</em></span>')
+    ecrire("maison-neuve.html", o + ["</div>"])
+
+
 def echeancier():
     """Échéancier fictif d'un agrandissement, en semaines : début, fin, genre (cle, fin ou rien)."""
     duree = 15
@@ -158,5 +192,6 @@ if __name__ == "__main__":
     permis()
     demande()
     prix()
+    maison_neuve()
     echeancier()
     print("graphiques : ok")

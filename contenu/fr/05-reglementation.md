@@ -29,29 +29,31 @@ Pour lire un règlement sans vous tromper :
 | Domaine | Édition en vigueur | Depuis | L'ancienne édition |
 | --- | --- | --- | --- |
 | [Bâtiment](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%202) | Code national du bâtiment 2020, modifié pour le Québec | 17 avril 2025 | Permise si les travaux débutent [avant le 17 octobre 2027](https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2026-08-26-prolongation-de-la-periode-transitoire-en-batiment-et-en-electricite-reglements-publies-pour-entree-en-vigueur/) |
-| [Électricité](https://www.rbq.gouv.qc.ca/lois-reglements-et-codes/code-de-construction-et-code-de-securite/) | Code canadien de l'électricité, 25e édition, modifié pour le Québec | 26 mars 2026 | Permise si les travaux débutent avant le 17 octobre 2027 |
+| [Électricité](https://www.rbq.gouv.qc.ca/lois-reglements-et-codes/code-de-construction-et-code-de-securite/) | Code canadien de l'électricité, 25e édition, modifié pour le Québec | 26 mars 2026 | Permise si les travaux débutent [avant le 17 octobre 2027](https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2026-08-26-prolongation-de-la-periode-transitoire-en-batiment-et-en-electricite-reglements-publies-pour-entree-en-vigueur/) |
 | Plomberie | Code national de la plomberie 2020, modifié pour le Québec | 11 juillet 2024 | Plus permise |
 | Énergie, grands bâtiments | Code national de l'énergie pour les bâtiments 2020, modifié pour le Québec | 13 juillet 2024 | Plus permise |
 
 Le nouveau chapitre Bâtiment [relève l'accessibilité](https://www.rbq.gouv.qc.ca/domaines-dintervention/batiment/la-reglementation/chapitre-batiment-du-code-de-construction/chapitre-batiment-du-code-de-construction-du-quebec-incluant-le-cnb-2020/), permet le bois massif jusqu'à 12 étages et exige une colonne d'évacuation du radon dans les logements neufs.
 
 :::astuce Écrivez l'édition dans le contrat
-Pendant la transition, deux éditions sont permises. Une phrase suffit : « Prix établi selon le Code de construction du Québec, chapitre Bâtiment, édition 2020 modifiée. » Sans elle, un client peut vous réclamer la version la plus exigeante au prix de l'autre.
+Pendant la transition, deux éditions sont permises. Une phrase suffit : « Prix établi selon le Code de construction du Québec, chapitre Bâtiment, édition 2020 modifiée. » Sans elle, un client peut vous réclamer la version la plus exigeante au prix de l'autre. Pour un petit bâtiment que le chapitre provincial ne vise pas, écrivez plutôt l'édition adoptée par la ville.
 :::
 
 ### Petits bâtiments : c'est souvent la ville qui décide
 
-Le chapitre Bâtiment provincial [ne vise pas](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%202#se:1_04) plusieurs petits bâtiments. Une seule condition suffit pour être exempté :
+Le chapitre Bâtiment provincial [ne vise pas](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%202#se:1_04) plusieurs petits bâtiments, à condition qu'ils aient **un seul usage principal**. Il suffit alors d'être dans l'un de ces cas :
 
 - immeuble de logements d'au plus 2 étages, **ou** d'au plus 8 logements, sauf une résidence pour aînés;
 - établissement d'affaires d'au plus 2 étages;
 - commerce d'au plus 300 m² de plancher;
 - bâtiment agricole ou industriel.
 
+Deux usages principaux dans le même bâtiment, comme un commerce sous des logements, et le Code provincial s'applique, même si le bâtiment est petit.
+
 Exempté ne veut pas dire sans règle :
 
 - **La ville peut adopter le Code** par règlement, dans [l'édition de son choix](https://www.rbq.gouv.qc.ca/domaines-dintervention/batiment/la-rbq-et-les-batiments/pouvoirs-de-surveillance-des-municipalites/). D'une ville à l'autre, l'édition change. Demandez-la avant de dessiner.
-- **L'isolation et l'étanchéité à l'air** (section 9.36 du Code) s'appliquent quand même à une habitation d'au plus 3 étages et de 600 m² d'aire.
+- **L'isolation et l'étanchéité à l'air** (section 9.36 du Code) s'appliquent quand même à une habitation d'au plus 3 étages et d'au plus 600 m² d'aire de bâtiment.
 - **La plomberie et l'électricité** suivent toujours le code provincial, même dans une maison.
 - **Une maison usinée** doit être [certifiée CSA A277](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%202#se:1_07) avant d'être vendue.
 
@@ -67,7 +69,7 @@ Avant de fixer un prix, appelez le service d'urbanisme avec l'adresse exacte :
 - [ ] Le zonage permet l'usage et le nombre de logements voulus
 - [ ] Les marges, la hauteur et la superficie au sol sont respectées
 - [ ] Le secteur est, ou n'est pas, soumis à une approbation de l'architecture ou à des règles de patrimoine
-- [ ] Le terrain n'est ni au bord de l'eau, ni inondable, ni en zone agricole, ni contaminé
+- [ ] Le terrain n'est ni au bord de l'eau, ni inondable, ni exposé aux glissements de terrain, ni en zone agricole, ni contaminé
 - [ ] Aucun règlement n'est en train de changer. Un simple [avis de motion](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-19.1#se:114) peut bloquer un projet permis la veille
 - [ ] La liste des documents, le tarif et le délai du moment sont connus
 
@@ -102,7 +104,7 @@ Pour un bâtiment visé par le chapitre Bâtiment, demandez à la RBQ comment d�
 
 Dans les deux premiers cas, il ne doit pas y avoir plus d'un étage de sous-sol. La [superficie](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-21#se:16_2) compte les étages hors sol, mesurés à l'extérieur des murs. Le sous-sol n'y entre pas.
 
-- **Ingénieur.** La structure et les systèmes mécaniques et électriques lui sont [réservés](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-9#se:3). La principale exception vise un bâtiment non industriel dont **toutes** les solutions viennent de la partie 9 du Code. Une poutre hors des tableaux suffit pour qu'il en faille un.
+- **Ingénieur.** La structure et les systèmes mécaniques et électriques lui sont [réservés](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-9#se:3). La principale exception vise un bâtiment non industriel dont **toutes** les solutions viennent de la partie 9 du Code. Une poutre hors des tableaux suffit pour qu'il en faille un. Un <a href="#ch13-les-calculs-de-charge-en-ligne">calculateur en ligne</a> aide à prévoir un prix, pas à approuver une structure.
 - **Arpenteur-géomètre.** Le piquetage d'un terrain, le lotissement et le certificat de localisation lui sont [réservés](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-23#se:34). Faits par un autre, ils n'ont [aucune valeur](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-23#se:35).
 
 :::attention Les limites se mesurent après les travaux
@@ -111,14 +113,17 @@ Une annexe qui fait passer un commerce de 280 à 310 m² exige un architecte. Un
 L'entrepreneur qui construit avec un plan non signé, quand la loi exige un architecte, [commet lui-même l'infraction](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-21#se:17).
 :::
 
+**Une règle ne convient pas à votre bâtiment?** La RBQ peut approuver une méthode ou un matériau [équivalent](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:127), ou permettre des [mesures différentes](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:128) quand la règle ne peut raisonnablement pas s'appliquer. Faites la [demande](https://www.rbq.gouv.qc.ca/domaines-dintervention/batiment/les-mesures-equivalentes-et-les-mesures-differentes/demande-de-mesures-equivalentes-ou-de-mesures-differentes/) avant les travaux : un oubli, un coût élevé ou un ouvrage déjà fini n'est pas un motif valable.
+
 ### Quatre questions avant de creuser
 
-**1. Y a-t-il de l'eau, une terre agricole ou un ancien commerce sur le terrain?** Ces situations bloquent le permis tant qu'elles ne sont pas réglées.
+**1. Y a-t-il de l'eau, une forte pente, une terre agricole ou un ancien commerce sur le terrain?** Ces situations bloquent le permis tant qu'elles ne sont pas réglées.
 
 | Terrain | Ce qu'il faut avant de commencer |
 | --- | --- |
 | [Rive](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/85828.pdf) : 10 m du bord de l'eau, 15 m si c'est abrupt | Un permis municipal selon les règles provinciales du 1er mars 2026. Une maison neuve y est [interdite](https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/amenagement-protection-rives-littoral-zones-inondables/realiser-travaux), comme dans la plupart des zones inondables. Amende de 15 000 $ à 3 000 000 $ pour une entreprise |
-| Milieu humide : marais, marécage, tourbière | L'[autorisation du ministre de l'Environnement](https://www.legisquebec.gouv.qc.ca/fr/document/lc/Q-2#se:22), puis le permis |
+| Milieu humide : marais, marécage, tourbière | L'[autorisation du ministre de l'Environnement](https://www.legisquebec.gouv.qc.ca/fr/document/lc/Q-2#se:22), sauf exceptions, puis le permis |
+| Talus, haut ou pied d'une forte pente | Des règles municipales contre les glissements de terrain. Bâtir, remblayer, creuser ou installer une piscine peut y être interdit, sauf si une [expertise géotechnique](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/amenagement_territoire/orientations_gouvernementales/cadre_normatif_glissements_terrain.pdf) montre que c'est sécuritaire |
 | [Zone agricole](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-41.1#se:26) | L'autorisation de la CPTAQ, sauf droits acquis ou exceptions. Amende de [30 000 $ à 300 000 $](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-41.1#se:90_0_1) pour une entreprise |
 | Ancienne station-service, garage, usine | Une [étude des sols](https://www.legisquebec.gouv.qc.ca/fr/document/lc/Q-2#se:31_53) si l'usage change. La ville tient une [liste publique](https://www.legisquebec.gouv.qc.ca/fr/document/lc/Q-2#se:31_68) des terrains contaminés |
 | [Maison sans égout](https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%2022#se:4) | Un permis pour l'installation septique, avec une étude de sol signée. Aussi pour ajouter une chambre |
@@ -129,24 +134,27 @@ Tout guide écrit avant 2026 est périmé sur les rives et les zones inondables.
 
 1. Faites une demande gratuite à [Info-Excavation](https://www.info-ex.com/faq/). La RBQ conseille [quatre jours ouvrables d'avance](https://www.rbq.gouv.qc.ca/vous-etes/entrepreneur/travaux-dexcavation/).
 2. Cherchez vous-même les fils et les tuyaux **privés**, vers un garage ou une piscine. Personne ne les localise pour vous.
-3. Creusez à la main, à l'eau ou par aspiration tant que vous n'avez pas vu le réseau. Cette [zone tampon](https://www.info-ex.com/wp-content/uploads/2025/02/Directives_fev-2025_Final-avec-marques-de-corrections.pdf) est de 1 m de chaque côté d'une conduite de gaz ou d'un câble, de 1,5 m pour la haute tension et de 3 m pour un gros gazoduc. Dans ce dernier cas, il faut aussi une autorisation écrite. Les consignes du propriétaire du réseau passent avant ces distances.
+3. Près d'un réseau, creusez à la main, à l'eau ou par aspiration jusqu'à ce que vous l'ayez vu. Cette [zone tampon](https://www.info-ex.com/wp-content/uploads/2025/02/Directives_fev-2025_Final-avec-marques-de-corrections.pdf) est de 1 m de chaque côté d'une conduite de gaz ou d'un câble, de 1,5 m pour la haute tension et de 3 m pour un gros gazoduc. Dans ce dernier cas, il faut aussi une autorisation écrite. Les consignes du propriétaire du réseau passent avant ces distances.
 4. Gardez [3 m de distance](https://www.legisquebec.gouv.qc.ca/fr/document/rc/S-2.1,%20r.%204#se:5_2_1) avec une ligne électrique de moins de 125 000 volts, et davantage au-dessus.
 
 Un réseau brisé se répare à vos frais, et l'incident s'inscrit à votre dossier de licence.
 
 **3. Où iront la terre et les déchets?** Demandez une adresse au client et à l'excavateur, puis gardez les billets de pesée.
 
-- Tout transport de sols contaminés exige un [bordereau de suivi](https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%2047.01#se:7) électronique, rempli par le propriétaire ou par vous, s'il l'a autorisé.
+- Les débris vont seulement dans un [lieu autorisé](https://www.legisquebec.gouv.qc.ca/fr/document/lc/Q-2#se:66). Celui qui les laisse déposer sur son terrain est aussi en faute, et doit les faire enlever.
+- Tout transport de sols contaminés, même légèrement, exige un [bordereau de suivi](https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%2047.01#se:12) électronique, rempli avant le départ du camion par le propriétaire, ou par vous s'il l'a autorisé.
 - En 2027, le Québec ajoute [38 $ la tonne de déchets enfouis](https://www.environnement.gouv.qc.ca/sol/terrains/tableau-redevances-sols-contamines-excaves.pdf) et 12,67 $ la tonne de sols contaminés enfouis. Demandez aussi un prix à un centre de tri : [RECYC-QUÉBEC](https://www.recyc-quebec.gouv.qc.ca/entreprises-organismes/performer/crd/) en publie la liste.
 - Un déversement de carburant ou d'huile se déclare [sans délai](https://www.legisquebec.gouv.qc.ca/fr/document/lc/Q-2#se:21) au ministère de l'Environnement.
 
-**4. Quel chauffage est permis?** Le mazout est [interdit dans le résidentiel neuf](https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%201.1#se:5). Dans une maison existante, un appareil au mazout ne peut être remplacé ni par du mazout ni par du gaz. [Montréal](https://montreal.ca/articles/nouveaux-batiments-interdiction-des-appareils-de-chauffage-combustion-61223) interdit aussi le gaz et le propane dans les bâtiments neufs, avec des exceptions.
+**4. Quel chauffage est permis?** Le mazout est [interdit dans le résidentiel neuf](https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%201.1#se:5). Dans une maison existante, un appareil au mazout ne peut être remplacé ni par du mazout ni par du gaz. Passé 20 ans, ou 10 ans pour un chauffe-eau, on ne peut même [plus le réparer](https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%201.1#se:7), sauf quelques pièces. [Montréal](https://montreal.ca/articles/nouveaux-batiments-interdiction-des-appareils-de-chauffage-combustion-61223) interdit aussi le gaz et le propane dans les bâtiments neufs, avec des exceptions.
 
-### Trois exigences qu'on oublie dans le prix
+### Quatre exigences qu'on oublie dans le prix
 
 - **Bornes de recharge.** Un logement neuf doit être [prêt à recevoir une borne](https://www.quebec.ca/transports/transport-electrique/recharge/installer-bornes-recharge-multilogement) : conduit ou câble jusqu'au stationnement. La règle existe depuis 2019 pour 4 logements et moins. Pour 5 logements et plus, elle s'applique au plus tard le 17 octobre 2027 et peut exiger une plus grosse entrée électrique.
-- **Accessibilité.** Dans un immeuble neuf assujetti au Code, les logements du premier étage et des étages desservis par un ascenseur doivent être [accessibles ou adaptables](https://www.rbq.gouv.qc.ca/fileadmin/medias/pdf/Publications/francais/guide-accessibilite-batiment_2026.pdf). Utilisez le guide de 2026 : celui de 2022 est périmé.
+- **Accessibilité.** Dans un immeuble neuf assujetti au Code, les logements du premier étage et des étages desservis par un ascenseur doivent être [accessibles ou adaptables](https://www.rbq.gouv.qc.ca/fileadmin/medias/pdf/Publications/francais/guide-accessibilite-batiment_2026.pdf). Les maisons, les duplex et les triplex en sont exclus. Utilisez le guide de 2026 : celui de 2022 est périmé.
 - **Radon.** La protection contre les gaz du sol s'applique [partout au Québec](https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2022-05-18-reglement-modifiant-le-code-de-construction-mesures-de-protection-contre-les-gaz-souterrains-pour-tout-le-quebec/). Après de gros travaux d'isolation ou de fondations, conseillez au client une nouvelle [mesure de trois mois](https://www.quebec.ca/radon), l'hiver.
+
+- **Béton et pierre sous la dalle.** Le béton doit venir d'une [usine certifiée par le BNQ](https://www.rbq.gouv.qc.ca/domaines-dintervention/batiment/interpretation-directives-techniques-et-administratives/chapitre-batiment-du-code-de-construction/certification-des-usines-de-beton/), le Bureau de normalisation du Québec. La [pyrite](https://www.rbq.gouv.qc.ca/vous-etes/citoyen/problemes-particuliers-en-batiment/pyrite-et-pyrrhotite/) peut soulever et fissurer une dalle : dessous, mettez de la pierre concassée certifiée « DB ». GCR [exige les deux](https://www.garantiegcr.com/fr/entrepreneurs/qualite-du-beton/) dans les maisons et les condos neufs, avec tous les bons de livraison.
 
 ### Le français dans vos documents
 
@@ -162,14 +170,14 @@ La [Charte de la langue française](https://www.oqlf.gouv.qc.ca/charte/changemen
 
 Le nom, l'adresse et le téléphone d'un client sont des renseignements personnels. La [loi](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1) vise toutes les entreprises, sans exemption pour les petites.
 
-- **Un responsable.** C'est [le dirigeant](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:3_1), sauf s'il délègue ce rôle par écrit. Publiez son titre et ses coordonnées sur votre site web.
-- **Des règles sur une page.** Écrivez [qui a accès à quoi](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:3_2), combien de temps vous gardez un dossier et comment vous le détruisez.
+- **Un responsable.** C'est [le dirigeant](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:3_1), sauf s'il délègue ce rôle par écrit. Publiez son titre et ses coordonnées sur votre site web ou, sans site, rendez-les accessibles autrement.
+- **Des règles sur une page.** Écrivez [qui a accès à quoi](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:3_2), combien de temps vous gardez un dossier, comment vous le détruisez et comment vous traitez une plainte. Publiez ces règles sur votre site, en mots simples.
 - **Une politique de confidentialité**, en mots simples, dès que votre site a un [formulaire de soumission](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:8_2).
 - **Le strict nécessaire.** Le numéro d'assurance sociale sert à la paie d'un employé, [jamais à une soumission](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:5).
 - **Un registre des incidents.** Téléphone perdu, courriel envoyé à la mauvaise personne, piratage : notez tout et gardez le registre [5 ans](https://www.legisquebec.gouv.qc.ca/fr/document/rc/A-2.1,%20r.%203.1). Si le risque est sérieux, avisez la [Commission d'accès à l'information](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:3_5) et les personnes touchées.
-- **Vos logiciels.** Avant d'envoyer des données hors du Québec, évaluez [les risques par écrit](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:17).
+- **Vos logiciels.** Avant d'envoyer des données hors du Québec, évaluez [les risques par écrit](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:17), puis signez avec le fournisseur une entente qui protège ces données. Avertissez aussi vos employés avant d'activer un [suivi par GPS](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:8_1) ou une caméra qui les identifie.
 
-Une société risque une sanction pouvant atteindre [10 M$ ou 2 %](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:90_12) de son chiffre d'affaires mondial. Sa capacité de payer compte dans le calcul.
+Une société risque une sanction pouvant atteindre [10 M$, ou 2 % de son chiffre d'affaires mondial](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1#se:90_12) si ce montant est plus élevé. Sa capacité de payer compte dans le calcul.
 
 ### Les sanctions de la RBQ
 
@@ -184,12 +192,30 @@ Depuis mars 2026, la RBQ peut imposer elle-même des [sanctions administratives]
 
 [Chaque jour compte](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:159_10) comme un manquement distinct. Vous avez [30 jours](https://www.rbq.gouv.qc.ca/lois-reglements-et-codes/penalites-financieres/sanctions-administratives-pecuniaires/) pour demander un réexamen. Si l'entreprise ne paie pas, ses [dirigeants](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:159_18) doivent le faire, sauf s'ils prouvent avoir été prudents et diligents. Les amendes pénales, beaucoup plus élevées, s'ajoutent dans les cas graves ([section 2](#ch02)).
 
+### Contester une décision : les jours sont comptés
+
+Notez deux dates : celle de la décision et celle où vous la recevez. Le délai part de l'une ou de l'autre, selon le cas. Un seul jour de retard peut suffire à perdre votre droit de contester.
+
+| Vous contestez | À qui, et en combien de jours |
+| --- | --- |
+| L'ordre d'un inspecteur de la CNESST | Révision à la CNESST : [10 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/S-2.1#se:191_1). Ensuite, Tribunal administratif du travail : [10 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/S-2.1#se:193) |
+| Une autre décision de la CNESST : accident, prime, classification | Révision à la CNESST : [30 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-3.001#se:358). Ensuite, le même Tribunal : [60 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-3.001#se:359) |
+| Une suspension des travaux ordonnée par la CCQ | Le Tribunal : [10 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:7_7) |
+| Une décision de la RBQ sur votre licence ou sur vos travaux | Révision à la RBQ : [30 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:161) après la date de la décision. Ensuite, ou sans passer par la révision, le Tribunal : [30 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:164_2) après l'avoir reçue |
+| Une sanction administrative de la RBQ | Réexamen à la RBQ : [30 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:159_14). Ensuite, le Tribunal : [30 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:159_17) |
+| Un avis de cotisation de Revenu Québec | Avis d'opposition écrit : [90 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-6.002#se:93_1_1) après l'envoi de l'avis |
+| Une décision de GCR | Arbitrage : [30 jours](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208#se:19) ([section 7](#ch07)) |
+| Un constat d'infraction | Plaidoyer écrit : [30 jours](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-25.1#se:160) |
+
+- **L'ordre d'un inspecteur de la CNESST s'applique [tout de suite](https://www.legisquebec.gouv.qc.ca/fr/document/lc/S-2.1#se:20)**, même si vous le contestez.
+- **Payer un constat au complet, c'est [plaider coupable](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-25.1#se:162).** Décidez avant de payer.
+
 ### Ce qui s'en vient
 
 :::expert Inspections obligatoires : adoptées, pas encore en vigueur
 Une [loi de 2024](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2024/2024C35F.PDF) prévoit des inspections à au moins trois étapes et une attestation de conformité. Au 22 décembre 2026, elle attend toujours son règlement. Le [projet du 13 mai 2026](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026F/88004.pdf) prévoit ceci :
 
-- il viserait surtout le résidentiel neuf qui n'est **pas** couvert par la GCR : immeubles locatifs de 6 logements et plus, tours, autoconstruction;
+- il viserait surtout le résidentiel neuf qui n'est **pas** couvert par GCR : immeubles locatifs de 6 logements et plus, tours, autoconstruction;
 - cinq inspections : fondations, structure, enveloppe, murs intérieurs, finition. Trois pour la personne qui bâtit sa propre maison;
 - un ingénieur, un architecte ou un technologue engagé par le client avant le permis;
 - un coût estimé de 1,2 % à 1,5 % du prix de construction;

@@ -10,7 +10,7 @@ The tax dates apply to a fiscal year ending December 31, 2026. If yours ends at 
 | --- | --- | --- | --- |
 | **The 15th of every month** | Monthly report and payment received by the CCQ. Source deductions sent to both governments | Employer | [3](#ch03), [6](#ch06) |
 | **January 1** | New payroll, CNESST and GCR guarantee rates. The BSDQ threshold rises to $30,000 | Everyone | [4](#ch04), [6](#ch06), [7](#ch07), [9](#ch09) |
-| **January 4** | The CCQ reopens its offices | Employer | [3](#ch03) |
+| **January 4** | The CCQ reopens its offices | Employer | |
 | **January 31** | Last day to activate the [free credit monitoring](https://www.ccq.org/fr-CA/Nouvelles/2026/Incident-securite-informatique-10-novembre-2026) offered after the data theft at the CCQ. No code received: 1 888 842-8282 | People notified by the CCQ | |
 | **February 26** | Québec income tax balance, and federal balance if your corporation is not entitled to the 3-month period. The 28th is a Sunday | Corporation | [6](#ch06) |
 | **March 1** | T4 slips, RL-1 slips and labour standards contribution | Employer | [6](#ch06) |
@@ -21,8 +21,9 @@ The tax dates apply to a fiscal year ending December 31, 2026. If yours ends at 
 | **April 30** | Personal income tax balance. GST and QST balance, if you file once a year | Self-employed person | [6](#ch06) |
 | **May 1** | Usual date of the minimum wage increase. The 2027 amount has not been announced yet | Employer | [12](#ch12) |
 | **May 27** | Written procedure and designated person against sexual violence at work | Employer | [4](#ch04) |
-| **June 15** | Income tax return, annual GST and QST return, update with the enterprise registrar | Self-employed person | [6](#ch06) |
-| **June 30** | T2 and CO-17 returns, T5018 slips, update with the enterprise registrar | Corporation | [6](#ch06) |
+| **June 15** | Income tax return, annual GST and QST return, update with the enterprise registrar | Self-employed person | [1](#ch01), [6](#ch06) |
+| **June 30** | T2 and CO-17 returns, update with the enterprise registrar | Corporation | [1](#ch01), [6](#ch06) |
+| **June 30** | T5018 slips for 2026, if you pay subcontractors | Every construction business | [6](#ch06) |
 | **September 8** | Prompt payment in all the public contracts covered | Government supplier | [10](#ch10) |
 | **September 30** | End of the grace period for pools built before November 1, 2010 | Owners | [5](#ch05) |
 | **Before October 1** | Join a prevention mutual for 2028, or change mutuals | Employer | [4](#ch04) |
@@ -87,7 +88,7 @@ The French term follows each word: you will need it with public bodies, on plans
 <div><dt>Break-even point <span lang="fr">seuil de rentabilité</span></dt><dd>Sales needed to cover all the costs. Profit starts after that (<a href="#ch14">section 14</a>).</dd></div>
 <div><dt>Certificate of location <span lang="fr">certificat de localisation</span></dt><dd>Report and plan by a land surveyor showing where the building sits on its lot (<a href="#ch05">section 5</a>).</dd></div>
 <div><dt>Change order <span lang="fr">avenant</span></dt><dd>Written agreement that changes the contract: the work, the price or the date (<a href="#ch11">section 11</a>).</dd></div>
-<div><dt>Client <span lang="fr">donneur d'ouvrage</span></dt><dd>The party that orders the work and pays for it (<a href="#ch08">section 8</a>).</dd></div>
+<div><dt>Client <span lang="fr">donneur d'ouvrage</span></dt><dd>The party that orders the work and pays for it: a person, a company or a public body.</dd></div>
 <div><dt>Contract bond <span lang="fr">cautionnement de contrat</span></dt><dd>A surety company's promise to the client: if you do not honour the contract, it pays, then claims the money from you (<a href="#ch07">section 7</a>).</dd></div>
 <div><dt>Cost plus <span lang="fr">régie</span></dt><dd>Billing of the actual hours and materials, plus a percentage (<a href="#ch10">section 10</a>).</dd></div>
 <div><dt>Covered work <span lang="fr">assujetti</span></dt><dd>Work that falls under Act R-20, and so under the CCQ's rules (<a href="#ch03">section 3</a>).</dd></div>
@@ -104,23 +105,24 @@ The French term follows each word: you will need it with public bodies, on plans
 <div><dt>Journeyperson <span lang="fr">compagnon</span></dt><dd>Worker who is fully qualified in a trade and can supervise an apprentice (<a href="#ch03">section 3</a>).</dd></div>
 <div><dt>Labour pool <span lang="fr">bassin de main-d'œuvre</span></dt><dd>List of the workers available in a trade and a region. When it is almost empty, the CCQ lets new people in (<a href="#ch03">section 3</a>).</dd></div>
 <div><dt>Latent defect <span lang="fr">vice caché</span></dt><dd>Serious defect in a property that was sold, present at the time of sale and impossible for a careful buyer to see. Not to be confused with poor workmanship.</dd></div>
-<div><dt>Legal hypothec <span lang="fr">hypothèque légale</span></dt><dd>Right on the client's building that secures your unpaid work. The notice is registered within 30 days after the work ends (<a href="#ch10">section 10</a>).</dd></div>
+<div><dt>Legal hypothec <span lang="fr">hypothèque légale</span></dt><dd>Right on the client's building that secures your unpaid work. The notice must be registered within 30 days after the work ends (<a href="#ch10">section 10</a>).</dd></div>
 <div><dt>Licence security <span lang="fr">cautionnement de licence</span></dt><dd>Security required by the RBQ to protect your clients: $40,000 for a general contractor (<a href="#ch02">section 2</a>).</dd></div>
 <div><dt>Margin <span lang="fr">marge</span></dt><dd>Share of the price left once the costs are paid. A markup of 25% gives a margin of 20% (<a href="#ch09">section 9</a>).</dd></div>
 <div><dt>Markup <span lang="fr">majoration</span></dt><dd>Percentage added to the cost to get the price (<a href="#ch09">section 9</a>).</dd></div>
 <div><dt>Minor exemption <span lang="fr">dérogation mineure</span></dt><dd>The city's permission to depart slightly from a planning rule (<a href="#ch05">section 5</a>).</dd></div>
 <div><dt>Overhead <span lang="fr">frais généraux</span></dt><dd>Expenses that continue even without a job: office, insurance, phone, accountant (<a href="#ch09">section 9</a>).</dd></div>
+<div><dt>Owner-builder <span lang="fr">constructeur-propriétaire</span></dt><dd>The party that builds or renovates its own building, rather than a client's. It often needs a licence (<a href="#ch02">section 2</a>).</dd></div>
 <div><dt>Poor workmanship <span lang="fr">malfaçon</span></dt><dd>Work that was badly done. The legal warranty lasts one year after acceptance (<a href="#ch10">section 10</a>).</dd></div>
 <div><dt>Prevention mutual <span lang="fr">mutuelle de prévention</span></dt><dd>Group of employers who together get a CNESST rate tied to their safety results (<a href="#ch04">section 4</a>).</dd></div>
 <div><dt>Principal contractor <span lang="fr">maître d'œuvre</span></dt><dd>The party responsible by law for safety on the whole site. It is almost always the general contractor (<a href="#ch04">section 4</a>).</dd></div>
 <div><dt>Prior notice <span lang="fr">préavis d'exercice</span></dt><dd>Registered notice announcing that you will exercise your hypothec, for example by having the building sold (<a href="#ch10">section 10</a>).</dd></div>
-<div><dt>Progress claim <span lang="fr">demande de paiement progressive</span></dt><dd>Partial invoice, based on how much of the work is done (<a href="#ch10">section 10</a>).</dd></div>
+<div><dt>Progress claim, or payment request <span lang="fr">demande de paiement progressive</span></dt><dd>Partial invoice, based on how much of the work is done (<a href="#ch10">section 10</a>).</dd></div>
 <div><dt>Release <span lang="fr">quittance</span></dt><dd>Document in which someone acknowledges having been paid for the work described (<a href="#ch15">section 15</a>).</dd></div>
 <div><dt>Source deductions <span lang="fr">retenues à la source</span></dt><dd>Tax and contributions that you withhold from pay, then send to the governments (<a href="#ch06">section 6</a>).</dd></div>
 <div><dt>Subclass <span lang="fr">sous-catégorie</span></dt><dd>Type of work that a licence allows, for example 1.2 for small buildings (<a href="#ch02">section 2</a>).</dd></div>
 <div><dt>Takeoff <span lang="fr">métré</span></dt><dd>Measurement of all the quantities from the plans (<a href="#ch09">section 9</a>).</dd></div>
 <div><dt>Work in progress <span lang="fr">travaux en cours</span></dt><dd>Projects started but not finished. The bank and the surety ask for the list and their status (<a href="#ch07">section 7</a>).</dd></div>
-<div><dt>Working capital <span lang="fr">fonds de roulement</span></dt><dd>What the company owns in the short term, minus what it owes in the short term. It is the cushion that covers payroll while you wait for clients to pay (<a href="#ch14">section 14</a>).</dd></div>
+<div><dt>Working capital <span lang="fr">fonds de roulement</span></dt><dd>What the company owns in the short term, minus what it owes in the short term. It is the cushion that covers payroll while you wait for clients to pay (<a href="#ch07">section 7</a>).</dd></div>
 <div><dt>Written notice of the contract <span lang="fr">dénonciation de contrat</span></dt><dd>Letter that tells the owner about your contract when you did not sign with them. It protects your legal hypothec (<a href="#ch10">section 10</a>).</dd></div>
 </dl>
 
@@ -130,10 +132,22 @@ The French term follows each word: you will need it with public bodies, on plans
 | --- | --- |
 | ACQ | Association de la construction du Québec (construction association) |
 | AECQ | Association des entrepreneurs en construction du Québec (employers' association) |
+| AMP | Autorité des marchés publics (public contracts authority) |
+| AMQ | Association de la maçonnerie du Québec (masonry association) |
 | APCHQ | Association des professionnels de la construction et de l'habitation du Québec (home builders' association) |
+| APECQ | Association patronale des entreprises en construction du Québec (contractors' association) |
+| ASP Construction | Association paritaire pour la santé et la sécurité du travail du secteur de la construction (joint safety association) |
+| BDC | Business Development Bank of Canada |
+| BNQ | Bureau de normalisation du Québec (standards organization) |
 | BSDQ | Bureau des soumissions déposées du Québec (bid depository) |
+| CCA | Canadian Construction Association (ACC in French) |
+| CCDC | Canadian Construction Documents Committee |
 | CCQ | Commission de la construction du Québec (construction labour commission) |
+| CMEQ | Corporation des maîtres électriciens du Québec (master electricians) |
+| CMHC | Canada Mortgage and Housing Corporation (SCHL in French) |
+| CMMTQ | Corporation des maîtres mécaniciens en tuyauterie du Québec (master pipe-mechanics) |
 | CNESST | Commission des normes, de l'équité, de la santé et de la sécurité du travail (labour standards, pay equity and workplace safety) |
+| CPA | Chartered professional accountant |
 | CPTAQ | Commission de protection du territoire agricole du Québec (farmland protection) |
 | CRA | Canada Revenue Agency (ARC in French) |
 | DEP | Diplôme d'études professionnelles (diploma of vocational studies) |
@@ -147,7 +161,9 @@ The French term follows each word: you will need it with public bodies, on plans
 | QPP | Québec Pension Plan (RRQ in French) |
 | R-20 | Act respecting labour relations, vocational training and workforce management in the construction industry |
 | RBQ | Régie du bâtiment du Québec (building authority) |
+| SADC and CAE | Community Futures development corporations and business development centres |
 | SEAO | Système électronique d'appel d'offres (public tenders website) |
+| WHMIS | Workplace Hazardous Materials Information System (SIMDUT in French) |
 
 ### Numbers to post on site
 
@@ -173,7 +189,7 @@ The French term follows each word: you will need it with public bodies, on plans
 | Harassment, intimidation or discrimination | CCQ | 1 833 333-8003 |
 | Accident, premium, labour standards | [CNESST](https://www.cnesst.gouv.qc.ca/fr/service-clientele/nous-joindre) | 1 844 838-0808 |
 | Safety training and advice | [ASP Construction](https://www.asp-construction.org/formations) | 1 800 361-2061 |
-| Taxes, source deductions, Québec income tax | [Revenu Québec, businesses](https://www.revenuquebec.ca/fr/nous-joindre/) | 1 800 567-4692 |
+| Sales taxes, source deductions, Québec income tax | [Revenu Québec, businesses](https://www.revenuquebec.ca/fr/nous-joindre/) | 1 800 567-4692 |
 | Federal income tax, payroll account | [Canada Revenue Agency, businesses](https://www.canada.ca/fr/agence-revenu/organisation/coordonnees.html) | 1 800 959-5525 |
 | Registration, business name | [Registraire des entreprises](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/emploi-solidarite-sociale/registraire_entreprises/RE-101_REQ_Tous_Tarifs_2027.pdf) | 1 800 644-0075 |
 | Contract with a consumer, itinerant sale | [Office de la protection du consommateur](https://www.opc.gouv.qc.ca/contact/commercants) | 1 888 672-2556 |
@@ -185,7 +201,7 @@ The French term follows each word: you will need it with public bodies, on plans
 | Association, residential | [APCHQ](https://www.apchq.com/nous-joindre) | 1 800 468-8160 |
 | Association, commercial and industrial | [ACQ](https://www.acq.org/nous-joindre/) | 1 888 868-3424 |
 
-### Free online tools
+### Online tools
 
 | To | Where |
 | --- | --- |
@@ -195,15 +211,34 @@ The French term follows each word: you will need it with public bodies, on plans
 | Open a site, declare your wages | [MonEspace CNESST](https://www.cnesst.gouv.qc.ca/fr/mon-espace-cnesst/mon-espace-cnesst-employeurs) |
 | Read an act or a regulation | [LégisQuébec](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991) |
 | Read the Construction Code | Free electronic version from Codes Canada, [according to the RBQ](https://www.rbq.gouv.qc.ca/fileadmin/medias/pdf/Publications/francais/guide-accessibilite-batiment_2026.pdf) |
+| Estimate a load, a beam or a wall's insulation | <a href="#ch13-online-load-calculations">Six tools in section 13</a>, free or not |
 | Check a flood zone | [Interactive map](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/eau/zones-inondables-mobilite-rives-littoral/cartographies/en-vigueur). Confirm with the city or the MRC: the map is sometimes for information only |
 | Check an agricultural zone | [Déméter, from the CPTAQ](https://www.cptaq.gouv.qc.ca/demeter) |
 | Check contaminated land | [Directory of contaminated land](https://www.environnement.gouv.qc.ca/sol/terrains/terrains-contamines/recherche.asp). Land missing from the list may still be contaminated |
+| Find out how deep the neighbouring wells are | [Hydrogeological information system](https://www.environnement.gouv.qc.ca/eau/souterraines/sih/index.htm). The list is incomplete: confirm with a well driller |
 | Find a lot number | [Infolot](https://appli.foncier.gouv.qc.ca/infolot/) |
 | Check a heritage building | [Cultural heritage directory](https://www.patrimoine-culturel.gouv.qc.ca/) |
 
+### Acts and regulations cited
+
+These are the Québec statutes and regulations this guide relies on, with the sections that discuss them. Each title opens the up-to-date text on LégisQuébec.
+
+<div class="sources">
+%%LOIS%%
+</div>
+
+### Citing this guide and following its versions
+
+To cite it: Constructo AI, *The complete contractor's guide to construction in Québec*, version of December 23, 2026, [constructoai.github.io/guide-entrepreneur-construction-quebec/en](https://constructoai.github.io/guide-entrepreneur-construction-quebec/). With a client, a public body or a judge, cite the law itself instead: it is the law that counts.
+
+| Version | What changed |
+| --- | --- |
+| December 23, 2026 | Practice exam with 1,000 questions; cost of a new house, trade by trade; tools for load calculations; table of laws. New topics: deadlines to contest a decision, the owner-builder's licence, daily life on site, neighbours and tenants, suspending work and lawsuits, foreign workers. Every article cited was read again in the official text |
+| December 22, 2026 | First version, in French and in English |
+
 ### All the sources
 
-Here are the pages linked in the guide, chapter by chapter. They were consulted in December 2026.
+Here are the pages linked in the guide, section by section. They were consulted in December 2026.
 
 <div id="sources" class="sources">
 %%SOURCES%%

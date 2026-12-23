@@ -11,9 +11,15 @@ La marge d'un projet se joue surtout avant le premier jour : échéancier réali
 - [ ] Programme de prévention sur place, s'il est exigé
 - [ ] Réseaux souterrains localisés avant toute excavation ([section 5](#ch05))
 - [ ] Heures de bruit, conteneur et occupation de la rue vérifiés à la ville
-- [ ] Commandes à long délai placées : fenêtres, fermes de toit, armoires, équipements mécaniques
+- [ ] Commandes à long délai passées : fenêtres, fermes de toit, armoires, équipements mécaniques
 - [ ] Photos datées de l'existant et des propriétés voisines
 - [ ] Budget entré par poste, avec les heures prévues pour chacun
+
+**Le terrain du voisin.** S'il faut y passer pour construire, le voisin doit [le permettre](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:987) après un avis, même verbal. En échange, son terrain est [remis en état et ses dommages sont payés](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:988). Vos travaux ne doivent jamais [ébranler son terrain ni sa maison](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:991) : c'est à cela que servent les photos datées.
+
+Le toit doit rejeter l'eau, la neige et la glace [sur le terrain du client](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:983), et le nivellement ne doit pas [envoyer plus d'eau chez le voisin](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:979). Une fenêtre qui donne directement chez lui se place à [1,5 m ou plus](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:993) de la ligne. Dépasser la ligne, même par erreur, peut obliger à payer le terrain ou à [démolir](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:992) : faites-la piqueter par un arpenteur-géomètre.
+
+**Un logement loué et habité.** Pour des travaux majeurs, votre client doit avertir le locataire par écrit [au moins 10 jours d'avance](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:1923), ou 3 mois d'avance s'il doit partir plus d'une semaine. Un départ, même court, donne droit à une [indemnité](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:1922). Sauf urgence, il faut aussi [24 heures d'avis](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:1931) avant d'entrer, et le locataire peut refuser l'accès [avant 7 h et après 19 h](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:1933). Demandez une copie de l'avis avant de fixer la date de début.
 
 ### Bâtir un échéancier qui tient
 
@@ -45,10 +51,10 @@ Un sous-traitant en défaut peut vous coûter ses salaires, ses primes et une am
 
 | Quand | Ce qu'il vous faut | Section |
 | --- | --- | --- |
-| **Avant de signer** | Licence active et bonne sous-catégorie, au [registre de la RBQ](https://www.rbq.gouv.qc.ca/services-en-ligne/licence/registre-des-detenteurs-de-licence/); validation de la CNESST; attestation de Revenu Québec, si vos contrats de l'année avec lui atteignent 25 000 $ | [2](#ch02), [4](#ch04), [6](#ch06) |
+| **Avant de signer** | Licence active et bonne sous-catégorie, au [registre de la RBQ](https://www.rbq.gouv.qc.ca/services-en-ligne/licence/registre-des-detenteurs-de-licence/); validation de la CNESST; attestation de Revenu Québec, si vos contrats avec lui ont atteint 25 000 $ dans une même année, celui-ci compris | [2](#ch02), [4](#ch04), [6](#ch06) |
 | **Avant son premier jour** | Contrat signé; certificat d'assurance; cartes de ses travailleurs | [10](#ch10), [7](#ch07), [3](#ch03) |
 | **Avant le premier paiement et chaque gros paiement** | Lettre d'état de situation de la CCQ; état des sommes qu'il doit à ses fournisseurs | [3](#ch03), [10](#ch10) |
-| **Avant le dernier paiement** | Attestation de conformité de la CNESST; dernière lettre de la CCQ; quittance | [4](#ch04), [3](#ch03), [10](#ch10) |
+| **Avant le dernier paiement** | Attestation de conformité de la CNESST; dernière lettre de la CCQ; quittance | [4](#ch04), [3](#ch03), [15](#ch15) |
 
 ### Commander et recevoir les matériaux
 
@@ -57,6 +63,8 @@ Un sous-traitant en défaut peut vous coûter ses salaires, ses primes et une am
 3. À la livraison, comptez, inspectez et notez les bris sur le bon **avant** de le signer.
 4. Rangez au sec, à plat et sous clé. Un bois mouillé ou un gypse gondolé se paie deux fois.
 5. Gardez les codes de couleur et les numéros de lot : le client en aura besoin.
+
+**Le client fournit ses matériaux?** Examinez-les avant de les poser. Si vous voyez un défaut, ou un produit qui ne convient pas, [avisez-le tout de suite](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:2104) par écrit. Sinon, vous répondez des dommages.
 
 ### Contrôler avant de couvrir
 

@@ -43,6 +43,21 @@ const calculs = {
     return { ventes, parMois: ventes / 12, contrats: contrat > 0 ? ventes / contrat : Infinity };
   },
 
+  /* Coût direct d'une maison neuve, en % : moyenne de quatre soumissions lues en décembre 2026 (section 9).
+     Les mêmes parts sont dans outils/dessiner.py. Le puits et la fosse septique sont comptés dans l'excavation. */
+  partsMaison: [
+    ['⟦Structure et charpente|Structure and framing⟧', 24.972], ['⟦Finition intérieure|Interior finishing⟧', 16.434], ['⟦Finition extérieure|Exterior finishing⟧', 15.308],
+    ['⟦Excavation et terrassement|Excavation and site work⟧', 11.402], ['⟦Fondation|Foundation⟧', 6.89], ['⟦Portes et fenêtres|Doors and windows⟧', 5.659], ['⟦Isolation|Insulation⟧', 5.077],
+    ['⟦Toiture|Roofing⟧', 3.721], ['⟦Plomberie|Plumbing⟧', 3.441], ['⟦Électricité|Electrical⟧', 2.941], ['⟦Ventilation et chauffage|Ventilation and heating⟧', 2.124],
+    [`⟦Location d'équipement|Equipment rental⟧`, 1.247], ['⟦Garanties et assurances|Guarantee and insurance⟧', 0.78],
+  ],
+  puitsEtFosse: 6.483,
+  maison({ cout, puits = true }) {
+    const parts = this.partsMaison.map(([nom, part], i) => [nom, i === 3 && !puits ? part - this.puitsEtFosse : part]);
+    const total = parts.reduce((s, p) => s + p[1], 0);
+    return parts.map(([nom, part]) => ({ nom, part: part / total * 100, montant: Math.round(cout * part / total / 100) * 100 })).sort((a, b) => b.part - a.part);
+  },
+
   /* Dates locales AAAA-MM-JJ, sans passer par l'heure universelle */
   date(s) { const [a, m, j] = s.split('-').map(Number); return new Date(a, m - 1, j); },
   plusJours(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); },

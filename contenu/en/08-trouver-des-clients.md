@@ -1,6 +1,6 @@
 ## 8. Finding clients
 
-Clients first choose someone who answers quickly, clearly and in writing. In a November 2026 [survey by RenoQuotes](https://soumissionrenovation.ca/fr/blogue/communique-de-presse-renovation-au-quebec-bilan-2026-et-previsions-2027), 56% of homeowners said they look at how clear the exchanges and the bid are. The lowest price matters to 19%.
+Clients first choose someone who answers quickly, clearly and in writing. In a November 2026 [survey by RenoQuotes](https://soumissionrenovation.ca/fr/blogue/communique-de-presse-renovation-au-quebec-bilan-2026-et-previsions-2027), 56% of homeowners said they look at how clear the exchanges and the bid are. Only 19% look at the lowest price.
 
 ### Choosing your ground
 
@@ -21,7 +21,7 @@ The same source expects requests to grow by 5 to 8% in 2027. Another useful benc
 - [ ] Email address in the company's name
 - [ ] Ten before-and-after photos, with the clients' permission
 - [ ] A reply the same day to every new request, even just "I'll call you back on Thursday"
-- [ ] A clean, readable bid template ([section 9](#ch09))
+- [ ] A clean, readable bid template ([section 15](#ch15))
 
 ### The channels, from cheapest to most expensive
 
@@ -43,7 +43,7 @@ Compare channels with a single number: the **cost per signed contract**. For exa
 | --- | --- | --- |
 | [RBQ register](https://www.rbq.gouv.qc.ca/vous-etes/citoyen/verifier-la-licence-dun-entrepreneur) | Your listing appears as soon as you have the licence. It also shows claims | Nothing |
 | [RenoAssistance](https://www.renoassistance.ca/fr/entrepreneur/faq) | Checked file, 3 contractors at most per project | A percentage of each contract won, not published |
-| [RenoQuotes](https://soumissionrenovation.ca/fr/comment-fonctionne-soumission-renovation) | Up to 4 contractors receive the same client | A price per lead, won or not |
+| [RenoQuotes](https://soumissionrenovation.ca/fr/comment-fonctionne-soumission-renovation) | Up to 4 contractors get the same lead | A price per lead, won or not |
 | [CAA-Quebec](https://www.caaquebec.com/fr/habitation/entreprises-recommandees-en-habitation) | Recommends nearly 500 companies, after reviewing their file | Not published |
 | [Novoclimat](https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-novoclimat/formation-certification/entrepreneurs) | Public list of certified builders, after 2 days of training | The training. In return, [$1,500](https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-novoclimat/description) per certified dwelling |
 
@@ -96,17 +96,17 @@ The client refuses a written contract, offers to pay without taxes, has already 
 
 Ask for the review during the final visit, while the client is happy. Answer every review, especially the bad ones: stay factual, brief and polite, because the next clients are the ones reading you. Never buy or invent reviews. A [false or misleading representation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1#se:219) is prohibited by the Consumer Protection Act.
 
-Be careful too with door-to-door sales and soliciting people at home: they require an itinerant merchant's permit ([section 10](#ch10)).
+Be careful too with door-to-door sales and soliciting people at home: they require an itinerant merchant's permit. So does a contract for doors, windows, insulation, roofing or siding if it is signed at the client's home, even when the client called you. Have it signed at your office ([section 10](#ch10)).
 
 ### Advertising, emails and calls: the rules
 
-- **Licence number:** it goes in [all advertising](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:57_1), even on [your personal social media](https://www.rbq.gouv.qc.ca/vous-etes/entrepreneur/vos-obligations/la-licence/afficher-votre-licence/) if you offer your services there. Leaving it out exposes a corporation to a [fine of $4,337 to $21,699](https://www.rbq.gouv.qc.ca/lois-reglements-et-codes/penalites-financieres/amendes/) in 2027.
+- **Licence number:** it goes in [all advertising](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:57_1), even on [your personal social media](https://www.rbq.gouv.qc.ca/vous-etes/entrepreneur/vos-obligations/la-licence/afficher-votre-licence/) if you offer your services there. Leaving it out exposes a corporation to a penalty of [$1,500 per day](https://www.legisquebec.gouv.qc.ca/fr/document/lc/B-1.1#se:159_3) and, in serious cases, to a [fine of $4,337 to $21,699](https://www.rbq.gouv.qc.ca/lois-reglements-et-codes/penalites-financieres/amendes/) in 2027.
 - **Official logos:** do not display the RBQ's logo or the [Québec flag](https://www.rbq.gouv.qc.ca/vous-etes/entrepreneur/vos-obligations/la-licence/afficher-votre-licence/).
 - **Advertised price:** it is the [total price](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1#se:224), except taxes. No fee can be added afterwards.
 - **Online reviews:** asking for a review is allowed. Offering a discount in exchange is [prohibited by Google](https://support.google.com/contributionpolicy/answer/7400114?hl=fr). Since June 2026, no clause can [prevent a client](https://www.legisquebec.gouv.qc.ca/fr/document/rc/P-40.1,%20r.%203#se:25_11) from publishing theirs.
 - **Photos and testimonials:** you need [the person's consent](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1#se:238_1) to use their image, name or voice. Have it signed.
 - **Emails:** you can follow up with a client for [2 years](https://fightspam-combattrelepourriel.ised-isde.canada.ca/site/loi-canadienne-anti-pourriel/fr/obtenir-consentement-pour-envoyer-courriels) after the purchase. For someone who only asked for information, it is 6 months. Always add an unsubscribe link.
-- **Sales calls:** first register with the [National Do Not Call List](https://lnnte-dncl.gc.ca/fr/Organisation/Foire-aux-questions). You can then call your clients from the [last 18 months](https://lnnte-dncl.gc.ca/fr/Organisation/Exemptions).
+- **Sales calls:** first register the company as a telemarketer with the [National Do Not Call List](https://lnnte-dncl.gc.ca/fr/Organisation/Foire-aux-questions). You can then call your clients from the [last 18 months](https://lnnte-dncl.gc.ca/fr/Organisation/Exemptions). To call anyone else, you also need a paid subscription to the list.
 
 ### Selling to the public sector: government, schools, hospitals, municipalities
 
@@ -115,14 +115,14 @@ These clients are solvent, publish their needs and show your competitors' prices
 | Value of the construction contract | Government, health, education | Municipalities |
 | --- | --- | --- |
 | Under $25,000 | [The public body chooses](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.1#se:14): direct award, invitation or call for tenders | Direct award, under the city's rules |
-| $25,000 to $138,999 | The public body chooses | [Invitation to at least 2 companies](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.01#se:30), unless the city's by-law allows direct awards in rotation |
+| $25,000 to $138,999 | The public body chooses | [Invitation to at least 2 companies](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.01#se:80), unless the city's by-law allows direct awards in rotation |
 | $139,000 and up | [Public call for tenders](https://cdn-contenu.quebec.ca/cdn-contenu/adm/org/sous-secretariat-marches-publics/bulletins-info-marches-publics/2026/volume28-numero1-janvier2026.pdf) | [Procedure open to all](https://www.quebec.ca/gouvernement/gestion-municipale/gestion-contrats-municipaux/sollicitation-adjudication/types-procedures) |
 
 These thresholds are valid until December 31, 2027. To get started:
 
 1. **Study the contracts already awarded** on [SEAO](https://www.quebec.ca/gouvernement/faire-affaire-gouvernement/preparer-marches-publics/occasions-affaires), the electronic tendering system. You can see who wins, and at what price.
 2. **Sign up in the SEAO supplier directory.** Buyers use it to choose who to invite under $139,000.
-3. **Introduce yourself** to the building departments of your city, your school service centre and your health centre. For direct awards, the public body must [favour companies from the region](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.1#se:14_3) and rotate them.
+3. **Introduce yourself** to the building departments of your city, your school service centre and your health centre. For direct awards, a government department, a school or a hospital must [favour companies from the region](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.1#se:14_3) and rotate them. In a city, the [contract management by-law](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.01#se:8) sets the rotation: ask for it.
 4. **Get your Attestation de Revenu Québec.** It is required for any public construction contract of [$25,000 or more](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-65.1,%20r.%205#se:40_1), and must be issued before the tender closes.
 5. **Start small.** A well-executed first contract is worth more than a big one gone wrong: an [unsatisfactory performance report](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-65.1,%20r.%205#se:8) can shut you out of the same public body for 2 years.
 

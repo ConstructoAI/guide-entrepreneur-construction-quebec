@@ -6,7 +6,7 @@
     ecrire(cle, v) { try { localStorage.setItem('guide-' + cle, JSON.stringify(v)); } catch { /* navigation privée */ } },
   };
   const argent = (n, d = 2) => n.toLocaleString('⟦fr-CA|en-CA⟧', { style: 'currency', currency: 'CAD', minimumFractionDigits: d, maximumFractionDigits: d });
-  const pct = n => n.toLocaleString('⟦fr-CA|en-CA⟧', { maximumFractionDigits: 1 }) + '⟦\u00a0%|%⟧';
+  const pct = (n, min = 0) => n.toLocaleString('⟦fr-CA|en-CA⟧', { minimumFractionDigits: min, maximumFractionDigits: 1 }) + '⟦\u00a0%|%⟧';
   const jour = d => d.toLocaleDateString('⟦fr-CA|en-CA⟧', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   const el = (nom, attrs = {}, ...enfants) => { const e = document.createElement(nom); Object.assign(e, attrs); if (attrs.textContent) e.textContent = attrs.textContent.replace(/'/g, '\u2019'); e.append(...enfants); return e; };
 
@@ -149,6 +149,11 @@
       if (!isFinite(r.ventes)) return [note('⟦Entrez une marge brute au-dessus de 0 %.|Enter a gross margin above 0%.⟧')];
       return [gros(argent(r.ventes, 0)), el('p', { textContent: `⟦de ventes par année pour couvrir vos frais fixes, soit ${argent(r.parMois, 0)} par mois.|in yearly sales to cover your fixed costs, or ${argent(r.parMois, 0)} per month.⟧` }),
         ...(isFinite(r.contrats) ? [el('p', { textContent: `⟦C'est ${Math.ceil(r.contrats - 1e-9)} contrats de ${argent(v.contrat, 0)}. Le profit commence après.|That is ${Math.ceil(r.contrats - 1e-9)} contracts of ${argent(v.contrat, 0)}. Profit starts after that.⟧` })] : [])];
+    },
+    maison(v) {
+      if (!v.cout) return [note('⟦Entrez le coût direct de la maison.|Enter the direct cost of the house.⟧')];
+      return [tableau([...calculs.maison(v).map(l => ligne(`${l.nom} (${pct(l.part, 1)})`, argent(l.montant, 0))), ligne('⟦Coût direct|Direct cost⟧', argent(v.cout, 0), true)]),
+        note('⟦Montants arrondis à la centaine de dollars.|Amounts rounded to the nearest hundred dollars.⟧' + (v.puits ? '' : ` ⟦Ajoutez le branchement à l'aqueduc et à l'égout : il n'est pas compté.|Add the connection to the water main and sewer: it is not included.⟧`))];
     },
     hypotheque(v) {
       if (!v.fin) return [note('⟦Entrez la date de fin des travaux.|Enter the date the work ended.⟧')];

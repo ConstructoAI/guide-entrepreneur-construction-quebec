@@ -20,7 +20,7 @@ Ten templates to copy or download in Word, from the bid to the demand letter. Re
 :::avis Seven limits to know about
 - **A lawyer first.** These templates are a solid base for simple cases. Have the contract and the subcontract reviewed once, before you first use them.
 - **Not for itinerant sales.** If you solicit a consumer at home, or if they sign at home, you may need a permit, mandatory information and attachments ([section 10](#ch10)).
-- **Be careful with acceptance by email.** If a consumer accepts remotely, take no payment before you have done the work, except by credit card. Give them a copy of the contract [within 15 days](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1#se:54_7).
+- **Be careful with acceptance by email.** If a consumer accepts remotely, take no payment before you have done the work, except by credit card. Give them a copy of the contract [within 15 days](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1#se:54_7). Otherwise, they can cancel it ([section 10](#ch10)).
 - **Work more than 2 months away.** A consumer's advance payment then goes into a trust account ([section 10](#ch10)).
 - **Not for a new house.** The GCR guarantee adds its own documents ([section 7](#ch07)).
 - **Not for a public contract with prompt payment.** Payment dates, refusals and the holdback are set by regulation there ([section 10](#ch10)).
@@ -72,7 +72,7 @@ The price is adjusted to the actual cost of what the client chooses.
 #### Not included
 
 - [Permits and city fees]
-- [Asbestos, mould, lead or contaminated soil]
+- [Testing for and removal of asbestos, mould, lead or contaminated soil]
 - [Correction of hidden defects in walls, floors or soil]
 - [Painting, landscaping, moving furniture]
 
@@ -83,6 +83,7 @@ The price is adjusted to the actual cost of what the client chooses.
 - **Late payment:** interest of [1.5%] per month, that is, [18%] per year.
 - **Changes:** no change without a written, signed change order. Rate of [amount] per hour per person. Materials and subcontractors at cost, plus [percentage].
 - **Liability insurance:** [amount] per occurrence, proof on request.
+- **Code applied:** [Québec Construction Code, Building chapter, 2020 edition as modified, or edition adopted by the city].
 
 #### Acceptance
 
@@ -107,7 +108,7 @@ The Contractor does the work described here, at [address of the building]: [desc
 
 The following documents are part of the contract: [bid number and date], [plans, numbers and dates], [specifications]. If they contradict one another, this contract prevails.
 
-Not included: [permits, painting, landscaping, decontamination, other].
+Not included: [permits, if the Client takes care of them under article 7], [testing for and removal of asbestos, mould or lead], [painting, landscaping, other].
 
 #### 2. The price
 
@@ -138,7 +139,7 @@ The time limit is extended by the time actually lost because of a change request
 
 #### 5. Changes
 
-No change is carried out without a written change order, signed in advance, that states the price and the effect on the schedule.
+No change is carried out without a written change order, signed in advance, that states the price or the rates that apply, and the effect on the schedule.
 
 Without a fixed price, added work is billed at [amount] per hour per person. Materials and subcontractors are billed at cost, plus [percentage].
 
@@ -146,11 +147,11 @@ Without a fixed price, added work is billed at [amount] per hour per person. Mat
 
 If the Contractor discovers a condition that was impossible to see before the work, such as rot, asbestos or unstable soil, it stops the part affected and notifies the Client the same day.
 
-It then proposes a change order. The Client may accept it, give that part to someone else or end the contract under article 11.
+Correcting this condition is at the Client's expense. The Contractor proposes a change order, at a fixed price or at the rates in article 5. The Client may accept it, give that part to someone else or end the contract under article 11.
 
 #### 7. Permits and rules
 
-[The Contractor or the Client] obtains and pays for the building permit. The Contractor complies with the Construction Code, the city's by-laws and the health and safety rules.
+[The Contractor or the Client] obtains and pays for the building permit. No work that requires this permit starts before it is issued. The Contractor complies with [the Québec Construction Code, Building chapter, 2020 edition as modified, or the edition adopted by the city], the city's by-laws and the health and safety rules.
 
 #### 8. The Client's commitments
 
@@ -174,7 +175,7 @@ The warranties provided by law apply. In particular, the Contractor answers for 
 
 The Client may end the contract at any time by written notice. The Client then pays, in proportion to the agreed price, for the expenses incurred, the work done and the materials handed over that the Client can use. The Contractor refunds any advances that exceed what it has earned.
 
-The Contractor may end the contract only for a serious reason, such as failure to pay. It first gives written notice and [10] days to correct the situation. It then protects the premises.
+The Contractor may end the contract only for a serious reason, and never at a bad moment (articles 1604, 2126 and 2129 of the Civil Code of Québec). If the reason is a failure by the Client, such as a significant unpaid amount, the Contractor first sends the Client a written notice and a statement of account. The Client has 30 days after receiving them to correct the situation. In the meantime, the Contractor may suspend the work. The Contractor protects the premises before leaving.
 
 #### 12. Disagreements
 
@@ -221,7 +222,7 @@ The change order is signed **before** the change is carried out. Without a signa
 | Labour | [number] hours at [amount] | [amount] |
 | Materials | [list or attached invoice] | [amount] |
 | Subcontractors | [name and attached quote] | [amount] |
-| Markup | [percentage] | [amount] |
+| Markup on materials and subcontractors | [percentage] | [amount] |
 | **Change order total** | | **[amount]** |
 
 #### The effect on the contract
@@ -243,7 +244,7 @@ The other terms of the contract do not change. The work begins after both partie
 | Contractor | | | |
 :::
 
-The subcontract says who does what, and above all which papers must arrive before the money. The list repeats the checks from sections [3](#ch03), [4](#ch04), [6](#ch06) and [7](#ch07).
+The subcontract says who does what, and above all which papers must arrive before the money. The list repeats the checks from sections [2](#ch02), [3](#ch03), [4](#ch04), [6](#ch06) and [7](#ch07).
 
 :::modele Subcontract | subcontract
 Between **[legal name of your company]**, [address], NEQ [number], RBQ licence [number], hereinafter "the Contractor",
@@ -262,8 +263,8 @@ Documents given to the Subcontractor: [plans and specifications, numbers and dat
 
 - Fixed price of [amount] before taxes.
 - The Subcontractor sends its payment request no later than the [25th] of the month.
-- The Contractor pays within [30] days, if the documents in article 4 are on file.
-- A holdback of [10%] applies. It is released [30] days after acceptance of the work, once the deficiencies are corrected and the last documents are handed over.
+- The Contractor pays within [30] days after receiving this request, if the documents in article 4 are on file.
+- A holdback of [10%] applies. It is released [35] days after the whole project ends, once the deficiencies are corrected and the last documents are handed over.
 
 #### 3. The schedule
 
@@ -379,8 +380,8 @@ The payment request includes the statement of amounts owed to subcontractors and
 | Line | Amount |
 | --- | ---: |
 | A. Value done to date | [amount] |
-| B. Minus the holdback of [10%] on line A | [amount] |
-| C. Minus the total before taxes of previous requests | [amount] |
+| B. Minus the holdback of [10%] on line A, if the contract provides for one | [amount] |
+| C. Minus the advance payment and the total before taxes of previous requests | [amount] |
 | D. To pay before taxes (A minus B minus C) | [amount] |
 | GST, 5% of line D | [amount] |
 | QST, 9.975% of line D | [amount] |
@@ -460,7 +461,7 @@ A release is signed with each payment. It covers only the amount received, excep
 
 #### Check one box only
 
-- ☐ **Partial release.** It covers only the amount received. The holdback of [amount] and whatever is supplied after this date are still owed.
+- ☐ **Partial release.** It covers only the amount received. The holdback of [amount], [amounts already invoiced but unpaid or disputed: amounts] and whatever is supplied after this date are still owed.
 - ☐ **Final release.** The amount received settles everything that was owed for this project.
 
 #### Statements
@@ -535,7 +536,7 @@ Our invoice of [amount], taxes included, was to be paid no later than [date]. We
 
 **We hereby put you in default and demand that you pay us [amount], plus the interest of [18%] per year provided for in the contract, within [10] days after you receive this letter.**
 
-Payment is made by [transfer to this address, or cheque to this address].
+Payment is made by [Interac transfer to the email address, or cheque to the company's legal name, at the mailing address].
 
 If we have not received payment within this period, we will exercise our recourses without further notice. They include [registering a legal hypothec on the immovable and] a court action.
 

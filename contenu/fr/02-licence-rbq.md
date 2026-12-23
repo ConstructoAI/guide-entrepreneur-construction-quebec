@@ -54,6 +54,10 @@ Il y a quatre examens à réussir pour une sous-catégorie, puis un de plus par 
 
 La RBQ publie pour chaque examen une [fiche et un profil de compétences](https://www.rbq.gouv.qc.ca/licence/se-qualifier-ex-examens/examens/preparation-aux-examens/) : étudiez d'abord ceux-là. En cas d'échec, vous avez [30 jours](https://www.rbq.gouv.qc.ca/licence/se-qualifier-ex-examens/examens/echec-ou-absence-a-un-examen-quoi-faire/) pour demander une reprise. Après un échec à la reprise, il faut attendre 4 mois.
 
+:::astuce Exercez-vous avec le pré-examen gratuit
+Notre [pré-examen](pre-examen) tire au hasard 50, 100 ou 200 questions d'une banque de 1000. Chaque réponse est expliquée, avec sa source. Vous pouvez aussi choisir une seule matière : [administration](pre-examen?m=adm), [sécurité](pre-examen?m=sec), [gestion de projets](pre-examen?m=gpc) ou [exécution de travaux en 1.1.1](pre-examen?m=bat). Ce ne sont pas les questions de la RBQ, mais elles portent sur les mêmes matières.
+:::
+
 ### Ce que coûte la licence en 2027
 
 Montants non taxables, tirés de la [tarification 2027 de la RBQ](https://www.rbq.gouv.qc.ca/licence/tarification-et-amendes/tarification-pour-lentrepreneur-de-construction/).

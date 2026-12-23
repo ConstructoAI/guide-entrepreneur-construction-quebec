@@ -102,7 +102,7 @@ For a building covered by the Building chapter, ask the RBQ how to declare the j
 
 In the first two cases, there must be no more than one basement level. The [floor area](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-21#se:16_2) counts the storeys above ground, measured outside the walls. The basement is not included.
 
-- **Engineer.** The structure and the mechanical and electrical systems are [reserved](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-9#se:3) to engineers. The exception covers a non-industrial building in which **all** the solutions come from Part 9 of the Code. One beam outside the tables is enough to require an engineer.
+- **Engineer.** The structure and the mechanical and electrical systems are [reserved](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-9#se:3) to engineers. The main exception covers a non-industrial building in which **all** the solutions come from Part 9 of the Code. One beam outside the tables is enough to require an engineer.
 - **Land surveyor.** Staking out land, subdividing it and preparing a certificate of location are [reserved](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-23#se:34) to land surveyors. Done by anyone else, they have [no value](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-23#se:35).
 
 :::attention The limits are measured after the work

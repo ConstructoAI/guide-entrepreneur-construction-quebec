@@ -93,7 +93,7 @@ Construction has 25 trades and about thirty occupations. A person works as a jou
 - [ ] When laying someone off, give the 48-hour written notice where it applies
 - [ ] Send the end-of-employment notice (temporary layoff, layoff or departure), the next day at the latest
 
-Hiring without a hiring number, or forgetting the notice of hiring or of the end of employment, costs [from $2,500 to $12,500](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:119_0_2). The CCQ sometimes writes "48 hours" for the hiring notice. The [regulation](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:41) says "the next day at the latest", not counting Saturdays, Sundays and holidays.
+Hiring without a hiring number, or forgetting the notice of hiring or of the end of employment, costs [from $2,500 to $12,500](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:119_0_2) in the French version of the Act. The English version gives a maximum of $25,000 instead. The CCQ sometimes writes "48 hours" for the hiring notice. The [regulation](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:41) says "the next day at the latest", not counting Saturdays, Sundays and holidays.
 
 Looking for someone? Use the [Carnet référence construction](https://carnet.ccq.org/fr/), the CCQ's free referral service. The choice stays yours, and you can hire a person you already know. Hire first in the [region of the site](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:35), unless an exception applies.
 
@@ -175,7 +175,7 @@ Ask for their identity certificate, walk with them and stick to the facts. Keep 
 | Date | Change |
 | --- | --- |
 | May 28, 2024 | [Versatility](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:4_0_1): a journeyperson can do a task outside their trade if it is related, part of the same work sequence and short. Excluded: electrical, pipefitting, refrigeration, fire protection, elevators, cranes and structure |
-| November 30, 2024 | [Mobility](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38_1): a journeyperson with 15,000 hours can work anywhere in Québec. You can take an employee outside their region once they have [750 hours with you](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38) |
+| November 30, 2024 | [Mobility](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38_1): a journeyperson with 15,000 hours can work anywhere in Québec. You can take an employee outside their region once they have [750 hours with you](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38), or 400 hours for a woman or a person representative of diversity |
 | November 23, 2026 | DEP graduates: the 150-hour job guarantee is gone |
 | December 26, 2027 | [Postponed by one year](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2649-F.pdf): hours of the designated representative go in every company's monthly report |
 | Date to come | [Adopted, not in force](https://www.ccq.org/fr-CA/loi-r20/modernisation): apprentice card after 4,000 hours in an occupation, and a wider ratio for diversity |

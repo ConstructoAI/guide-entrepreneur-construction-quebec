@@ -243,6 +243,7 @@ class Chapitre:
         return self.liens_externes(h)
 
     def liens_externes(self, h):
+        h = re.sub(r'href="pre-examen(\?[^"]*)?"', lambda m: f'href="{("pre-examen", "practice-exam")[self.g]}/index.html{m.group(1) or ""}"', h)
         def lien(m):
             url, texte = html.unescape(m.group(1)), m.group(2)
             seulement_fr = False

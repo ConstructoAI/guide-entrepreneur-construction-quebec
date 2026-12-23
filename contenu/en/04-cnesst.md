@@ -61,7 +61,7 @@ A self-employed worker who does the same kind of work as you, for you, is often 
 
 ### Opening a job site
 
-The principal contractor sends the CNESST an [opening notice](https://www.cnesst.gouv.qc.ca/fr/prevention-securite/organiser-prevention/mesures-chantiers-construction/ouvrir-fermer-chantier-construction) at least **10 days before** the work starts, even for a small site. The closing notice is also sent 10 days before the end, unless the site was to last one month or less.
+The principal contractor sends the CNESST an [opening notice](https://www.cnesst.gouv.qc.ca/fr/prevention-securite/organiser-prevention/mesures-chantiers-construction/ouvrir-fermer-chantier-construction) at least **10 days before** the work starts, even for a small site. The closing notice is also sent 10 days before the end. If the site is to last one month or less, send it at the same time as the opening notice.
 
 After that, your obligations depend on the number of construction workers present **at the same time**, all employers combined:
 

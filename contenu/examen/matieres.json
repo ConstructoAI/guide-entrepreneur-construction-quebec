@@ -1,0 +1,37 @@
+{
+ "adm": {"fr": "Administration", "en": "Administration", "rbq": true, "themes": {
+  "1": {"n": 65, "fr": "Gestion financière", "en": "Financial management", "guide": "ch14"},
+  "2": {"n": 40, "fr": "Management", "en": "Management", "guide": "ch01"},
+  "3": {"n": 50, "fr": "Relations de travail", "en": "Labour relations", "guide": "ch03"},
+  "4": {"n": 45, "fr": "Lois et règlements", "en": "Laws and regulations", "guide": "ch02"}}},
+ "sec": {"fr": "Sécurité sur les chantiers", "en": "Job site safety", "rbq": true, "themes": {
+  "1": {"n": 100, "fr": "Prévention", "en": "Prevention", "guide": "ch04"},
+  "2": {"n": 40, "fr": "Dossiers d'indemnisation", "en": "Compensation files", "guide": "ch04"},
+  "3": {"n": 30, "fr": "Cotisation à la CNESST", "en": "CNESST premium", "guide": "ch04"},
+  "4": {"n": 30, "fr": "Lois et développement durable", "en": "Laws and sustainable development", "guide": "ch04"}}},
+ "gpc": {"fr": "Gestion de projets et de chantiers", "en": "Project and site management", "rbq": true, "themes": {
+  "1": {"n": 40, "fr": "Cadre légal", "en": "Legal framework", "guide": "ch05"},
+  "2": {"n": 40, "fr": "Plans et devis", "en": "Plans and specifications", "guide": "ch09"},
+  "3": {"n": 60, "fr": "Estimation et soumission", "en": "Estimating and bidding", "guide": "ch09"},
+  "4": {"n": 50, "fr": "Gestion des travaux et qualité", "en": "Work management and quality", "guide": "ch11"},
+  "5": {"n": 10, "fr": "Développement durable", "en": "Sustainable development", "guide": "ch05"}}},
+ "bat": {"fr": "Exécution de travaux résidentiels (1.1.1)", "en": "Residential construction work (1.1.1)", "rbq": true, "themes": {
+  "1": {"n": 20, "fr": "Cadre légal", "en": "Legal framework", "guide": "ch05"},
+  "2": {"n": 25, "fr": "Conception du bâtiment", "en": "Building design", "guide": "ch05"},
+  "3": {"n": 25, "fr": "Excavation et fondations", "en": "Excavation and foundations", "guide": "ch11"},
+  "4": {"n": 30, "fr": "Structure", "en": "Structure", "guide": "ch11"},
+  "5": {"n": 30, "fr": "Enveloppe", "en": "Building envelope", "guide": "ch11"},
+  "6": {"n": 25, "fr": "Incendie et évacuation", "en": "Fire safety and exits", "guide": "ch05"},
+  "7": {"n": 15, "fr": "Plomberie, ventilation et électricité", "en": "Plumbing, ventilation and electrical", "guide": "ch05"},
+  "8": {"n": 10, "fr": "Composants architecturaux", "en": "Architectural components", "guide": "ch11"},
+  "9": {"n": 10, "fr": "Rénovation", "en": "Renovation", "guide": "ch05"},
+  "10": {"n": 10, "fr": "Développement durable", "en": "Sustainable development", "guide": "ch05"}}},
+ "gcr": {"fr": "Garantie GCR", "en": "GCR guarantee", "rbq": false, "themes": {
+  "1": {"n": 20, "fr": "Accréditation et cautionnement", "en": "Accreditation and security", "guide": "ch07"},
+  "2": {"n": 15, "fr": "Bâtiments couverts et enregistrement", "en": "Covered buildings and registration", "guide": "ch07"},
+  "3": {"n": 25, "fr": "Garantie des maisons et petits immeubles", "en": "Guarantee for houses and small buildings", "guide": "ch07"},
+  "4": {"n": 15, "fr": "Garantie des copropriétés", "en": "Guarantee for condominiums", "guide": "ch07"},
+  "5": {"n": 25, "fr": "Réclamations, exclusions et inspections", "en": "Claims, exclusions and inspections", "guide": "ch07"},
+  "6": {"n": 50, "fr": "Fiches techniques : sol, structure et enveloppe", "en": "Technical sheets: soil, structure and envelope", "guide": "ch07"},
+  "7": {"n": 50, "fr": "Fiches techniques : incendie, ventilation, finition et accès", "en": "Technical sheets: fire, ventilation, finishing and access", "guide": "ch07"}}}
+}

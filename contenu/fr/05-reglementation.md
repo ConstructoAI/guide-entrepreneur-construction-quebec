@@ -102,7 +102,7 @@ Pour un bâtiment visé par le chapitre Bâtiment, demandez à la RBQ comment d�
 
 Dans les deux premiers cas, il ne doit pas y avoir plus d'un étage de sous-sol. La [superficie](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-21#se:16_2) compte les étages hors sol, mesurés à l'extérieur des murs. Le sous-sol n'y entre pas.
 
-- **Ingénieur.** La structure et les systèmes mécaniques et électriques lui sont [réservés](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-9#se:3). L'exception vise un bâtiment non industriel dont **toutes** les solutions viennent de la partie 9 du Code. Une poutre hors des tableaux suffit pour qu'il en faille un.
+- **Ingénieur.** La structure et les systèmes mécaniques et électriques lui sont [réservés](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-9#se:3). La principale exception vise un bâtiment non industriel dont **toutes** les solutions viennent de la partie 9 du Code. Une poutre hors des tableaux suffit pour qu'il en faille un.
 - **Arpenteur-géomètre.** Le piquetage d'un terrain, le lotissement et le certificat de localisation lui sont [réservés](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-23#se:34). Faits par un autre, ils n'ont [aucune valeur](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-23#se:35).
 
 :::attention Les limites se mesurent après les travaux

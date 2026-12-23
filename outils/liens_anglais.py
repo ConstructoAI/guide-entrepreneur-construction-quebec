@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Trouve la page anglaise de chaque adresse française du guide et l'écrit dans gabarit/liens-en.json.
+"""Trouve la page anglaise de chaque adresse française du guide et du pré-examen, et l'écrit dans gabarit/liens-en.json.
 
 Usage : python outils/liens_anglais.py          cherche seulement les adresses nouvelles
         python outils/liens_anglais.py --tout   recommence pour toutes les adresses
@@ -58,6 +58,8 @@ def main():
     adresses = set()
     for f in (RACINE / "contenu").glob("*/*.md"):
         adresses |= {u.split("#")[0] for u in re.findall(r"\]\((https?://[^)\s]+)\)", f.read_text(encoding="utf-8"))}
+    for f in (RACINE / "contenu/examen/sources.json", RACINE / "gabarit/examen/page.html"):
+        adresses |= {u.split("#")[0] for u in re.findall(r'"(https?://[^"]+)"', f.read_text(encoding="utf-8")) if "//github.com/" not in u and "//constructoai.ca" not in u}
     nouvelles = sorted(u for u in adresses if u not in connus and "legisquebec.gouv.qc.ca" not in u)
     with ThreadPoolExecutor(10) as groupe:
         for url, en, note in groupe.map(chercher, nouvelles):

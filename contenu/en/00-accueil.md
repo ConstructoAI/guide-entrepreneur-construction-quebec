@@ -8,6 +8,7 @@ Just starting out? Follow the sections in order. Already have your licence? Go s
 <div><h4>You are starting from zero</h4><p>You have a trade or a project, but no licence yet.</p><ol>
 <li><a href="#ch01-are-you-ready">Check that you are ready</a></li>
 <li><a href="#ch02-choosing-the-right-subclass">Choose your RBQ licence</a></li>
+<li><a href="pre-examen">Practise for the RBQ examinations</a></li>
 <li><a href="#ch03-does-your-work-fall-under-the-act">Find out if the CCQ concerns you</a></li>
 <li><a href="#ch09-overhead-and-margin">Calculate your hourly rate</a></li>
 </ol></div>

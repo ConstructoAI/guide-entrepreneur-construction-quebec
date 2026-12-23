@@ -8,6 +8,7 @@ Vous débutez? Suivez les sections dans l'ordre. Vous avez déjà votre licence?
 <div><h4>Vous partez de zéro</h4><p>Vous avez un métier ou un projet, mais pas encore de licence.</p><ol>
 <li><a href="#ch01-etes-vous-pret">Vérifier que vous êtes prêt</a></li>
 <li><a href="#ch02-choisir-la-bonne-sous-categorie">Choisir votre licence RBQ</a></li>
+<li><a href="pre-examen">Vous exercer pour les examens de la RBQ</a></li>
 <li><a href="#ch03-vos-travaux-sont-ils-assujettis">Savoir si la CCQ vous concerne</a></li>
 <li><a href="#ch09-frais-generaux-et-marge">Calculer votre taux horaire</a></li>
 </ol></div>

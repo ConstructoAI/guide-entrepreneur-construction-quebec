@@ -54,6 +54,10 @@ There are four examinations to pass for one subclass, then one more for each sub
 
 For each examination, the RBQ publishes a [fact sheet and a skills profile](https://www.rbq.gouv.qc.ca/licence/se-qualifier-ex-examens/examens/preparation-aux-examens/): study those first. If you fail, you have [30 days](https://www.rbq.gouv.qc.ca/licence/se-qualifier-ex-examens/examens/echec-ou-absence-a-un-examen-quoi-faire/) to ask for a second attempt. If you fail the second attempt, you must wait 4 months.
 
+:::astuce Practise with the free practice exam
+Our [practice exam](pre-examen) draws 50, 100 or 200 questions at random from a bank of 1,000. Every answer is explained, with its source. You can also choose a single subject: [administration](pre-examen?m=adm), [safety](pre-examen?m=sec), [project management](pre-examen?m=gpc) or [carrying out work under 1.1.1](pre-examen?m=bat). These are not the RBQ's questions, but they cover the same subjects.
+:::
+
 ### What the licence costs in 2027
 
 These amounts are not taxable. They come from the RBQ's [2027 fee schedule](https://www.rbq.gouv.qc.ca/licence/tarification-et-amendes/tarification-pour-lentrepreneur-de-construction/).

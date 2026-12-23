@@ -109,6 +109,8 @@ To get accredited:
 4. **Receive the licence.** GCR sends the certificate to the RBQ, which issues the licence. GCR then activates the accreditation.
 5. **Renew every year**, at least [30 days before](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208#se:91) the expiry date.
 
+GCR has no exam. To check that you know its rules and the technical points it inspects, try our [200 GCR questions](pre-examen?m=gcr).
+
 | Cost in 2027 | Amount |
 | --- | ---: |
 | [Membership](https://www.garantiegcr.com/fr/entrepreneurs/accreditation/), taxes included, non-refundable | $570.28 |

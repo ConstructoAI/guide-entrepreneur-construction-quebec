@@ -98,5 +98,5 @@ def verifier(num):
 
 
 if __name__ == "__main__":
-    nums = sys.argv[1:] or sorted({p.name[:2] for p in (RACINE / "contenu").glob("*/*.md")})
+    nums = sys.argv[1:] or sorted({p.name[:2] for p in (RACINE / "contenu").glob("??/*.md")})
     sys.exit(0 if all([verifier(n) for n in nums]) else 1)

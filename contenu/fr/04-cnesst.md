@@ -61,7 +61,7 @@ Un travailleur autonome qui fait chez vous le même genre de travail que vous es
 
 ### Ouvrir un chantier
 
-Le maître d'œuvre envoie un [avis d'ouverture](https://www.cnesst.gouv.qc.ca/fr/prevention-securite/organiser-prevention/mesures-chantiers-construction/ouvrir-fermer-chantier-construction) à la CNESST au moins **10 jours avant** le début des travaux, même pour un petit chantier. L'avis de fermeture part aussi 10 jours avant la fin, sauf si le chantier devait durer un mois ou moins.
+Le maître d'œuvre envoie un [avis d'ouverture](https://www.cnesst.gouv.qc.ca/fr/prevention-securite/organiser-prevention/mesures-chantiers-construction/ouvrir-fermer-chantier-construction) à la CNESST au moins **10 jours avant** le début des travaux, même pour un petit chantier. L'avis de fermeture part aussi 10 jours avant la fin. Si le chantier doit durer un mois ou moins, envoyez-le en même temps que l'avis d'ouverture.
 
 Ensuite, les obligations dépendent du nombre de travailleurs de la construction présents **en même temps**, tous employeurs confondus :
 

@@ -93,7 +93,7 @@ La construction compte 25 métiers et une trentaine d'occupations. Une personne 
 - [ ] À la mise à pied, donner le préavis écrit de 48 heures quand il s'applique
 - [ ] Transmettre l'avis de fin d'emploi (mise à pied, licenciement ou départ), au plus tard le lendemain
 
-Embaucher sans numéro d'embauche, ou oublier l'avis d'embauche ou de fin d'emploi, coûte [de 2 500 $ à 12 500 $](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:119_0_2). La CCQ écrit parfois « 48 heures » pour l'avis d'embauche. Le [règlement](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:41), lui, dit « au plus tard la journée suivante », sans compter les samedis, dimanches et jours fériés.
+Embaucher sans numéro d'embauche, ou oublier l'avis d'embauche ou de fin d'emploi, coûte [de 2 500 $ à 12 500 $](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-20#se:119_0_2). La version anglaise de la loi indique plutôt un maximum de 25 000 $. La CCQ écrit parfois « 48 heures » pour l'avis d'embauche. Le [règlement](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:41), lui, dit « au plus tard la journée suivante », sans compter les samedis, dimanches et jours fériés.
 
 Vous cherchez quelqu'un? Passez par le [Carnet référence construction](https://carnet.ccq.org/fr/), le service gratuit de la CCQ. Vous restez libre de choisir, et vous pouvez embaucher une personne que vous connaissez. Embauchez d'abord dans la [région du chantier](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:35), sauf exception.
 
@@ -175,7 +175,7 @@ Demandez son certificat d'identité, accompagnez-le et répondez aux faits. Ayez
 | Date | Changement |
 | --- | --- |
 | 28 mai 2024 | [Polyvalence](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%208#se:4_0_1) : un compagnon peut faire une tâche hors de son métier si elle est reliée, dans la même séquence et de courte durée. Exclus : électricité, tuyauterie, frigoriste, protection-incendie, ascenseurs, grues et structure |
-| 30 novembre 2024 | [Mobilité](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38_1) : un compagnon de 15 000 heures travaille partout au Québec. Vous pouvez emmener hors région un salarié qui a [750 heures chez vous](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38) |
+| 30 novembre 2024 | [Mobilité](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38_1) : un compagnon de 15 000 heures travaille partout au Québec. Vous pouvez emmener hors région un salarié qui a [750 heures chez vous](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-20,%20r.%206.1#se:38), ou 400 heures dans le cas d'une femme ou d'une personne représentative de la diversité |
 | 23 novembre 2026 | Diplômés d'un DEP : fin de la garantie d'emploi de 150 heures |
 | 26 décembre 2027 | [Reporté d'un an](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2649-F.pdf) : heures du représentant désigné au rapport mensuel de toutes les entreprises |
 | Date à venir | [Adopté, pas en vigueur](https://www.ccq.org/fr-CA/loi-r20/modernisation) : carte d'apprenti après 4 000 heures dans une occupation, et ratio élargi pour la diversité |

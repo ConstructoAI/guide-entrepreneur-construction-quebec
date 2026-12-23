@@ -109,6 +109,8 @@ Pour obtenir l'accréditation :
 4. **Recevez la licence.** GCR envoie le certificat à la RBQ, qui délivre la licence. GCR active ensuite l'accréditation.
 5. **Renouvelez chaque année**, au moins [30 jours avant](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208#se:91) l'échéance.
 
+GCR ne fait pas passer d'examen. Pour vérifier que vous connaissez ses règles et les points techniques qu'elle contrôle, faites nos [200 questions sur GCR](pre-examen?m=gcr).
+
 | Coût en 2027 | Montant |
 | --- | ---: |
 | [Adhésion](https://www.garantiegcr.com/fr/entrepreneurs/accreditation/), taxes comprises, non remboursable | 570,28 $ |

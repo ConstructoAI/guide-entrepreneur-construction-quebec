@@ -2,6 +2,8 @@
 
 **[Lire le guide en français](https://constructoai.github.io/guide-entrepreneur-construction-quebec/)** | **[Read the guide in English](https://constructoai.github.io/guide-entrepreneur-construction-quebec/en/)**
 
+**[Faire le pré-examen RBQ et GCR](https://constructoai.github.io/guide-entrepreneur-construction-quebec/pre-examen/)** | **[Take the RBQ and GCR practice exam](https://constructoai.github.io/guide-entrepreneur-construction-quebec/en/practice-exam/)**
+
 ![Aperçu du guide](og-image.png)
 
 Un guide gratuit pour démarrer et gérer une entreprise de construction au Québec, en résidentiel et en petit commercial. C'est une gracieuseté de [Constructo AI](https://constructoai.ca/). *(English below.)*
@@ -21,6 +23,13 @@ Il comprend aussi cinq calculateurs, des listes à cocher et dix modèles Word :
 | Page web | [Ouvrir](https://constructoai.github.io/guide-entrepreneur-construction-quebec/) | [Open](https://constructoai.github.io/guide-entrepreneur-construction-quebec/en/) |
 | PDF | [Télécharger](guide-entrepreneur-construction-quebec.pdf) | [Download](quebec-construction-contractors-guide.pdf) |
 | Modèles Word | [modeles/fr](modeles/fr) | [modeles/en](modeles/en) |
+| Pré-examen | [Commencer](https://constructoai.github.io/guide-entrepreneur-construction-quebec/pre-examen/) | [Start](https://constructoai.github.io/guide-entrepreneur-construction-quebec/en/practice-exam/) |
+
+## Le pré-examen
+
+Le [pré-examen](https://constructoai.github.io/guide-entrepreneur-construction-quebec/pre-examen/) tire au hasard 50, 100 ou 200 questions d'une banque de 1000. Il couvre les quatre examens de la RBQ (administration, sécurité, gestion de projets et de chantiers, exécution de travaux en 1.1.1) et les règles de la garantie GCR. Chaque réponse est expliquée, avec sa source.
+
+Les questions ont été écrites pour ce guide. Elles ne viennent ni de la RBQ ni de GCR, qui ne fait d'ailleurs passer aucun examen. Réussir ici ne garantit pas de réussir l'examen de la RBQ.
 
 ## À lire avant d'agir
 
@@ -44,6 +53,14 @@ node outils/tester.mjs           # vérifie les calculateurs
 node outils/pdf.mjs              # refait les deux PDF (Chrome requis)
 ```
 
+Le pré-examen a ses propres fichiers. Les questions sont dans `contenu/examen`, un fichier par matière, avec le français et l'anglais côte à côte. La bonne réponse est la première, et la page mélange les choix.
+
+```bash
+python outils/examen.py              # contrôle les questions : format, calculs, nombres, articles cités
+python outils/construire_examen.py   # assemble pre-examen/index.html et en/practice-exam/index.html
+node outils/tester_examen.mjs        # vérifie le tirage, les notes et les deux pages
+```
+
 Deux autres outils : `liens_anglais.py` cherche la page anglaise d'une nouvelle source, et `verifier_liens.py` ouvre chaque lien et chaque article de loi cité.
 
 **Ce qui change chaque année**
@@ -55,6 +72,7 @@ Deux autres outils : `liens_anglais.py` cherche la page anglaise d'une nouvelle 
 | 1er janvier | Tarifs de GCR | Section 7 |
 | Fin avril | Salaires de la CCQ | Sections 3 et 9, `outils/dessiner.py` |
 | Chaque automne | Calendrier de l'année suivante | Section 16 |
+| 1er janvier et fin avril | Montants et délais cités dans les questions | `contenu/examen` |
 | À chaque révision | Date de vérification | `VERIFIE_LE` dans `outils/construire.py`, sections 0 et 16 |
 
 ## Conditions d'utilisation
@@ -74,6 +92,8 @@ It covers the RBQ licence, the CCQ, the CNESST, permits, taxes, insurance, findi
 - **[Read it online](https://constructoai.github.io/guide-entrepreneur-construction-quebec/en/)**
 - **[Download the PDF](quebec-construction-contractors-guide.pdf)**
 - **[Get the Word templates](modeles/en)**
+
+**Practice exam.** The [practice exam](https://constructoai.github.io/guide-entrepreneur-construction-quebec/en/practice-exam/) draws 50, 100 or 200 questions at random from a bank of 1,000. It covers the four RBQ exams (administration, safety, project and site management, and carrying out work under subclass 1.1.1) and the rules of the GCR guarantee. Every answer is explained, with its source. The questions were written for this guide: they do not come from the RBQ or from GCR, which has no exam. Passing here does not guarantee that you will pass the RBQ exam.
 
 **Before you act.** The guide gives general information, checked on December 22, 2026, with 2027 rates. It does not replace advice from a lawyer, a notary or a CPA. It is not a publication of the RBQ, the CCQ, the CNESST or any other public body.
 

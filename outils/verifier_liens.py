@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Vérifie les liens externes du guide : la page répond, et l'article visé existe sur LégisQuébec.
+"""Vérifie les liens externes du guide et du pré-examen : la page répond, et l'article visé existe sur LégisQuébec.
 
 Usage : python outils/verifier_liens.py [dossier de cache]
 
 Les pages lues sont gardées dans le cache : une deuxième passe ne redemande que les liens nouveaux ou en échec.
-Certains sites refusent les robots (403) : ces liens sont listés à part, à ouvrir à la main.
+Certains sites refusent les robots (403, ou aucune réponse de canada.ca) : ces liens sont listés à part, à ouvrir à la main.
 """
 import hashlib
+import html
 import json
 import re
 import subprocess
@@ -28,6 +29,13 @@ def recueillir():
         for url in re.findall(r"\]\((https?://[^)\s]+)\)", f.read_text(encoding="utf-8")):
             page, _, ancre = url.partition("#")
             pages.setdefault(page, set()).update({ancre} if ancre else set())
+    for f in (RACINE / "pre-examen/index.html", RACINE / "en/practice-exam/index.html"):
+        page_html = f.read_text(encoding="utf-8") if f.exists() else ""
+        banque = re.search(r'id="banque">(.*?)</script>', page_html, re.S)
+        for url in {u for q in json.loads(banque[1])["questions"] for _, u, _ in q["s"]} | set(re.findall(r'<a [^>]*href="([^"]+)"', page_html)) if banque else ():
+            if url.startswith("http") and "${" not in url:
+                page, _, ancre = html.unescape(url).partition("#")
+                pages.setdefault(page, set()).update({ancre} if ancre else set())
     table = RACINE / "gabarit" / "liens-en.json"
     if table.exists():
         for en in json.loads(table.read_text(encoding="utf-8")).values():
@@ -58,7 +66,7 @@ def main():
     echecs, refus = [], []
     with ThreadPoolExecutor(8) as groupe:
         for page, code, corps in groupe.map(lire, pages):
-            if code in ("403", "429"):
+            if code in ("403", "429") or (code == "000" and "canada.ca/" in page):
                 refus.append(page)
                 continue
             if code != "200":

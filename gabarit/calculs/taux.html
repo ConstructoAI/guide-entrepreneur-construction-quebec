@@ -1,0 +1,11 @@
+<section class="calcul" id="calcul-taux"><div class="entete plan"><p class="t">⟦Votre taux horaire à facturer|Your hourly rate to bill⟧</p><p>⟦Remplacez chaque valeur par la vôtre. Rien n'est envoyé : le calcul se fait sur votre appareil.|Replace each value with yours. Nothing is sent anywhere: the math runs on your device.⟧</p></div>
+<form data-calcul="taux">
+<label>⟦Salaire de base|Base wage⟧ ($/h)<input type="number" name="salaire" id="tx-salaire" min="0" step="0.01" value="45.76"></label>
+<label>⟦Congés et jours fériés|Vacation and statutory holidays⟧ (%)<input type="number" name="conges" id="tx-conges" min="0" step="0.1" value="13"></label>
+<label>⟦Avantages sociaux de l'employeur|Employer-paid benefits⟧ ($/h)<input type="number" name="avantages" id="tx-avantages" min="0" step="0.01" value="9.38"></label>
+<label>⟦Cotisations de l'employeur|Employer payroll contributions⟧ (%)<input type="number" name="charges" id="tx-charges" min="0" step="0.01" value="18.07"></label>
+<label>⟦Temps payé non facturable|Paid time you cannot bill⟧ (%)<input type="number" name="improductif" id="tx-improductif" min="0" max="80" step="1" value="12"></label>
+<label>⟦Frais généraux par année|Overhead per year⟧ ($)<input type="number" name="frais" id="tx-frais" min="0" step="500" value="60000"></label>
+<label>⟦Heures facturées par année, toute l'équipe|Hours billed per year, whole team⟧<input type="number" name="heures" id="tx-heures" min="1" step="50" value="4500"></label>
+<label>⟦Profit visé (% du prix)|Target profit (% of price)⟧<input type="number" name="profit" id="tx-profit" min="0" max="80" step="0.5" value="10"></label>
+</form><output aria-live="polite"></output></section>

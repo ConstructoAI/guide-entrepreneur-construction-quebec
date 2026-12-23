@@ -1,0 +1,22 @@
+<div class="defile"><svg viewBox="0 0 860 236" role="img" aria-label="⟦Ligne du temps de l'hypothèque légale. Le sous-traitant et le fournisseur dénoncent leur contrat au propriétaire avant de commencer. Dans les 30 jours après la fin des travaux, il faut publier l'avis. Dans les 6 mois après la fin des travaux, il faut publier une action ou un préavis d'exercice.|Timeline of the legal hypothec. Subcontractors and suppliers give the owner written notice of their contract before they start. Within 30 days after the end of the work, the notice must be registered. Within 6 months after the end of the work, a court action or a prior notice must be registered.⟧">
+  <g fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M30 118H832"/><path d="M822 111l12 7-12 7"/>
+  </g>
+  <rect x="345" y="106" width="135" height="24" fill="var(--orange)"/>
+  <rect x="480" y="106" width="270" height="24" fill="var(--bleu)"/>
+  <g stroke="currentColor" stroke-width="2"><path d="M92 98v40M345 90v56M480 90v56M750 90v56"/></g>
+  <g font-family="Barlow Condensed,sans-serif" font-size="23" font-weight="600" fill="var(--titre)">
+    <text x="30" y="40">⟦Avant de commencer|Before you start⟧</text><text x="345" y="40" text-anchor="middle">⟦Fin des travaux|End of the work⟧</text><text x="480" y="40" text-anchor="middle">⟦30 jours|30 days⟧</text><text x="750" y="40" text-anchor="middle">⟦6 mois|6 months⟧</text>
+  </g>
+  <g font-family="Barlow,sans-serif" font-size="15.5" fill="currentColor">
+    <text x="30" y="62">⟦Sous-traitants et fournisseurs :|Subcontractors and suppliers:⟧</text><text x="30" y="81">⟦dénoncez votre contrat|give notice of your contract⟧</text>
+    <text x="345" y="62" text-anchor="middle">⟦Jour zéro, à noter|Day zero: record it⟧</text><text x="345" y="81" text-anchor="middle">⟦par écrit|in writing⟧</text>
+    <text x="480" y="62" text-anchor="middle">⟦Avis publié|Notice registered⟧</text><text x="480" y="81" text-anchor="middle">⟦et signifié|and served⟧</text>
+    <text x="750" y="62" text-anchor="middle">⟦Action ou préavis|Court action or prior⟧</text><text x="750" y="81" text-anchor="middle">⟦d'exercice publié|notice registered⟧</text>
+    <text x="412" y="166" text-anchor="middle">⟦Le droit existe|The right exists⟧</text><text x="412" y="185" text-anchor="middle">⟦sans être publié|without registration⟧</text>
+    <text x="615" y="166" text-anchor="middle">⟦Le droit survit seulement|The right survives only⟧</text><text x="615" y="185" text-anchor="middle">⟦si l'avis a été publié à temps|if the notice was registered in time⟧</text>
+    <text x="832" y="166" text-anchor="end">⟦Après : éteint|After: gone⟧</text>
+    <text x="30" y="166">⟦Rien n'est couvert avant|Nothing is covered⟧</text><text x="30" y="185">⟦la dénonciation|before this notice⟧</text>
+  </g>
+  <text x="547" y="222" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="currentColor" opacity=".75">⟦Les deux délais partent de la fin des travaux, pas de la facture|Both deadlines run from the end of the work, not from the invoice⟧</text>
+</svg></div>

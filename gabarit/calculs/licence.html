@@ -1,0 +1,9 @@
+<section class="calcul" id="calcul-licence"><div class="entete plan"><p class="t">⟦Combien coûtera votre licence?|How much will your licence cost?⟧</p><p>⟦Tarifs de la RBQ au 1er janvier 2027, non taxables.|RBQ fees as of January 1, 2027. No sales tax applies.⟧</p></div>
+<form data-calcul="licence">
+<label>⟦Type de licence|Type of licence⟧<select name="type" id="lic-type"><option value="generale">⟦Entrepreneur général|General contractor⟧</option><option value="specialisee">⟦Entrepreneur spécialisé|Specialized contractor⟧</option></select></label>
+<label>⟦Examens à passer|Exams to take⟧<input type="number" name="examens" id="lic-examens" min="0" max="30" value="4" inputmode="numeric"></label>
+<label>⟦Formations à faire reconnaître|Training to have recognized⟧<input type="number" name="formations" id="lic-formations" min="0" max="30" value="0" inputmode="numeric"></label>
+<label>⟦Dossiers professionnels|Professional files⟧<input type="number" name="dossiers" id="lic-dossiers" min="0" max="30" value="0" inputmode="numeric"></label>
+<label>⟦Cautionnement, première année|Licence security, first year⟧ ($)<input type="number" name="caution" id="lic-caution" min="0" step="5" value="600" inputmode="numeric"></label>
+<label class="coche"><input type="checkbox" name="priorite" id="lic-priorite">⟦Traitement prioritaire|Priority processing⟧</label>
+</form><output aria-live="polite"></output></section>

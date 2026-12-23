@@ -1,0 +1,28 @@
+<svg viewBox="0 0 940 650" role="img" aria-label="⟦Coupe d'une maison : chaque pièce est une étape du démarrage. Du bas vers le haut : plan d'affaires, entreprise et NEQ, licence RBQ, CCQ et CNESST, taxes et assurances, clients et contrats, chantier et équipe, finances et croissance.|Cross-section of a house where each part is a step in starting out. From the bottom up: business plan, company and NEQ, RBQ licence, CCQ and CNESST, taxes and insurance, clients and contracts, site and team, finances and growth.⟧">
+  <g fill="none" stroke="#6cb8f6" stroke-width="2">
+    <path d="M20 468H128M532 468H622" stroke-width="2.5"/>
+    <path d="M34 468l-12 14M54 468l-12 14M74 468l-12 14M94 468l-12 14M114 468l-12 14M560 468l-12 14M580 468l-12 14M600 468l-12 14M620 468l-12 14" stroke-width="1.5" opacity=".75"/>
+    <path d="M196 326h68v68h-68zM230 326v68M196 360h68" stroke="#9ad4fd"/>
+    <path d="M396 430V322h60v108M446 380v.1" stroke="#9ad4fd"/>
+    <circle cx="446" cy="379" r="2.5" fill="#9ad4fd" stroke="none"/>
+    <path d="M172 540V500h40v40M212 520h18v20M230 540v-8h20v8" opacity=".55" stroke-width="1.5"/>
+  </g>
+  <g fill="rgba(56,189,248,.1)" stroke="#6cb8f6" stroke-width="2.5" stroke-linejoin="round">
+    <a href="#ch01"><path class="piece" d="M112 566h62v22h-62zM486 566h62v22h-62z"/><g class="renvoi"><path d="M520 577H630" stroke="#f97316" stroke-width="1.8"/><circle cx="520" cy="577" r="4" fill="#f97316" stroke="none"/><circle cx="648" cy="577" r="16" fill="#002050"/></g><text class="etiq" x="676" y="585">⟦Plan d'affaires|Business plan⟧</text></a>
+    <a href="#ch01"><path class="piece" d="M130 452h26v114h-26zM504 452h26v114h-26zM156 550h348v16H156z"/><g class="renvoi"><path d="M517 510H630" stroke="#f97316" stroke-width="1.8"/><circle cx="517" cy="510" r="4" fill="#f97316" stroke="none"/><circle cx="648" cy="510" r="16" fill="#002050"/></g><text class="etiq" x="676" y="518">⟦Entreprise et NEQ|Company and NEQ⟧</text></a>
+    <a href="#ch02"><path class="piece" d="M112 430h436v22H112zM148 430v22M184 430v22M220 430v22M256 430v22M292 430v22M328 430v22M364 430v22M400 430v22M436 430v22M472 430v22M508 430v22"/><g class="renvoi"><path d="M534 441H630" stroke="#f97316" stroke-width="1.8"/><circle cx="534" cy="441" r="4" fill="#f97316" stroke="none"/><circle cx="648" cy="441" r="16" fill="#002050"/></g><text class="etiq" x="676" y="449">⟦Licence RBQ|RBQ licence⟧</text></a>
+    <a href="#ch03"><path class="piece" d="M130 290h22v140h-22zM508 290h22v140h-22zM322 290h16v140h-16z"/><g class="renvoi"><path d="M519 362H630" stroke="#f97316" stroke-width="1.8"/><circle cx="519" cy="362" r="4" fill="#f97316" stroke="none"/><circle cx="648" cy="362" r="16" fill="#002050"/></g><text class="etiq" x="676" y="370">⟦CCQ et CNESST|CCQ and CNESST⟧</text></a>
+    <a href="#ch06"><path class="piece" d="M112 274h436v16H112z"/><g class="renvoi"><path d="M530 282H630" stroke="#f97316" stroke-width="1.8"/><circle cx="530" cy="282" r="4" fill="#f97316" stroke="none"/><circle cx="648" cy="282" r="16" fill="#002050"/></g><text class="etiq" x="676" y="290">⟦Taxes et assurances|Taxes and insurance⟧</text></a>
+    <a href="#ch08"><path class="piece" d="M116 274L330 142l214 132M330 142v132M223 208l54 66M437 208l-54 66M223 208v66M437 208v66M277 274l53-132M383 274l-53-132"/><g class="renvoi"><path d="M437 222H630" stroke="#f97316" stroke-width="1.8"/><circle cx="437" cy="222" r="4" fill="#f97316" stroke="none"/><circle cx="648" cy="222" r="16" fill="#002050"/></g><text class="etiq" x="676" y="230">⟦Clients, prix, contrats|Clients, prices, contracts⟧</text></a>
+    <a href="#ch11"><path class="piece" d="M78 281L330 112l252 169h-20L330 126 98 281z"/><g class="renvoi"><path d="M415 163H630" stroke="#f97316" stroke-width="1.8"/><circle cx="415" cy="176" r="4" fill="#f97316" stroke="none"/><path d="M415 176v-13" stroke="#f97316" stroke-width="1.8"/><circle cx="648" cy="163" r="16" fill="#002050"/></g><text class="etiq" x="676" y="171">⟦Chantier, équipe, outils|Site, team, tools⟧</text></a>
+    <a href="#ch14"><path class="piece" d="M326 102h8v13h-8zM330 34l-17 27h9l-16 21h11l-17 20h60l-17-20h11l-16-21h9z"/><g class="renvoi"><path d="M346 80H630" stroke="#f97316" stroke-width="1.8"/><circle cx="346" cy="80" r="4" fill="#f97316" stroke="none"/><circle cx="648" cy="80" r="16" fill="#002050"/></g><text class="etiq" x="676" y="88">⟦Finances et croissance|Finances and growth⟧</text></a>
+  </g>
+  <g class="renvoi" fill="#fff" font-family="JetBrains Mono,monospace" font-size="16" font-weight="600" text-anchor="middle" pointer-events="none">
+    <text x="648" y="583">1</text><text x="648" y="516">2</text><text x="648" y="447">3</text><text x="648" y="368">4</text><text x="648" y="288">5</text><text x="648" y="228">6</text><text x="648" y="169">7</text><text x="648" y="86">8</text>
+  </g>
+  <g stroke="#f97316" stroke-width="2" fill="none">
+    <path d="M112 620H548M105 627l14-14M541 627l14-14M112 600v28M548 600v28"/>
+    <path d="M50 588V44M43 595l14-14M43 58l7-15 7 15"/>
+  </g>
+  <text x="330" y="644" text-anchor="middle" fill="#9ad4fd" font-family="JetBrains Mono,monospace" font-size="15">⟦On bâtit du bas vers le haut|You build from the bottom up⟧</text>
+</svg>

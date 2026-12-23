@@ -1,0 +1,82 @@
+# Guide complet de l'entrepreneur en construction au Québec
+
+**[Lire le guide en français](https://constructoai.github.io/guide-entrepreneur-construction-quebec/)** | **[Read the guide in English](https://constructoai.github.io/guide-entrepreneur-construction-quebec/en/)**
+
+![Aperçu du guide](og-image.png)
+
+Un guide gratuit pour démarrer et gérer une entreprise de construction au Québec, en résidentiel et en petit commercial. C'est une gracieuseté de [Constructo AI](https://constructoai.ca/). *(English below.)*
+
+## Ce qu'il contient
+
+- **Démarrer** : plan d'affaires, licence RBQ, CCQ, CNESST, permis, taxes, assurances et garanties
+- **Vendre** : trouver des clients, calculer son taux horaire, soumissionner, signer, se faire payer
+- **Réaliser** : gérer le chantier, bâtir son équipe, choisir ses outils
+- **Grandir** : liquidités, impôts, financement, relève
+- **Consulter** : calendrier de 2027, glossaire français-anglais, numéros utiles
+
+Il comprend aussi cinq calculateurs, des listes à cocher et dix modèles Word : soumission, contrat, avenant, sous-contrat, journal de chantier, demande de paiement, réception, quittance, dénonciation de contrat et mise en demeure.
+
+| | Français | English |
+| --- | --- | --- |
+| Page web | [Ouvrir](https://constructoai.github.io/guide-entrepreneur-construction-quebec/) | [Open](https://constructoai.github.io/guide-entrepreneur-construction-quebec/en/) |
+| PDF | [Télécharger](guide-entrepreneur-construction-quebec.pdf) | [Download](quebec-construction-contractors-guide.pdf) |
+| Modèles Word | [modeles/fr](modeles/fr) | [modeles/en](modeles/en) |
+
+## À lire avant d'agir
+
+Le guide donne de l'information générale, vérifiée le 22 décembre 2026, avec les taux de 2027. Il ne remplace pas l'avis d'un avocat, d'un notaire ou d'un CPA. Ce n'est pas une publication de la RBQ, de la CCQ, de la CNESST ni d'un autre organisme public.
+
+## Signaler une erreur
+
+[Ouvrez une demande](https://github.com/ConstructoAI/guide-entrepreneur-construction-quebec/issues) avec la section, le passage à corriger et le lien vers la source officielle.
+
+## Mettre le guide à jour
+
+Les textes sont dans `contenu/fr` et `contenu/en`, un fichier par section. Les deux langues ont la même structure : une correction se fait dans les deux fichiers.
+
+```bash
+pip install -r outils/requirements.txt
+python outils/verifier.py        # compare le français et l'anglais
+python outils/dessiner.py        # redessine les figures chiffrées
+python outils/modeles_word.py    # refait les modèles Word à partir de la section 15
+python outils/construire.py      # assemble index.html et en/index.html
+node outils/tester.mjs           # vérifie les calculateurs
+node outils/pdf.mjs              # refait les deux PDF (Chrome requis)
+```
+
+Deux autres outils : `liens_anglais.py` cherche la page anglaise d'une nouvelle source, et `verifier_liens.py` ouvre chaque lien et chaque article de loi cité.
+
+**Ce qui change chaque année**
+
+| Quand | Quoi | Où |
+| --- | --- | --- |
+| 1er janvier | Tarifs de la RBQ | Section 2 et `gabarit/calculs.js` |
+| 1er janvier | Taux de paie, d'impôt et de la CNESST | Sections 4, 6 et 9 |
+| 1er janvier | Tarifs de GCR | Section 7 |
+| Fin avril | Salaires de la CCQ | Sections 3 et 9, `outils/dessiner.py` |
+| Chaque automne | Calendrier de l'année suivante | Section 16 |
+| À chaque révision | Date de vérification | `VERIFIE_LE` dans `outils/construire.py`, sections 0 et 16 |
+
+## Conditions d'utilisation
+
+Le guide est gratuit. Vous pouvez le lire, l'imprimer, partager son lien et utiliser les modèles dans votre entreprise, sans demander la permission. Pour republier le guide ou une partie du texte ailleurs, écrivez d'abord à [Constructo AI](https://constructoai.ca/).
+
+© 2026 Constructo AI. Les polices Barlow et JetBrains Mono gardent leur propre licence, la SIL Open Font License 1.1 (voir `gabarit/polices`).
+
+---
+
+# The complete contractor's guide to construction in Québec
+
+A free guide to starting and running a construction company in Québec, for residential and small commercial work. Courtesy of [Constructo AI](https://constructoai.ca/).
+
+It covers the RBQ licence, the CCQ, the CNESST, permits, taxes, insurance, finding clients, bidding, contracts, getting paid, running the job site, hiring, tools and finances. It also includes five calculators, checklists, ten Word templates, the 2027 calendar and a French-English glossary.
+
+- **[Read it online](https://constructoai.github.io/guide-entrepreneur-construction-quebec/en/)**
+- **[Download the PDF](quebec-construction-contractors-guide.pdf)**
+- **[Get the Word templates](modeles/en)**
+
+**Before you act.** The guide gives general information, checked on December 22, 2026, with 2027 rates. It does not replace advice from a lawyer, a notary or a CPA. It is not a publication of the RBQ, the CCQ, the CNESST or any other public body.
+
+**Found a mistake?** [Open an issue](https://github.com/ConstructoAI/guide-entrepreneur-construction-quebec/issues) with the section, the passage to correct and a link to the official source.
+
+**Terms of use.** The guide is free. You may read it, print it, share its link and use the templates in your own business without asking. To republish the guide or part of its text elsewhere, contact [Constructo AI](https://constructoai.ca/) first. © 2026 Constructo AI. The Barlow and JetBrains Mono fonts keep their own licence, the SIL Open Font License 1.1.
